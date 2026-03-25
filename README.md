@@ -27,7 +27,7 @@ This project provides:
 ## 📁 Project Structure
 
 ```
-/Users/ashwinkallaje/Documents/tp/rest/
+folder/
 ├── Dataset .csv                    # Original restaurant dataset
 ├── restaurant_analysis.py          # Main analysis script
 ├── app.py                          # Streamlit web application
@@ -48,7 +48,7 @@ This project provides:
 ### 1. Create Virtual Environment (if not already created)
 
 ```bash
-cd /Users/ashwinkallaje/Documents/tp/rest
+cd folder/
 python3 -m venv venv
 ```
 
