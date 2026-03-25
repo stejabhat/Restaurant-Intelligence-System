@@ -227,6 +227,7 @@ Created as a comprehensive data science project demonstrating geospatial analysi
 - ✅ Streamlit web app with sidebar filters
 - ✅ Multiple visualization charts
 
+## THE DATASET IS FROM KAGGLE AND I DON"T OWN THOSE DATA
 ---
 
 **Happy Analyzing! 🍽️**
