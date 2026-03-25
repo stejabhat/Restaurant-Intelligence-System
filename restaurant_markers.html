@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_dfa8477248d0cac799b28b53c92479e6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_dfa8477248d0cac799b28b53c92479e6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_dfa8477248d0cac799b28b53c92479e6 = L.map(
+                "map_dfa8477248d0cac799b28b53c92479e6",
+                {
+                    center: [18.37927095355102, 26.93191569979592],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_811e5d0ca7762e3577c7522d61e0477d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_811e5d0ca7762e3577c7522d61e0477d.addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var marker_b9e9bc000907c5283d2e6acc76dff1b3 = L.marker(
+                [14.585318, 121.056475],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_ff7d9520b707bf4fbdcb878057d4efc6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_87ea506112ba756908f042bce45f1a30 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f8caa1454059d90bf27ab646ae6a0a66 = $(`<div id="html_f8caa1454059d90bf27ab646ae6a0a66" style="width: 100.0%; height: 100.0%;">         <b>Ooma</b><br>         Rating: 4.9<br>         Cuisine: Japanese, Sushi<br>         Cost for two: 1500<br>         Locality: SM Megamall, Ortigas, Mandaluyong City         </div>`)[0];
+                popup_87ea506112ba756908f042bce45f1a30.setContent(html_f8caa1454059d90bf27ab646ae6a0a66);
+            
+        
+
+        marker_b9e9bc000907c5283d2e6acc76dff1b3.bindPopup(popup_87ea506112ba756908f042bce45f1a30)
+        ;
+
+        
+    
+    
+                marker_b9e9bc000907c5283d2e6acc76dff1b3.setIcon(icon_ff7d9520b707bf4fbdcb878057d4efc6);
+            
+    
+            var marker_1c34f2e9c5f17196ed2537f364c5d5f7 = L.marker(
+                [14.55299, 120.98009],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_0584ab51e083b205cc8aac3958da124c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_65f2d61fab4fcde7ab3e1fd3b6288feb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4339cdccb79b04cbe5c26b5b8d3c8b7d = $(`<div id="html_4339cdccb79b04cbe5c26b5b8d3c8b7d" style="width: 100.0%; height: 100.0%;">         <b>Spiral - Sofitel Philippine Plaza Manila</b><br>         Rating: 4.9<br>         Cuisine: European, Asian, Indian<br>         Cost for two: 6000<br>         Locality: Sofitel Philippine Plaza Manila, Pasay City         </div>`)[0];
+                popup_65f2d61fab4fcde7ab3e1fd3b6288feb.setContent(html_4339cdccb79b04cbe5c26b5b8d3c8b7d);
+            
+        
+
+        marker_1c34f2e9c5f17196ed2537f364c5d5f7.bindPopup(popup_65f2d61fab4fcde7ab3e1fd3b6288feb)
+        ;
+
+        
+    
+    
+                marker_1c34f2e9c5f17196ed2537f364c5d5f7.setIcon(icon_0584ab51e083b205cc8aac3958da124c);
+            
+    
+            var marker_ed296431b6bc45750764f45abf632829 = L.marker(
+                [14.567689, 121.057916],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_97328ea85ddfcdc45f7644b8ae83e9c5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b06fc480288801e4088e8d381a354f10 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ee98adbd02437d6ee76eaaf4d9f8bee1 = $(`<div id="html_ee98adbd02437d6ee76eaaf4d9f8bee1" style="width: 100.0%; height: 100.0%;">         <b>Silantro Fil-Mex</b><br>         Rating: 4.9<br>         Cuisine: Filipino, Mexican<br>         Cost for two: 800<br>         Locality: Kapitolyo         </div>`)[0];
+                popup_b06fc480288801e4088e8d381a354f10.setContent(html_ee98adbd02437d6ee76eaaf4d9f8bee1);
+            
+        
+
+        marker_ed296431b6bc45750764f45abf632829.bindPopup(popup_b06fc480288801e4088e8d381a354f10)
+        ;
+
+        
+    
+    
+                marker_ed296431b6bc45750764f45abf632829.setIcon(icon_97328ea85ddfcdc45f7644b8ae83e9c5);
+            
+    
+            var marker_f819973de11b914476784a917630b843 = L.marker(
+                [-15.819, -47.8685],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_c0f4cca5386b581a6eff43430db0d5ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9fae9129c9a033188b77ea932c3758fe = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d5a075ae91ce428d13a1ee219d327961 = $(`<div id="html_d5a075ae91ce428d13a1ee219d327961" style="width: 100.0%; height: 100.0%;">         <b>Coco Bambu</b><br>         Rating: 4.9<br>         Cuisine: International<br>         Cost for two: 230<br>         Locality: Setor De Clubes Esportivos Sul         </div>`)[0];
+                popup_9fae9129c9a033188b77ea932c3758fe.setContent(html_d5a075ae91ce428d13a1ee219d327961);
+            
+        
+
+        marker_f819973de11b914476784a917630b843.bindPopup(popup_9fae9129c9a033188b77ea932c3758fe)
+        ;
+
+        
+    
+    
+                marker_f819973de11b914476784a917630b843.setIcon(icon_c0f4cca5386b581a6eff43430db0d5ac);
+            
+    
+            var marker_76657e6321029c512450026a0402ad92 = L.marker(
+                [-22.973507, -43.227042],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_b5da4b535aed383de759d91b7fc8f0b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8e1ebfc8008563fa8da5591c24d11037 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0560a289246d4ccf8c95d1d1c5776399 = $(`<div id="html_0560a289246d4ccf8c95d1d1c5776399" style="width: 100.0%; height: 100.0%;">         <b>Braseiro da G��vea</b><br>         Rating: 4.9<br>         Cuisine: Brazilian, Bar Food<br>         Cost for two: 100<br>         Locality: G��vea         </div>`)[0];
+                popup_8e1ebfc8008563fa8da5591c24d11037.setContent(html_0560a289246d4ccf8c95d1d1c5776399);
+            
+        
+
+        marker_76657e6321029c512450026a0402ad92.bindPopup(popup_8e1ebfc8008563fa8da5591c24d11037)
+        ;
+
+        
+    
+    
+                marker_76657e6321029c512450026a0402ad92.setIcon(icon_b5da4b535aed383de759d91b7fc8f0b4);
+            
+    
+            var marker_14a7ce10094b818d8e17cc6a9292e724 = L.marker(
+                [-22.98533333, -43.203],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_8319ad04b15d1caace499d18248ce551 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a4bd74b44f5b03606ae4023d624b1129 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e9a23629f8d6050228b75ba16aa93654 = $(`<div id="html_e9a23629f8d6050228b75ba16aa93654" style="width: 100.0%; height: 100.0%;">         <b>Garota de Ipanema</b><br>         Rating: 4.9<br>         Cuisine: Brazilian, Bar Food<br>         Cost for two: 120<br>         Locality: Ipanema         </div>`)[0];
+                popup_a4bd74b44f5b03606ae4023d624b1129.setContent(html_e9a23629f8d6050228b75ba16aa93654);
+            
+        
+
+        marker_14a7ce10094b818d8e17cc6a9292e724.bindPopup(popup_a4bd74b44f5b03606ae4023d624b1129)
+        ;
+
+        
+    
+    
+                marker_14a7ce10094b818d8e17cc6a9292e724.setIcon(icon_8319ad04b15d1caace499d18248ce551);
+            
+    
+            var marker_e1099e27447073675bb975692abdc75a = L.marker(
+                [33.4791, -82.0698],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_6cf96f85bdc9e4636c24ada470fca2ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9f5f975409381c70b6fb27a5578d822e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7cbfc63be41e0d2588a054282247e6f9 = $(`<div id="html_7cbfc63be41e0d2588a054282247e6f9" style="width: 100.0%; height: 100.0%;">         <b>Rae's Coastal Cafe</b><br>         Rating: 4.9<br>         Cuisine: American, Caribbean, Seafood<br>         Cost for two: 40<br>         Locality: Augusta         </div>`)[0];
+                popup_9f5f975409381c70b6fb27a5578d822e.setContent(html_7cbfc63be41e0d2588a054282247e6f9);
+            
+        
+
+        marker_e1099e27447073675bb975692abdc75a.bindPopup(popup_9f5f975409381c70b6fb27a5578d822e)
+        ;
+
+        
+    
+    
+                marker_e1099e27447073675bb975692abdc75a.setIcon(icon_6cf96f85bdc9e4636c24ada470fca2ff);
+            
+    
+            var marker_b796283663abf193c9d1c1c8ac103973 = L.marker(
+                [41.660982, -91.534424],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_5ee972bf75c0515374254779b1d0ecbc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_156507152f5ab1b56255b062fade2097 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bf0253175e6d06d739c44c661f214e58 = $(`<div id="html_bf0253175e6d06d739c44c661f214e58" style="width: 100.0%; height: 100.0%;">         <b>Shorts Burger and Shine</b><br>         Rating: 4.9<br>         Cuisine: Burger<br>         Cost for two: 10<br>         Locality: Iowa City         </div>`)[0];
+                popup_156507152f5ab1b56255b062fade2097.setContent(html_bf0253175e6d06d739c44c661f214e58);
+            
+        
+
+        marker_b796283663abf193c9d1c1c8ac103973.bindPopup(popup_156507152f5ab1b56255b062fade2097)
+        ;
+
+        
+    
+    
+                marker_b796283663abf193c9d1c1c8ac103973.setIcon(icon_5ee972bf75c0515374254779b1d0ecbc);
+            
+    
+            var marker_98c9064bb84fbfa83e02ea3bebd62886 = L.marker(
+                [34.769686, -84.969393],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_d50df7cde75ab656dd4104c520a60977 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac2e0ab9b288d4c6c64f71659f648005 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_63e32f4df8c1179d49cec6d1d1e17d94 = $(`<div id="html_63e32f4df8c1179d49cec6d1d1e17d94" style="width: 100.0%; height: 100.0%;">         <b>Oakwood Cafe</b><br>         Rating: 4.9<br>         Cuisine: BBQ, Breakfast, Southern<br>         Cost for two: 10<br>         Locality: Dalton         </div>`)[0];
+                popup_ac2e0ab9b288d4c6c64f71659f648005.setContent(html_63e32f4df8c1179d49cec6d1d1e17d94);
+            
+        
+
+        marker_98c9064bb84fbfa83e02ea3bebd62886.bindPopup(popup_ac2e0ab9b288d4c6c64f71659f648005)
+        ;
+
+        
+    
+    
+                marker_98c9064bb84fbfa83e02ea3bebd62886.setIcon(icon_d50df7cde75ab656dd4104c520a60977);
+            
+    
+            var marker_d39d1ac69c5b0b680547681b3d5e65c8 = L.marker(
+                [41.574459, -90.565837],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_70ff2e433dc3eb7e7f26cdc648176be8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c1ad489c54a0a4b222c625549266e8eb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_02bd8b0c1292734db1ac121329712628 = $(`<div id="html_02bd8b0c1292734db1ac121329712628" style="width: 100.0%; height: 100.0%;">         <b>Tantra Asian Bistro</b><br>         Rating: 4.9<br>         Cuisine: Asian<br>         Cost for two: 25<br>         Locality: Davenport         </div>`)[0];
+                popup_c1ad489c54a0a4b222c625549266e8eb.setContent(html_02bd8b0c1292734db1ac121329712628);
+            
+        
+
+        marker_d39d1ac69c5b0b680547681b3d5e65c8.bindPopup(popup_c1ad489c54a0a4b222c625549266e8eb)
+        ;
+
+        
+    
+    
+                marker_d39d1ac69c5b0b680547681b3d5e65c8.setIcon(icon_70ff2e433dc3eb7e7f26cdc648176be8);
+            
+    
+            var marker_3e026abd8d6cec3e1e018f3b38b20bf5 = L.marker(
+                [42.048779, -93.643094],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_df1349d912476b89473b78d0e255f33e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4e7c7786740ed74e43b68d44a241720c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_221b956778a73f2a0cf5d153bd08d1ec = $(`<div id="html_221b956778a73f2a0cf5d153bd08d1ec" style="width: 100.0%; height: 100.0%;">         <b>The Cafe</b><br>         Rating: 4.9<br>         Cuisine: American, Coffee and Tea<br>         Cost for two: 25<br>         Locality: Ames         </div>`)[0];
+                popup_4e7c7786740ed74e43b68d44a241720c.setContent(html_221b956778a73f2a0cf5d153bd08d1ec);
+            
+        
+
+        marker_3e026abd8d6cec3e1e018f3b38b20bf5.bindPopup(popup_4e7c7786740ed74e43b68d44a241720c)
+        ;
+
+        
+    
+    
+                marker_3e026abd8d6cec3e1e018f3b38b20bf5.setIcon(icon_df1349d912476b89473b78d0e255f33e);
+            
+    
+            var marker_3195fa7db72a04ed69792f3c1cee7e55 = L.marker(
+                [34.285102, -83.838457],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_a5a0c422e4ea0be68f37bedededb34ad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_68d8f2d5b29bc3936cdfae916ae51d36 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_398c942266607e121fe8f684b6d5d2e6 = $(`<div id="html_398c942266607e121fe8f684b6d5d2e6" style="width: 100.0%; height: 100.0%;">         <b>Atlanta Highway Seafood Market</b><br>         Rating: 4.9<br>         Cuisine: Sandwich, Seafood, Cajun<br>         Cost for two: 25<br>         Locality: Gainesville         </div>`)[0];
+                popup_68d8f2d5b29bc3936cdfae916ae51d36.setContent(html_398c942266607e121fe8f684b6d5d2e6);
+            
+        
+
+        marker_3195fa7db72a04ed69792f3c1cee7e55.bindPopup(popup_68d8f2d5b29bc3936cdfae916ae51d36)
+        ;
+
+        
+    
+    
+                marker_3195fa7db72a04ed69792f3c1cee7e55.setIcon(icon_a5a0c422e4ea0be68f37bedededb34ad);
+            
+    
+            var marker_1b9d1a95c91e4bd8ed18bc9030453812 = L.marker(
+                [32.853896, -83.657061],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_856889892354134a8098e781707f6652 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac5a1f87fdf3427539a50ed417fb0504 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c9dc709f627587e92fc5ee3ae3825b2a = $(`<div id="html_c9dc709f627587e92fc5ee3ae3825b2a" style="width: 100.0%; height: 100.0%;">         <b>Ingleside Village Pizza</b><br>         Rating: 4.9<br>         Cuisine: Pizza, Sandwich<br>         Cost for two: 10<br>         Locality: Macon         </div>`)[0];
+                popup_ac5a1f87fdf3427539a50ed417fb0504.setContent(html_c9dc709f627587e92fc5ee3ae3825b2a);
+            
+        
+
+        marker_1b9d1a95c91e4bd8ed18bc9030453812.bindPopup(popup_ac5a1f87fdf3427539a50ed417fb0504)
+        ;
+
+        
+    
+    
+                marker_1b9d1a95c91e4bd8ed18bc9030453812.setIcon(icon_856889892354134a8098e781707f6652);
+            
+    
+            var marker_cc73808cbd4942e0a2ef695dde3b3213 = L.marker(
+                [28.543571, -81.351467],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_74c730e72e3968e1ad26b47bed1bb552 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b82fa55677a1ed5198b3614fb0c305d6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e0bf5deb414c0dcb340764a1f124419b = $(`<div id="html_e0bf5deb414c0dcb340764a1f124419b" style="width: 100.0%; height: 100.0%;">         <b>Pom Pom's Teahouse and Sandwicheria</b><br>         Rating: 4.9<br>         Cuisine: American, Sandwich, Tea<br>         Cost for two: 25<br>         Locality: The Milk District         </div>`)[0];
+                popup_b82fa55677a1ed5198b3614fb0c305d6.setContent(html_e0bf5deb414c0dcb340764a1f124419b);
+            
+        
+
+        marker_cc73808cbd4942e0a2ef695dde3b3213.bindPopup(popup_b82fa55677a1ed5198b3614fb0c305d6)
+        ;
+
+        
+    
+    
+                marker_cc73808cbd4942e0a2ef695dde3b3213.setIcon(icon_74c730e72e3968e1ad26b47bed1bb552);
+            
+    
+            var marker_6ec967c86366b93ab54eec32e35cd23b = L.marker(
+                [28.527592, -81.522987],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_1774d9d715628c8caf5f8de21478613d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7af79bae043759610d0f5dde76d622d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d1176869fffde17acff1ffab9527717e = $(`<div id="html_d1176869fffde17acff1ffab9527717e" style="width: 100.0%; height: 100.0%;">         <b>Yellow Dog Eats</b><br>         Rating: 4.9<br>         Cuisine: American, BBQ, Sandwich<br>         Cost for two: 35<br>         Locality: Windermere         </div>`)[0];
+                popup_e7af79bae043759610d0f5dde76d622d.setContent(html_d1176869fffde17acff1ffab9527717e);
+            
+        
+
+        marker_6ec967c86366b93ab54eec32e35cd23b.bindPopup(popup_e7af79bae043759610d0f5dde76d622d)
+        ;
+
+        
+    
+    
+                marker_6ec967c86366b93ab54eec32e35cd23b.setIcon(icon_1774d9d715628c8caf5f8de21478613d);
+            
+    
+            var marker_775bd403139776cee93cc9861eca55d1 = L.marker(
+                [30.4179, -87.2027],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_bb3b103acc702eda883ba1070181280e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_619313432453c3cd5940a3631c7de013 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1cc8e830b7205adf0a7cdf820830b1d3 = $(`<div id="html_1cc8e830b7205adf0a7cdf820830b1d3" style="width: 100.0%; height: 100.0%;">         <b>McGuire's Irish Pub & Brewery</b><br>         Rating: 4.9<br>         Cuisine: Burger, Bar Food, Steak<br>         Cost for two: 40<br>         Locality: Pensacola         </div>`)[0];
+                popup_619313432453c3cd5940a3631c7de013.setContent(html_1cc8e830b7205adf0a7cdf820830b1d3);
+            
+        
+
+        marker_775bd403139776cee93cc9861eca55d1.bindPopup(popup_619313432453c3cd5940a3631c7de013)
+        ;
+
+        
+    
+    
+                marker_775bd403139776cee93cc9861eca55d1.setIcon(icon_bb3b103acc702eda883ba1070181280e);
+            
+    
+            var marker_3e31a9de88ed8a464fa4a6dee79e6c74 = L.marker(
+                [20.929622, -156.366445],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_1ea73db93aa54d0d672eb802b3f1f394 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_533e460275b1b2161934626533457bbd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d865756f9f5951e9caf2bc9530268461 = $(`<div id="html_d865756f9f5951e9caf2bc9530268461" style="width: 100.0%; height: 100.0%;">         <b>Mama's Fish House</b><br>         Rating: 4.9<br>         Cuisine: Hawaiian, Seafood<br>         Cost for two: 70<br>         Locality: Paia         </div>`)[0];
+                popup_533e460275b1b2161934626533457bbd.setContent(html_d865756f9f5951e9caf2bc9530268461);
+            
+        
+
+        marker_3e31a9de88ed8a464fa4a6dee79e6c74.bindPopup(popup_533e460275b1b2161934626533457bbd)
+        ;
+
+        
+    
+    
+                marker_3e31a9de88ed8a464fa4a6dee79e6c74.setIcon(icon_1ea73db93aa54d0d672eb802b3f1f394);
+            
+    
+            var marker_babe8fd037e3508d7cbfd43b02587210 = L.marker(
+                [21.279476, -157.825979],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_8acee6efaaae667fdb81c76d553ea689 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2720732fd60bd082afbbc03ee4b081ec = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_38a276ad23ebbcfc76eff9dbb28d353e = $(`<div id="html_38a276ad23ebbcfc76eff9dbb28d353e" style="width: 100.0%; height: 100.0%;">         <b>Marukame Udon</b><br>         Rating: 4.9<br>         Cuisine: Japanese<br>         Cost for two: 10<br>         Locality: Waikiki         </div>`)[0];
+                popup_2720732fd60bd082afbbc03ee4b081ec.setContent(html_38a276ad23ebbcfc76eff9dbb28d353e);
+            
+        
+
+        marker_babe8fd037e3508d7cbfd43b02587210.bindPopup(popup_2720732fd60bd082afbbc03ee4b081ec)
+        ;
+
+        
+    
+    
+                marker_babe8fd037e3508d7cbfd43b02587210.setIcon(icon_8acee6efaaae667fdb81c76d553ea689);
+            
+    
+            var marker_6af90c877fc298fab89e05b697e00af8 = L.marker(
+                [27.792047, -82.673621],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_63d7c82a3a31173385274c9b9151b1b6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dd00852cae6373617c55209e2e35bbae = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e543a2504177639e2e01d6476cf7d1c4 = $(`<div id="html_e543a2504177639e2e01d6476cf7d1c4" style="width: 100.0%; height: 100.0%;">         <b>Mazzaro's Italian Market</b><br>         Rating: 4.9<br>         Cuisine: Italian, Deli<br>         Cost for two: 10<br>         Locality: Kenwood         </div>`)[0];
+                popup_dd00852cae6373617c55209e2e35bbae.setContent(html_e543a2504177639e2e01d6476cf7d1c4);
+            
+        
+
+        marker_6af90c877fc298fab89e05b697e00af8.bindPopup(popup_dd00852cae6373617c55209e2e35bbae)
+        ;
+
+        
+    
+    
+                marker_6af90c877fc298fab89e05b697e00af8.setIcon(icon_63d7c82a3a31173385274c9b9151b1b6);
+            
+    
+            var marker_ec9b886c58b1ce06c080f72134e3b819 = L.marker(
+                [28.082909, -82.41294],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_c253aaea0ac49fddf88f7aef1f3cf0a2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a74bec62e95f0c165c0530c6f3543f9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_54e189eea73555733dc98cc54193c670 = $(`<div id="html_54e189eea73555733dc98cc54193c670" style="width: 100.0%; height: 100.0%;">         <b>Mr. Dunderbak's Biergarten and Marketplatz</b><br>         Rating: 4.9<br>         Cuisine: European, German<br>         Cost for two: 40<br>         Locality: New Tampa         </div>`)[0];
+                popup_4a74bec62e95f0c165c0530c6f3543f9.setContent(html_54e189eea73555733dc98cc54193c670);
+            
+        
+
+        marker_ec9b886c58b1ce06c080f72134e3b819.bindPopup(popup_4a74bec62e95f0c165c0530c6f3543f9)
+        ;
+
+        
+    
+    
+                marker_ec9b886c58b1ce06c080f72134e3b819.setIcon(icon_c253aaea0ac49fddf88f7aef1f3cf0a2);
+            
+    
+            var marker_c424758c16c9e6c024e761c3ed431fd4 = L.marker(
+                [24.4106148, 54.4872137],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_7a5c1142402bbc783c6c5434483dc471 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_167c7eb7fb756f6734f4cc4474be41b0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8442f4c95ce9ff49f9ae4aeb2482bf24 = $(`<div id="html_8442f4c95ce9ff49f9ae4aeb2482bf24" style="width: 100.0%; height: 100.0%;">         <b>Punjab Grill</b><br>         Rating: 4.9<br>         Cuisine: Indian, North Indian<br>         Cost for two: 330<br>         Locality: Venetian Village, Al Maqtaa         </div>`)[0];
+                popup_167c7eb7fb756f6734f4cc4474be41b0.setContent(html_8442f4c95ce9ff49f9ae4aeb2482bf24);
+            
+        
+
+        marker_c424758c16c9e6c024e761c3ed431fd4.bindPopup(popup_167c7eb7fb756f6734f4cc4474be41b0)
+        ;
+
+        
+    
+    
+                marker_c424758c16c9e6c024e761c3ed431fd4.setIcon(icon_7a5c1142402bbc783c6c5434483dc471);
+            
+    
+            var marker_774c42ee1b1f9c065902c5c569c5eb8d = L.marker(
+                [25.254105, 55.32874],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_9319342065d729d9e3ad7ab5e316b163 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_92be7b697d05febee9e0a862c83ee8ca = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_718f10c2f4bf497cdfb2edf5d3e0c459 = $(`<div id="html_718f10c2f4bf497cdfb2edf5d3e0c459" style="width: 100.0%; height: 100.0%;">         <b>AB's Absolute Barbecues</b><br>         Rating: 4.9<br>         Cuisine: Continental, Indian<br>         Cost for two: 160<br>         Locality: Deira City Centre Area         </div>`)[0];
+                popup_92be7b697d05febee9e0a862c83ee8ca.setContent(html_718f10c2f4bf497cdfb2edf5d3e0c459);
+            
+        
+
+        marker_774c42ee1b1f9c065902c5c569c5eb8d.bindPopup(popup_92be7b697d05febee9e0a862c83ee8ca)
+        ;
+
+        
+    
+    
+                marker_774c42ee1b1f9c065902c5c569c5eb8d.setIcon(icon_9319342065d729d9e3ad7ab5e316b163);
+            
+    
+            var marker_19c9af3fe64fd82e89fabe0f081ade6d = L.marker(
+                [25.211183, 55.281966],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_542e353ec9630629187255baf7b08ad0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_28ebee4db3b831b32ec32105ebac631f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ff9fc420fadec117f5dd843fc3b2ebf1 = $(`<div id="html_ff9fc420fadec117f5dd843fc3b2ebf1" style="width: 100.0%; height: 100.0%;">         <b>Carnival By Tresind</b><br>         Rating: 4.9<br>         Cuisine: Indian<br>         Cost for two: 500<br>         Locality: DIFC         </div>`)[0];
+                popup_28ebee4db3b831b32ec32105ebac631f.setContent(html_ff9fc420fadec117f5dd843fc3b2ebf1);
+            
+        
+
+        marker_19c9af3fe64fd82e89fabe0f081ade6d.bindPopup(popup_28ebee4db3b831b32ec32105ebac631f)
+        ;
+
+        
+    
+    
+                marker_19c9af3fe64fd82e89fabe0f081ade6d.setIcon(icon_542e353ec9630629187255baf7b08ad0);
+            
+    
+            var marker_e46d615fc77c6e2d80d345ff9cd447bf = L.marker(
+                [25.22347744, 55.28256778],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_0501ac55ca8214a5ad3c3e0227be27cd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_962ee50b453fa44f215c082e413d1932 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a1a34891fcdcddc80df06e9917d07382 = $(`<div id="html_a1a34891fcdcddc80df06e9917d07382" style="width: 100.0%; height: 100.0%;">         <b>Tresind - Nassima Royal Hotel</b><br>         Rating: 4.9<br>         Cuisine: Indian<br>         Cost for two: 500<br>         Locality: Nassima Royal Hotel, Trade Centre Area         </div>`)[0];
+                popup_962ee50b453fa44f215c082e413d1932.setContent(html_a1a34891fcdcddc80df06e9917d07382);
+            
+        
+
+        marker_e46d615fc77c6e2d80d345ff9cd447bf.bindPopup(popup_962ee50b453fa44f215c082e413d1932)
+        ;
+
+        
+    
+    
+                marker_e46d615fc77c6e2d80d345ff9cd447bf.setIcon(icon_0501ac55ca8214a5ad3c3e0227be27cd);
+            
+    
+            var marker_a04918459ff234fe6bc408bcd4926e03 = L.marker(
+                [27.16185, 78.040165],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_235acaad34f62a2348794ea3407d2100 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ca3d03502dbdfd68a189f4b355909ec = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d0a4dbfeeefe40ef3011c4e87190f768 = $(`<div id="html_d0a4dbfeeefe40ef3011c4e87190f768" style="width: 100.0%; height: 100.0%;">         <b>Sheroes Hangout</b><br>         Rating: 4.9<br>         Cuisine: Cafe, North Indian, Chinese<br>         Cost for two: 0<br>         Locality: Tajganj         </div>`)[0];
+                popup_4ca3d03502dbdfd68a189f4b355909ec.setContent(html_d0a4dbfeeefe40ef3011c4e87190f768);
+            
+        
+
+        marker_a04918459ff234fe6bc408bcd4926e03.bindPopup(popup_4ca3d03502dbdfd68a189f4b355909ec)
+        ;
+
+        
+    
+    
+                marker_a04918459ff234fe6bc408bcd4926e03.setIcon(icon_235acaad34f62a2348794ea3407d2100);
+            
+    
+            var marker_8a48e4b5d133201e6f0bd18de0153dd8 = L.marker(
+                [23.214294, 77.435361],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_5d4c906d9281fa2ef6fa7dc1fd65d75c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c48f7fe866733c105347e39b5681e433 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0146d5e1640979d5bf4b386676de15b3 = $(`<div id="html_0146d5e1640979d5bf4b386676de15b3" style="width: 100.0%; height: 100.0%;">         <b>Sagar Gaire Fast Food</b><br>         Rating: 4.9<br>         Cuisine: Fast Food<br>         Cost for two: 250<br>         Locality: Arera Colony         </div>`)[0];
+                popup_c48f7fe866733c105347e39b5681e433.setContent(html_0146d5e1640979d5bf4b386676de15b3);
+            
+        
+
+        marker_8a48e4b5d133201e6f0bd18de0153dd8.bindPopup(popup_c48f7fe866733c105347e39b5681e433)
+        ;
+
+        
+    
+    
+                marker_8a48e4b5d133201e6f0bd18de0153dd8.setIcon(icon_5d4c906d9281fa2ef6fa7dc1fd65d75c);
+            
+    
+            var marker_30923b493514d28280a94e03088722d5 = L.marker(
+                [12.981615, 80.231598],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_5a9fed133abcc512d3f1676ebf321934 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e901f45b0b2121462c72e5967f26847d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_874fd686741524b2510e1d613cddbb00 = $(`<div id="html_874fd686741524b2510e1d613cddbb00" style="width: 100.0%; height: 100.0%;">         <b>AB's - Absolute Barbecues</b><br>         Rating: 4.9<br>         Cuisine: North Indian, European, Mediterranean<br>         Cost for two: 1600<br>         Locality: Velachery         </div>`)[0];
+                popup_e901f45b0b2121462c72e5967f26847d.setContent(html_874fd686741524b2510e1d613cddbb00);
+            
+        
+
+        marker_30923b493514d28280a94e03088722d5.bindPopup(popup_e901f45b0b2121462c72e5967f26847d)
+        ;
+
+        
+    
+    
+                marker_30923b493514d28280a94e03088722d5.setIcon(icon_5a9fed133abcc512d3f1676ebf321934);
+            
+    
+            var marker_d6aa57289cc56f3d17d77f169b5d931e = L.marker(
+                [11.02611735, 76.94465239],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_34df191d2a9e73e06da4a7c192694b42 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b5daf330218670933bba88ca6ceb333 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f2a4ae7154bf6bc92fbda99cec0fc4f4 = $(`<div id="html_f2a4ae7154bf6bc92fbda99cec0fc4f4" style="width: 100.0%; height: 100.0%;">         <b>CakeBee</b><br>         Rating: 4.9<br>         Cuisine: Bakery, Desserts<br>         Cost for two: 350<br>         Locality: Saibaba Colony         </div>`)[0];
+                popup_8b5daf330218670933bba88ca6ceb333.setContent(html_f2a4ae7154bf6bc92fbda99cec0fc4f4);
+            
+        
+
+        marker_d6aa57289cc56f3d17d77f169b5d931e.bindPopup(popup_8b5daf330218670933bba88ca6ceb333)
+        ;
+
+        
+    
+    
+                marker_d6aa57289cc56f3d17d77f169b5d931e.setIcon(icon_34df191d2a9e73e06da4a7c192694b42);
+            
+    
+            var marker_0cebcb502f5c5e134af70a80f1ab4631 = L.marker(
+                [30.36128079, 78.06802238],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_d7fa1b7ddf0d9b20de71ac1c8c551aed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e9c33fc0d98d8f1e0138cee4b82de199 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_31c7f5dc71ccc08f6f9ca3bfcc78bb48 = $(`<div id="html_31c7f5dc71ccc08f6f9ca3bfcc78bb48" style="width: 100.0%; height: 100.0%;">         <b>The Great Indian Pub</b><br>         Rating: 4.9<br>         Cuisine: North Indian<br>         Cost for two: 1500<br>         Locality: Jakhan         </div>`)[0];
+                popup_e9c33fc0d98d8f1e0138cee4b82de199.setContent(html_31c7f5dc71ccc08f6f9ca3bfcc78bb48);
+            
+        
+
+        marker_0cebcb502f5c5e134af70a80f1ab4631.bindPopup(popup_e9c33fc0d98d8f1e0138cee4b82de199)
+        ;
+
+        
+    
+    
+                marker_0cebcb502f5c5e134af70a80f1ab4631.setIcon(icon_d7fa1b7ddf0d9b20de71ac1c8c551aed);
+            
+    
+            var marker_cd8aee50026e20301b1e12155bc1d09f = L.marker(
+                [28.4872636, 77.1039737],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_e6bfd2bb2b99758544cac1e037956e73 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb752e32b5c0f781a7006b6da928dc5a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_74d1a3006d473187c38f9d617418d8d9 = $(`<div id="html_74d1a3006d473187c38f9d617418d8d9" style="width: 100.0%; height: 100.0%;">         <b>Caterspoint</b><br>         Rating: 4.9<br>         Cuisine: Mexican, American, Healthy Food<br>         Cost for two: 500<br>         Locality: DLF Phase 3         </div>`)[0];
+                popup_bb752e32b5c0f781a7006b6da928dc5a.setContent(html_74d1a3006d473187c38f9d617418d8d9);
+            
+        
+
+        marker_cd8aee50026e20301b1e12155bc1d09f.bindPopup(popup_bb752e32b5c0f781a7006b6da928dc5a)
+        ;
+
+        
+    
+    
+                marker_cd8aee50026e20301b1e12155bc1d09f.setIcon(icon_e6bfd2bb2b99758544cac1e037956e73);
+            
+    
+            var marker_c9b682a0bcf7f4a6d4ac8b7bfb921ba5 = L.marker(
+                [26.172119, 91.759857],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_ae6b6180136bc2fbb2519757b2ce6a1f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d38b255a4ef718a39d559e28cbf188ee = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_23c1aef02af0721c29a1e073d82592ee = $(`<div id="html_23c1aef02af0721c29a1e073d82592ee" style="width: 100.0%; height: 100.0%;">         <b>Barbeque Nation</b><br>         Rating: 4.9<br>         Cuisine: North Indian<br>         Cost for two: 1500<br>         Locality: Ulubari         </div>`)[0];
+                popup_d38b255a4ef718a39d559e28cbf188ee.setContent(html_23c1aef02af0721c29a1e073d82592ee);
+            
+        
+
+        marker_c9b682a0bcf7f4a6d4ac8b7bfb921ba5.bindPopup(popup_d38b255a4ef718a39d559e28cbf188ee)
+        ;
+
+        
+    
+    
+                marker_c9b682a0bcf7f4a6d4ac8b7bfb921ba5.setIcon(icon_ae6b6180136bc2fbb2519757b2ce6a1f);
+            
+    
+            var marker_518629d781ee04605fa1b4f2f8e44387 = L.marker(
+                [17.41233045, 78.44965395],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_9d8bdeebcb4e9dbb16df28a952ffd595 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f354c4e5db5e15e9705e0adebf09a336 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_35eb3e030dd85f838e90799c8c7c7cbd = $(`<div id="html_35eb3e030dd85f838e90799c8c7c7cbd" style="width: 100.0%; height: 100.0%;">         <b>AB's - Absolute Barbecues</b><br>         Rating: 4.9<br>         Cuisine: European, Mediterranean, North Indian<br>         Cost for two: 1500<br>         Locality: Banjara Hills         </div>`)[0];
+                popup_f354c4e5db5e15e9705e0adebf09a336.setContent(html_35eb3e030dd85f838e90799c8c7c7cbd);
+            
+        
+
+        marker_518629d781ee04605fa1b4f2f8e44387.bindPopup(popup_f354c4e5db5e15e9705e0adebf09a336)
+        ;
+
+        
+    
+    
+                marker_518629d781ee04605fa1b4f2f8e44387.setIcon(icon_9d8bdeebcb4e9dbb16df28a952ffd595);
+            
+    
+            var marker_c494b6fa2be351d24c30d0159c6ad814 = L.marker(
+                [17.4382631, 78.3978647],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_671a8f05992f55ab8405a7ccd5238767 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2cbaf659b7cec38f44316d3991d11e50 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c68fa89870a24f3217a1b0de6b16d07e = $(`<div id="html_c68fa89870a24f3217a1b0de6b16d07e" style="width: 100.0%; height: 100.0%;">         <b>AB's - Absolute Barbecues</b><br>         Rating: 4.9<br>         Cuisine: European, Mediterranean, North Indian<br>         Cost for two: 1500<br>         Locality: Jubilee Hills         </div>`)[0];
+                popup_2cbaf659b7cec38f44316d3991d11e50.setContent(html_c68fa89870a24f3217a1b0de6b16d07e);
+            
+        
+
+        marker_c494b6fa2be351d24c30d0159c6ad814.bindPopup(popup_2cbaf659b7cec38f44316d3991d11e50)
+        ;
+
+        
+    
+    
+                marker_c494b6fa2be351d24c30d0159c6ad814.setIcon(icon_671a8f05992f55ab8405a7ccd5238767);
+            
+    
+            var marker_11e859673895ea22415cdd072b829354 = L.marker(
+                [26.84615556, 75.8023],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_af3369943466950b6a3c9461dcf0787b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a75b46be37b8cf27e5df39c75b18aab7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7f186a3d6a873c1f41a334931a25d5d2 = $(`<div id="html_7f186a3d6a873c1f41a334931a25d5d2" style="width: 100.0%; height: 100.0%;">         <b>Zolocrust - Hotel Clarks Amer</b><br>         Rating: 4.9<br>         Cuisine: Italian, Bakery, Continental<br>         Cost for two: 2000<br>         Locality: Hotel Clarks Amer, Malviya Nagar         </div>`)[0];
+                popup_a75b46be37b8cf27e5df39c75b18aab7.setContent(html_7f186a3d6a873c1f41a334931a25d5d2);
+            
+        
+
+        marker_11e859673895ea22415cdd072b829354.bindPopup(popup_a75b46be37b8cf27e5df39c75b18aab7)
+        ;
+
+        
+    
+    
+                marker_11e859673895ea22415cdd072b829354.setIcon(icon_af3369943466950b6a3c9461dcf0787b);
+            
+    
+            var marker_d4153539d2c43d85da71be567069b658 = L.marker(
+                [22.55108374, 88.35412715],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_c67abcde79d370961e790bc26c7ba007 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe8a6d349954756666b23a4e860624a9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ee48665530843144e13669263ce88433 = $(`<div id="html_ee48665530843144e13669263ce88433" style="width: 100.0%; height: 100.0%;">         <b>Barbeque Nation</b><br>         Rating: 4.9<br>         Cuisine: North Indian, Chinese<br>         Cost for two: 1600<br>         Locality: Park Street Area         </div>`)[0];
+                popup_fe8a6d349954756666b23a4e860624a9.setContent(html_ee48665530843144e13669263ce88433);
+            
+        
+
+        marker_d4153539d2c43d85da71be567069b658.bindPopup(popup_fe8a6d349954756666b23a4e860624a9)
+        ;
+
+        
+    
+    
+                marker_d4153539d2c43d85da71be567069b658.setIcon(icon_c67abcde79d370961e790bc26c7ba007);
+            
+    
+            var marker_3d71f82dc36a5073c9a40b19b2e793f5 = L.marker(
+                [22.56935843, 88.43345214],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_127fd8d8f2d270f6a86424fdef753af9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c88f7568a34003deeda50ff1e0453d21 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e06932dfc44fa44582cd593f314298fa = $(`<div id="html_e06932dfc44fa44582cd593f314298fa" style="width: 100.0%; height: 100.0%;">         <b>Barbeque Nation</b><br>         Rating: 4.9<br>         Cuisine: North Indian, Chinese<br>         Cost for two: 1600<br>         Locality: Sector 5, Salt Lake         </div>`)[0];
+                popup_c88f7568a34003deeda50ff1e0453d21.setContent(html_e06932dfc44fa44582cd593f314298fa);
+            
+        
+
+        marker_3d71f82dc36a5073c9a40b19b2e793f5.bindPopup(popup_c88f7568a34003deeda50ff1e0453d21)
+        ;
+
+        
+    
+    
+                marker_3d71f82dc36a5073c9a40b19b2e793f5.setIcon(icon_127fd8d8f2d270f6a86424fdef753af9);
+            
+    
+            var marker_046e070eb4d6c858fb26111a2ae6e333 = L.marker(
+                [26.84850556, 80.92743056],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_ad747b296d207e3b7634830ee38c8659 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e61b1211304561e8517867380b33ecd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0824f60b6ae847dc91285e8ad99f2133 = $(`<div id="html_0824f60b6ae847dc91285e8ad99f2133" style="width: 100.0%; height: 100.0%;">         <b>Grandson of Tunday Kababi</b><br>         Rating: 4.9<br>         Cuisine: Mughlai, Lucknowi<br>         Cost for two: 300<br>         Locality: Aminabad         </div>`)[0];
+                popup_1e61b1211304561e8517867380b33ecd.setContent(html_0824f60b6ae847dc91285e8ad99f2133);
+            
+        
+
+        marker_046e070eb4d6c858fb26111a2ae6e333.bindPopup(popup_1e61b1211304561e8517867380b33ecd)
+        ;
+
+        
+    
+    
+                marker_046e070eb4d6c858fb26111a2ae6e333.setIcon(icon_ad747b296d207e3b7634830ee38c8659);
+            
+    
+            var marker_b20256d9332902c6c8c9ff6d677a0fb7 = L.marker(
+                [19.12008268, 72.90738534],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_1e59ba4e53211e534ba9471c37406712 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_573ab32223fedbe9837a58796c8daf31 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a3805c71801fd48ca8048ab413208acf = $(`<div id="html_a3805c71801fd48ca8048ab413208acf" style="width: 100.0%; height: 100.0%;">         <b>Mirchi And Mime</b><br>         Rating: 4.9<br>         Cuisine: North Indian, South Indian, Mughlai<br>         Cost for two: 1500<br>         Locality: Powai         </div>`)[0];
+                popup_573ab32223fedbe9837a58796c8daf31.setContent(html_a3805c71801fd48ca8048ab413208acf);
+            
+        
+
+        marker_b20256d9332902c6c8c9ff6d677a0fb7.bindPopup(popup_573ab32223fedbe9837a58796c8daf31)
+        ;
+
+        
+    
+    
+                marker_b20256d9332902c6c8c9ff6d677a0fb7.setIcon(icon_1e59ba4e53211e534ba9471c37406712);
+            
+    
+            var marker_6853bb2f608edf2695bf58dc243b7442 = L.marker(
+                [21.143272, 79.080247],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_ba3128fb3fb61ccae25e6b129acd389b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_975824678e681a9f02b552636dddd167 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_40a4eafc843fe7494c21a61157ab976d = $(`<div id="html_40a4eafc843fe7494c21a61157ab976d" style="width: 100.0%; height: 100.0%;">         <b>Barbeque Nation</b><br>         Rating: 4.9<br>         Cuisine: North Indian, European, Mediterranean<br>         Cost for two: 1600<br>         Locality: Sitabuldi         </div>`)[0];
+                popup_975824678e681a9f02b552636dddd167.setContent(html_40a4eafc843fe7494c21a61157ab976d);
+            
+        
+
+        marker_6853bb2f608edf2695bf58dc243b7442.bindPopup(popup_975824678e681a9f02b552636dddd167)
+        ;
+
+        
+    
+    
+                marker_6853bb2f608edf2695bf58dc243b7442.setIcon(icon_ba3128fb3fb61ccae25e6b129acd389b);
+            
+    
+            var marker_f292d28c9c5766173e48fb2bf0945eb2 = L.marker(
+                [28.6343484, 77.2221482],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_65a4447d4eef3d63f0563e0a0d5a75d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2f07b4c00c82e8a36d192b2e56a3d37e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c2641c102d13b951c06e972b4c3aca05 = $(`<div id="html_c2641c102d13b951c06e972b4c3aca05" style="width: 100.0%; height: 100.0%;">         <b>Naturals Ice Cream</b><br>         Rating: 4.9<br>         Cuisine: Ice Cream<br>         Cost for two: 150<br>         Locality: Connaught Place         </div>`)[0];
+                popup_2f07b4c00c82e8a36d192b2e56a3d37e.setContent(html_c2641c102d13b951c06e972b4c3aca05);
+            
+        
+
+        marker_f292d28c9c5766173e48fb2bf0945eb2.bindPopup(popup_2f07b4c00c82e8a36d192b2e56a3d37e)
+        ;
+
+        
+    
+    
+                marker_f292d28c9c5766173e48fb2bf0945eb2.setIcon(icon_65a4447d4eef3d63f0563e0a0d5a75d0);
+            
+    
+            var marker_1f568b114c575f866e0e8c1974d857cb = L.marker(
+                [28.570142, 77.257106],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_d6ac49e2685097fee4ef51f2474ba73e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_50c3311b0d2755f63b6b44ef8afb9a9b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_026506bcee5f38d25ec324a613e1a052 = $(`<div id="html_026506bcee5f38d25ec324a613e1a052" style="width: 100.0%; height: 100.0%;">         <b>Indian Accent - The Manor</b><br>         Rating: 4.9<br>         Cuisine: Modern Indian<br>         Cost for two: 4000<br>         Locality: Friends Colony         </div>`)[0];
+                popup_50c3311b0d2755f63b6b44ef8afb9a9b.setContent(html_026506bcee5f38d25ec324a613e1a052);
+            
+        
+
+        marker_1f568b114c575f866e0e8c1974d857cb.bindPopup(popup_50c3311b0d2755f63b6b44ef8afb9a9b)
+        ;
+
+        
+    
+    
+                marker_1f568b114c575f866e0e8c1974d857cb.setIcon(icon_d6ac49e2685097fee4ef51f2474ba73e);
+            
+    
+            var marker_9d80afba5a3b153ce18f2f84928388e8 = L.marker(
+                [28.6182446, 77.2186451],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_77b75f62d09731936976e15d04d42280 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a4d4644f33d4ecb91e6582b00781c4d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bbbd3ee849534279fc157088d0a7a9e3 = $(`<div id="html_bbbd3ee849534279fc157088d0a7a9e3" style="width: 100.0%; height: 100.0%;">         <b>Masala Library</b><br>         Rating: 4.9<br>         Cuisine: Modern Indian<br>         Cost for two: 5000<br>         Locality: Janpath         </div>`)[0];
+                popup_8a4d4644f33d4ecb91e6582b00781c4d.setContent(html_bbbd3ee849534279fc157088d0a7a9e3);
+            
+        
+
+        marker_9d80afba5a3b153ce18f2f84928388e8.bindPopup(popup_8a4d4644f33d4ecb91e6582b00781c4d)
+        ;
+
+        
+    
+    
+                marker_9d80afba5a3b153ce18f2f84928388e8.setIcon(icon_77b75f62d09731936976e15d04d42280);
+            
+    
+            var marker_b05bfb1f812df96c143ec6cb7468e9ff = L.marker(
+                [-6.168466667, 106.7285083],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_ce04bd1b89c051058966921b78aaf9aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0559b3388c31fe3090dd4e37d3a1898f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6a3d6a8f2b0f556d78e262e614c02b95 = $(`<div id="html_6a3d6a8f2b0f556d78e262e614c02b95" style="width: 100.0%; height: 100.0%;">         <b>Talaga Sampireun</b><br>         Rating: 4.9<br>         Cuisine: Sunda, Indonesian<br>         Cost for two: 200000<br>         Locality: Cengkareng         </div>`)[0];
+                popup_0559b3388c31fe3090dd4e37d3a1898f.setContent(html_6a3d6a8f2b0f556d78e262e614c02b95);
+            
+        
+
+        marker_b05bfb1f812df96c143ec6cb7468e9ff.bindPopup(popup_0559b3388c31fe3090dd4e37d3a1898f)
+        ;
+
+        
+    
+    
+                marker_b05bfb1f812df96c143ec6cb7468e9ff.setIcon(icon_ce04bd1b89c051058966921b78aaf9aa);
+            
+    
+            var marker_7b4711b39c128b600225524b975d4e0b = L.marker(
+                [-6.101298, 106.800144],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_ed82930389eceda7379e0496193d5d9b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8796b9efe2df9d12192c53266a208e0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d9141d1c75661cf24d6f6c0ffa0e35f = $(`<div id="html_2d9141d1c75661cf24d6f6c0ffa0e35f" style="width: 100.0%; height: 100.0%;">         <b>Sushi Masa</b><br>         Rating: 4.9<br>         Cuisine: Sushi, Japanese<br>         Cost for two: 500000<br>         Locality: Penjaringan         </div>`)[0];
+                popup_f8796b9efe2df9d12192c53266a208e0.setContent(html_2d9141d1c75661cf24d6f6c0ffa0e35f);
+            
+        
+
+        marker_7b4711b39c128b600225524b975d4e0b.bindPopup(popup_f8796b9efe2df9d12192c53266a208e0)
+        ;
+
+        
+    
+    
+                marker_7b4711b39c128b600225524b975d4e0b.setIcon(icon_ed82930389eceda7379e0496193d5d9b);
+            
+    
+            var marker_4efba82f5f9617ac73d8754bd6b78243 = L.marker(
+                [-6.12685982, 106.8335532],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_2cadd411719f423fbb519af6fa59e8ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f5681fe32129b1b3dfc918b365c2b1a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f630c3bb296a34a21388581682b53b14 = $(`<div id="html_f630c3bb296a34a21388581682b53b14" style="width: 100.0%; height: 100.0%;">         <b>Talaga Sampireun</b><br>         Rating: 4.9<br>         Cuisine: Sunda, Indonesian<br>         Cost for two: 200000<br>         Locality: Taman Impian Jaya Ancol, Ancol         </div>`)[0];
+                popup_0f5681fe32129b1b3dfc918b365c2b1a.setContent(html_f630c3bb296a34a21388581682b53b14);
+            
+        
+
+        marker_4efba82f5f9617ac73d8754bd6b78243.bindPopup(popup_0f5681fe32129b1b3dfc918b365c2b1a)
+        ;
+
+        
+    
+    
+                marker_4efba82f5f9617ac73d8754bd6b78243.setIcon(icon_2cadd411719f423fbb519af6fa59e8ae);
+            
+    
+            var marker_0c7b026cd8a8687e58a8737a3907bf9c = L.marker(
+                [-6.269913889, 106.7261194],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_16f205098baa89c314060f278fa48b68 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0b3e694e99abb65c980d6cb25635c60b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_64c249d934d46835d1613ef405724fb7 = $(`<div id="html_64c249d934d46835d1613ef405724fb7" style="width: 100.0%; height: 100.0%;">         <b>Talaga Sampireun</b><br>         Rating: 4.9<br>         Cuisine: Sunda, Indonesian<br>         Cost for two: 200000<br>         Locality: Pondok Aren         </div>`)[0];
+                popup_0b3e694e99abb65c980d6cb25635c60b.setContent(html_64c249d934d46835d1613ef405724fb7);
+            
+        
+
+        marker_0c7b026cd8a8687e58a8737a3907bf9c.bindPopup(popup_0b3e694e99abb65c980d6cb25635c60b)
+        ;
+
+        
+    
+    
+                marker_0c7b026cd8a8687e58a8737a3907bf9c.setIcon(icon_16f205098baa89c314060f278fa48b68);
+            
+    
+            var marker_1724d34a2514bda071e4abac425ac921 = L.marker(
+                [-36.84418841, 174.7686903],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_40f12ae440ab3d97f767aeeab2b547c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_64683c7acd62d2b33fa7c03722320a99 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4777574c8569771d4af16ebc25627ea5 = $(`<div id="html_4777574c8569771d4af16ebc25627ea5" style="width: 100.0%; height: 100.0%;">         <b>Milse</b><br>         Rating: 4.9<br>         Cuisine: Desserts<br>         Cost for two: 50<br>         Locality: Britomart         </div>`)[0];
+                popup_64683c7acd62d2b33fa7c03722320a99.setContent(html_4777574c8569771d4af16ebc25627ea5);
+            
+        
+
+        marker_1724d34a2514bda071e4abac425ac921.bindPopup(popup_64683c7acd62d2b33fa7c03722320a99)
+        ;
+
+        
+    
+    
+                marker_1724d34a2514bda071e4abac425ac921.setIcon(icon_40f12ae440ab3d97f767aeeab2b547c9);
+            
+    
+            var marker_26950defd3e9315b4cfa52d6ddd9684e = L.marker(
+                [-36.84604966, 174.768986],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_13603cc256b7a304042785ced476366c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb5337fddbae86e1e514e152b019b8ca = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1a38f1bda0a47cddb59485793ec1ce56 = $(`<div id="html_1a38f1bda0a47cddb59485793ec1ce56" style="width: 100.0%; height: 100.0%;">         <b>Miann</b><br>         Rating: 4.9<br>         Cuisine: Desserts<br>         Cost for two: 25<br>         Locality: Fort Street         </div>`)[0];
+                popup_fb5337fddbae86e1e514e152b019b8ca.setContent(html_1a38f1bda0a47cddb59485793ec1ce56);
+            
+        
+
+        marker_26950defd3e9315b4cfa52d6ddd9684e.bindPopup(popup_fb5337fddbae86e1e514e152b019b8ca)
+        ;
+
+        
+    
+    
+                marker_26950defd3e9315b4cfa52d6ddd9684e.setIcon(icon_13603cc256b7a304042785ced476366c);
+            
+    
+            var marker_a95e01904a08678c8d4c6686f59acdd4 = L.marker(
+                [51.512069, -0.138343],
+                {
+}
+            ).addTo(map_dfa8477248d0cac799b28b53c92479e6);
+        
+    
+            var icon_ee676ea62d2cb3b467f74a8299817147 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_87c536d19354d3491c19ed3c43bec8f3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6dbedaf57b6beb27c5a51c7b09273808 = $(`<div id="html_6dbedaf57b6beb27c5a51c7b09273808" style="width: 100.0%; height: 100.0%;">         <b>Flat Iron</b><br>         Rating: 4.9<br>         Cuisine: Steak<br>         Cost for two: 35<br>         Locality: Beak Street, Soho         </div>`)[0];
+                popup_87c536d19354d3491c19ed3c43bec8f3.setContent(html_6dbedaf57b6beb27c5a51c7b09273808);
+            
+        
+
+        marker_a95e01904a08678c8d4c6686f59acdd4.bindPopup(popup_87c536d19354d3491c19ed3c43bec8f3)
+        ;
+
+        
+    
+    
+                marker_a95e01904a08678c8d4c6686f59acdd4.setIcon(icon_ee676ea62d2cb3b467f74a8299817147);
+            
+</script>
+</html>

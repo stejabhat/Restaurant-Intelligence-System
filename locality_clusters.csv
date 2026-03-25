@@ -1,0 +1,1209 @@
+Locality,Aggregate rating,Average Cost for two,Restaurant_Count,Cuisine_Diversity,Has Online delivery,Has Table booking,Votes,Cluster,Cluster_Label
+" ILD Trade Centre Mall, Sohna Road",3.05,575.0,2,4,0.5,0.5,48.0,0,Budget Food Hubs 🍔
+"12th Square Building, Banjara Hills",4.3,1500.0,1,3,1.0,1.0,3374.0,0,Budget Food Hubs 🍔
+"A Hotel, Gurdev Nagar",3.6,800.0,1,3,0.0,0.0,93.0,1,Underserved Locations 🌱
+"ARSS Mall, Paschim Vihar",3.1,500.0,1,5,0.0,0.0,117.0,1,Underserved Locations 🌱
+Aaya Nagar,0.0,500.0,1,1,0.0,0.0,2.0,1,Underserved Locations 🌱
+"Abu Dhabi Mall, Tourist Club Area  (Al Zahiyah)",4.6,225.0,2,1,0.5,0.0,291.5,1,Underserved Locations 🌱
+Abu Shagara,3.933333333333333,91.66666666666667,3,6,1.0,0.0,289.0,1,Underserved Locations 🌱
+"Acropolis Mall, Kasba ",4.4,1300.0,2,6,1.0,0.0,1024.0,1,Underserved Locations 🌱
+Adajan Gam,3.933333333333333,733.3333333333334,3,7,0.0,0.0,165.66666666666666,1,Underserved Locations 🌱
+Adchini,3.2923076923076926,823.0769230769231,13,15,0.6153846153846154,0.38461538461538464,120.0,2,Delivery-Oriented Areas 🚚
+Addition Hills,4.2,1000.0,1,1,0.0,1.0,458.0,0,Budget Food Hubs 🍔
+"Aditya Mega Mall, Karkardooma",3.275,775.0,4,7,0.5,0.5,108.5,0,Budget Food Hubs 🍔
+Adyar,4.2,800.0,1,3,1.0,1.0,1810.0,0,Budget Food Hubs 🍔
+Aerocity,1.6,712.5,4,9,0.0,0.25,15.25,1,Underserved Locations 🌱
+Aggar Nagar,3.5,1500.0,1,3,0.0,0.0,17.0,1,Underserved Locations 🌱
+"Aggarwal City Mall, Pitampura",3.033333333333333,900.0,3,4,0.6666666666666666,0.6666666666666666,42.0,0,Budget Food Hubs 🍔
+"Aggarwal City Plaza, Rohini",3.04,620.0,5,9,0.6,0.2,118.8,1,Underserved Locations 🌱
+Agra Cantt,3.6666666666666665,683.3333333333334,3,2,0.0,0.0,101.66666666666667,1,Underserved Locations 🌱
+Ain Khalid,3.4,150.0,1,2,0.0,0.0,74.0,1,Underserved Locations 🌱
+Akashwani,3.6,800.0,1,4,0.0,0.0,240.0,1,Underserved Locations 🌱
+Al Barari,3.9,280.0,1,4,0.0,1.0,927.0,0,Budget Food Hubs 🍔
+Al Dhafrah,4.35,110.0,2,5,0.5,0.5,347.5,0,Budget Food Hubs 🍔
+Al Doha Al Jadeeda,3.4,80.0,1,1,0.0,0.0,350.0,1,Underserved Locations 🌱
+"Al Emadi Financial Square, Al Hilal",4.6,300.0,1,1,0.0,0.0,348.0,1,Underserved Locations 🌱
+Al Ghanim,4.0,60.0,1,4,0.0,0.0,322.0,1,Underserved Locations 🌱
+Al Hilal,4.2,170.0,1,1,0.0,0.0,189.0,1,Underserved Locations 🌱
+Al Karama,4.199999999999999,90.0,2,2,1.0,1.0,1364.5,0,Budget Food Hubs 🍔
+Al Khan,4.3,65.0,1,3,0.0,0.0,316.0,1,Underserved Locations 🌱
+Al Majaz,4.033333333333333,83.33333333333333,3,5,0.6666666666666666,0.0,183.66666666666666,1,Underserved Locations 🌱
+Al Mareija,4.15,85.0,2,5,1.0,0.0,348.0,1,Underserved Locations 🌱
+Al Muntazah,3.8,100.0,1,3,0.0,0.0,263.0,1,Underserved Locations 🌱
+Al Mushrif,4.2,100.0,1,2,0.0,0.0,228.0,1,Underserved Locations 🌱
+Al Nahda,3.3,65.0,2,5,0.0,0.0,148.0,1,Underserved Locations 🌱
+Al Nasr,3.8,220.0,1,2,0.0,0.0,155.0,1,Underserved Locations 🌱
+Al Nud,4.2,60.0,1,2,0.0,0.0,444.0,1,Underserved Locations 🌱
+"Al Qasba, Al Khan",4.2,160.0,1,2,1.0,0.0,265.0,1,Underserved Locations 🌱
+"Al Wahda Mall, Al Wahda",4.35,205.0,2,3,0.0,0.0,251.5,1,Underserved Locations 🌱
+Alaknanda,2.346875,440.625,32,18,0.28125,0.0,32.40625,2,Delivery-Oriented Areas 🚚
+"Alam Sutera Town Center, Serpong Utara",3.7,300000.0,1,1,0.0,0.0,155.0,3,Premium Dining Zones 💎
+Albany,3.5631578947368423,20.263157894736842,19,19,0.0,0.0,87.15789473684211,2,Delivery-Oriented Areas 🚚
+"Albemarle Street, Mayfair",4.7,80.0,1,3,0.0,1.0,214.0,0,Budget Food Hubs 🍔
+Alkapuri,4.1,887.5,8,10,0.0,0.0,199.125,1,Underserved Locations 🌱
+Alum Rock,2.8,10.0,1,1,0.0,0.0,26.0,1,Underserved Locations 🌱
+Ambavadi,4.2,900.0,1,6,0.0,0.0,1582.0,1,Underserved Locations 🌱
+"Ambience Mall, Gurgaon",4.15,1700.0,2,5,1.0,1.0,1344.5,0,Budget Food Hubs 🍔
+"Ambience Mall, Vasant Kunj",3.4250000000000003,983.3333333333334,12,23,0.5,0.3333333333333333,205.0,2,Delivery-Oriented Areas 🚚
+Ames,4.7,25.0,2,5,0.0,0.0,797.5,1,Underserved Locations 🌱
+Aminabad,4.9,300.0,1,2,0.0,0.0,1057.0,1,Underserved Locations 🌱
+Anand Lok,3.8,925.0,2,7,0.5,0.5,1205.5,0,Budget Food Hubs 🍔
+Anand Vihar,2.1095238095238096,384.5238095238095,42,17,0.16666666666666666,0.0,31.285714285714285,2,Delivery-Oriented Areas 🚚
+Anand Wali Goan,3.6666666666666665,666.6666666666666,3,2,0.0,0.0,97.33333333333333,1,Underserved Locations 🌱
+Anandpuri,3.5,500.0,1,4,0.0,0.0,42.0,1,Underserved Locations 🌱
+"Andaz Delhi, Aerocity",3.0,1500.0,1,2,0.0,1.0,4.0,0,Budget Food Hubs 🍔
+"Anil Plaza, Christian Basti",4.25,1100.0,2,5,0.0,0.0,377.0,1,Underserved Locations 🌱
+Anjuna,4.566666666666666,1300.0,3,5,0.0,0.0,447.0,1,Underserved Locations 🌱
+"Anjuna Beach, Anjuna",3.5,1500.0,1,5,0.0,0.0,1681.0,1,Underserved Locations 🌱
+Anna Nagar East,4.1,775.0,2,7,1.0,1.0,1011.5,0,Budget Food Hubs 🍔
+"Ansal Plaza Mall, Greater Noida",2.52,590.0,5,5,0.2,0.2,23.8,1,Underserved Locations 🌱
+"Ansal Plaza Mall, Khel Gaon Marg",3.75,1450.0,8,12,0.375,0.375,109.375,0,Budget Food Hubs 🍔
+"Ansal Plaza Mall, Palam Vihar",2.25,187.5,4,4,0.0,0.0,5.25,1,Underserved Locations 🌱
+Arambol,4.6,800.0,1,2,0.0,0.0,302.0,1,Underserved Locations 🌱
+"Archer Street, Soho",4.5,45.0,1,1,0.0,0.0,571.0,1,Underserved Locations 🌱
+Ardee City,0.47368421052631576,434.2105263157895,19,14,0.15789473684210525,0.0,4.052631578947368,2,Delivery-Oriented Areas 🚚
+Arera Colony,3.94,450.0,5,4,0.0,0.0,178.0,1,Underserved Locations 🌱
+"Armada AVM, S�_���_t�_z�_, Yenimahalle",4.2,70.0,1,1,0.0,0.0,134.0,1,Underserved Locations 🌱
+Armidale,3.5,20.0,1,2,0.0,0.0,25.0,1,Underserved Locations 🌱
+Arya Nagar,3.3,550.0,1,2,0.0,0.0,148.0,1,Underserved Locations 🌱
+Asa Norte,3.575,47.5,4,5,0.0,0.0,9.25,1,Underserved Locations 🌱
+Asa Sul,2.966666666666667,100.0,6,6,0.0,0.0,8.0,1,Underserved Locations 🌱
+Asaf Ali Road,2.033333333333333,366.6666666666667,3,3,0.0,0.0,6.0,1,Underserved Locations 🌱
+Ashok Nagar,3.85,762.5,4,9,0.25,0.25,253.25,1,Underserved Locations 🌱
+Ashok Vihar Phase 1,1.7166666666666666,390.27777777777777,36,12,0.1388888888888889,0.027777777777777776,27.333333333333332,2,Delivery-Oriented Areas 🚚
+Ashok Vihar Phase 2,3.3785714285714286,767.8571428571429,14,10,0.5714285714285714,0.35714285714285715,167.35714285714286,0,Budget Food Hubs 🍔
+Ashok Vihar Phase 3,3.3909090909090907,500.0,11,9,0.18181818181818182,0.0,44.09090909090909,1,Underserved Locations 🌱
+Ashram Road,3.7,1800.0,1,3,0.0,0.0,1315.0,1,Underserved Locations 🌱
+Asmal۱mescit,4.7,50.0,1,1,0.0,0.0,1311.0,1,Underserved Locations 🌱
+Assi Ghat,3.55,575.0,2,3,0.0,0.0,104.0,1,Underserved Locations 🌱
+Athens,4.2,19.0,20,20,0.0,0.0,637.5,2,Delivery-Oriented Areas 🚚
+Athlone,3.7,294.0,1,2,0.0,0.0,22.0,1,Underserved Locations 🌱
+Athwa,4.033333333333334,616.6666666666666,3,6,0.0,0.0,222.33333333333334,1,Underserved Locations 🌱
+Attavar,3.6,600.0,1,1,0.0,0.0,209.0,1,Underserved Locations 🌱
+Augusta,4.14,29.0,15,22,0.0,0.0,427.06666666666666,2,Delivery-Oriented Areas 🚚
+Auroville,3.8,575.0,2,3,0.0,0.0,343.0,1,Underserved Locations 🌱
+Azad Nagar,4.0,800.0,1,1,0.0,0.0,5145.0,1,Underserved Locations 🌱
+"BGC Stopover Pavillion, Bonifacio Global City",4.5,600.0,1,3,0.0,0.0,118.0,1,Underserved Locations 🌱
+"BMC Bhawani Mall, Sahid Nagar",4.0,525.0,2,2,0.0,0.0,334.0,1,Underserved Locations 🌱
+BRS Nagar,4.1,1400.0,1,2,0.0,0.0,191.0,1,Underserved Locations 🌱
+Badarpur Border,1.911111111111111,227.77777777777777,9,6,0.0,0.0,6.0,1,Underserved Locations 🌱
+Badkal Lake,0.0,300.0,1,1,0.0,0.0,0.0,1,Underserved Locations 🌱
+Baga,4.1000000000000005,1166.6666666666667,3,5,0.0,0.0,1319.3333333333333,1,Underserved Locations 🌱
+Bajaj Nagar,3.8599999999999994,410.0,5,7,0.4,0.0,63.4,1,Underserved Locations 🌱
+"Balewadi High Street, Balewadi",4.5,1500.0,1,2,0.0,1.0,1099.0,0,Budget Food Hubs 🍔
+Balgat,4.4,85.0,2,2,0.0,0.0,168.0,1,Underserved Locations 🌱
+Balingup,3.2,20.0,1,1,0.0,0.0,21.0,1,Underserved Locations 🌱
+Ballygunge,4.325,1100.0,4,9,0.25,0.5,1058.0,0,Budget Food Hubs 🍔
+Balmatta,3.7142857142857144,700.0,7,10,0.0,0.0,242.28571428571428,1,Underserved Locations 🌱
+Balmoral,4.3,40.0,1,1,0.0,0.0,133.0,1,Underserved Locations 🌱
+"Bambalapitiya, Colombo 04",2.9,1900.0,2,3,0.0,0.0,179.0,1,Underserved Locations 🌱
+Baner,3.95,1600.0,2,5,0.5,0.5,441.0,0,Budget Food Hubs 🍔
+Banjara Hills,4.800000000000001,1650.0,2,7,0.5,0.5,1066.0,0,Budget Food Hubs 🍔
+Barakhamba Road,2.40625,440.625,16,13,0.375,0.0625,111.625,2,Delivery-Oriented Areas 🚚
+Barra da Tijuca,4.0,140.0,1,3,0.0,0.0,7.0,1,Underserved Locations 🌱
+Barsha 2,4.5,150.0,1,2,0.0,1.0,307.0,0,Budget Food Hubs 🍔
+"Barwa Towers, Al Sadd",4.9,250.0,1,1,0.0,0.0,182.0,1,Underserved Locations 🌱
+"Basant Lok Market, Vasant Vihar",3.2199999999999998,900.0,15,15,0.6,0.3333333333333333,125.0,2,Delivery-Oriented Areas 🚚
+Basant Nagar,3.65,500.0,2,2,0.0,0.0,248.0,1,Underserved Locations 🌱
+"Bayfront Avenue, Downtown Core",3.4,300.0,1,3,0.0,0.0,34.0,1,Underserved Locations 🌱
+"Bayfront Subzone, Downtown Core",4.0,270.0,1,2,0.0,0.0,33.0,1,Underserved Locations 🌱
+"Beak Street, Soho",4.9,35.0,1,1,0.0,0.0,309.0,1,Underserved Locations 🌱
+Beaverdale,4.5,40.0,1,3,0.0,0.0,674.0,1,Underserved Locations 🌱
+Bebek,4.9,30.0,1,1,0.0,0.0,1042.0,1,Underserved Locations 🌱
+Beechworth,4.6,20.0,1,2,0.0,0.0,237.0,1,Underserved Locations 🌱
+"Bela Vista, Centro",4.45,250.0,2,4,0.0,0.0,33.0,1,Underserved Locations 🌱
+"Bellagio, Ashok Vihar Phase 2",3.3000000000000003,1200.0,3,5,1.0,1.0,138.33333333333334,0,Budget Food Hubs 🍔
+"Best Western Skycity Hotel, Sector 15, Gurgaon",2.8499999999999996,2000.0,2,4,0.0,1.0,14.0,0,Budget Food Hubs 🍔
+"Best Western Taurus Hotel, Mahipalpur",2.7,1500.0,1,3,0.0,1.0,9.0,0,Budget Food Hubs 🍔
+Betalbatim,4.4,1600.0,1,4,0.0,0.0,1115.0,1,Underserved Locations 🌱
+Bettendorf,4.220000000000001,25.0,5,11,0.0,0.0,142.4,1,Underserved Locations 🌱
+Be��ikta�� Merkez,4.2,80.0,1,2,0.0,0.0,874.0,1,Underserved Locations 🌱
+Bhavathi,4.2,500.0,1,1,0.0,0.0,281.0,1,Underserved Locations 🌱
+Bhawar Kuan,3.9,1075.0,2,5,0.0,0.0,169.0,1,Underserved Locations 🌱
+Bhelupur,3.5,416.6666666666667,3,4,0.0,0.0,93.66666666666667,1,Underserved Locations 🌱
+Bhikaji Cama Place,2.7555555555555555,594.4444444444445,9,12,0.3333333333333333,0.1111111111111111,37.666666666666664,1,Underserved Locations 🌱
+"Bishopsgate, City Of London",4.9,55.0,1,1,0.0,0.0,706.0,1,Underserved Locations 🌱
+Blackfoot,3.7,10.0,1,2,0.0,0.0,104.0,1,Underserved Locations 🌱
+"BluPetal Hotel, Koramangala",4.1,1300.0,1,2,1.0,1.0,2416.0,0,Budget Food Hubs 🍔
+Bodakdev,4.34,700.0,5,9,0.8,0.0,554.8,1,Underserved Locations 🌱
+Bogor Timur,3.7,70000.0,1,3,0.0,0.0,783.0,1,Underserved Locations 🌱
+Bogor Utara,4.0,250000.0,1,2,0.0,0.0,1159.0,3,Premium Dining Zones 💎
+Boise,4.266666666666667,26.666666666666668,18,19,0.0,0.0,529.1666666666666,2,Delivery-Oriented Areas 🚚
+"Bon Vivant, College Road",3.55,600.0,2,3,0.0,0.0,113.0,1,Underserved Locations 🌱
+Bonaire,3.9,25.0,1,3,0.0,0.0,146.0,1,Underserved Locations 🌱
+Bonifacio Global City,4.4,1500.0,1,4,0.0,1.0,392.0,0,Budget Food Hubs 🍔
+Borivali East,4.0,1000.0,1,1,0.0,0.0,156.0,1,Underserved Locations 🌱
+Borivali West,4.05,925.0,2,8,0.5,1.0,1126.5,0,Budget Food Hubs 🍔
+"Boundary Street, Shoreditch",4.5,55.0,1,3,0.0,0.0,305.0,1,Underserved Locations 🌱
+Brahmaputra Shopping Complex,3.525,300.0,4,6,0.5,0.0,268.75,1,Underserved Locations 🌱
+Braselton,4.4,25.0,1,3,0.0,0.0,239.0,1,Underserved Locations 🌱
+"Bras�_lia Shopping, Asa Norte",4.2,230.0,1,1,0.0,0.0,17.0,1,Underserved Locations 🌱
+Brindleyplace,3.7,15.0,1,2,0.0,0.0,13.0,1,Underserved Locations 🌱
+"Brindleyplace, Broad Street",4.0,60.0,1,2,0.0,1.0,133.0,0,Budget Food Hubs 🍔
+Britomart,4.566666666666666,45.0,3,3,0.0,0.0,600.6666666666666,1,Underserved Locations 🌱
+"Broadwick Street, Soho",4.7,90.0,1,2,0.0,1.0,1326.0,0,Budget Food Hubs 🍔
+Brooklyn,4.3999999999999995,376.6666666666667,3,5,0.0,0.0,201.33333333333334,1,Underserved Locations 🌱
+Bryanston,4.4,350.0,2,4,0.0,0.0,523.0,1,Underserved Locations 🌱
+"Bryanston Shopping Centre, Bryanston",4.4,400.0,1,6,0.0,0.0,499.0,1,Underserved Locations 🌱
+"Bullring Shopping Centre, Southside",3.8333333333333335,38.333333333333336,3,4,0.0,0.3333333333333333,32.0,1,Underserved Locations 🌱
+C G Road,3.8,1000.0,1,5,1.0,0.0,63.0,1,Underserved Locations 🌱
+C Scheme,4.233333333333333,1141.6666666666667,6,13,0.6666666666666666,0.0,695.1666666666666,1,Underserved Locations 🌱
+CBD,4.1000000000000005,230.0,3,4,0.0,0.0,345.0,1,Underserved Locations 🌱
+CIDCO,3.3285714285714287,700.0,7,8,0.0,0.0,59.285714285714285,1,Underserved Locations 🌱
+"CITY WALK, Al Safa",4.5,200.0,1,2,0.0,1.0,909.0,0,Budget Food Hubs 🍔
+"CMR Central Mall, Maddilapalem",4.6,600.0,1,2,0.0,0.0,289.0,1,Underserved Locations 🌱
+Caddebostan,4.9,130.0,1,1,0.0,0.0,522.0,1,Underserved Locations 🌱
+Calangute,3.7,800.0,1,3,0.0,0.0,1221.0,1,Underserved Locations 🌱
+"Calangute Beach, Calangute",4.3,1300.0,1,3,0.0,0.0,918.0,1,Underserved Locations 🌱
+Calhoun,4.166666666666667,20.0,3,5,0.0,0.0,122.33333333333333,1,Underserved Locations 🌱
+Camac Street Area,4.4,1400.0,1,4,0.0,1.0,1484.0,0,Budget Food Hubs 🍔
+Candolim,4.0,750.0,2,4,0.0,0.0,507.5,1,Underserved Locations 🌱
+"Cantonment Road, Outram",3.8,500.0,1,3,0.0,0.0,33.0,1,Underserved Locations 🌱
+"Caravan Complex, Al Hilal",3.6,110.0,1,1,0.0,0.0,115.0,1,Underserved Locations 🌱
+Cavelossim,4.6,1100.0,1,4,0.0,0.0,555.0,1,Underserved Locations 🌱
+"Cavendish Square, Claremont",4.1,300.0,1,2,0.0,0.0,88.0,1,Underserved Locations 🌱
+Cedar Falls,3.646153846153846,21.53846153846154,13,20,0.0,0.0,110.46153846153847,2,Delivery-Oriented Areas 🚚
+Cedar Rapids,4.125,25.0,8,13,0.0,0.0,283.125,1,Underserved Locations 🌱
+Cengkareng,4.9,200000.0,1,2,0.0,0.0,1662.0,3,Premium Dining Zones 💎
+"Centaur Hotel, Aerocity",0.0,1500.0,1,1,0.0,0.0,2.0,1,Underserved Locations 🌱
+"Central Arcade, DLF Phase 2, Gurgaon",3.9,500.0,1,2,1.0,0.0,415.0,1,Underserved Locations 🌱
+"Central Plaza Mall, Golf Course Road",3.5,760.0,10,16,0.9,0.3,121.4,2,Delivery-Oriented Areas 🚚
+"Centre Stage Mall, Sector 18",3.1,1575.0,4,14,0.25,0.75,311.75,0,Budget Food Hubs 🍔
+Centro,4.8,100.0,1,2,0.0,0.0,29.0,1,Underserved Locations 🌱
+"Century City Mall, Poblacion, Makati City",4.8,1100.0,1,3,0.0,1.0,314.0,0,Budget Food Hubs 🍔
+Chamrajpura,3.6666666666666665,663.3333333333334,3,4,0.0,0.0,191.66666666666666,1,Underserved Locations 🌱
+Chanakyapuri,2.7,740.625,32,21,0.0625,0.1875,50.71875,2,Delivery-Oriented Areas 🚚
+Chander Nagar,3.085714285714286,350.0,7,6,0.0,0.0,11.428571428571429,1,Underserved Locations 🌱
+Chandigarh Industrial Area,3.7,850.0,1,4,1.0,0.0,665.0,1,Underserved Locations 🌱
+Chandmari,4.4,550.0,2,1,0.0,0.0,208.0,1,Underserved Locations 🌱
+Chandni Chowk,2.7567164179104475,263.43283582089555,67,13,0.014925373134328358,0.0,99.70149253731343,2,Delivery-Oriented Areas 🚚
+Chandrasekharpur,4.25,700.0,4,10,0.0,0.0,172.75,1,Underserved Locations 🌱
+"Charlotte Street, Fitzrovia",4.6,60.0,1,2,0.0,0.0,436.0,1,Underserved Locations 🌱
+Charmwood Village,1.4666666666666668,308.3333333333333,6,4,0.0,0.0,3.8333333333333335,1,Underserved Locations 🌱
+Chatham-Kent,3.7,25.0,1,2,0.0,0.0,176.0,1,Underserved Locations 🌱
+Chatsworth,3.9,10.0,1,2,0.0,0.0,66.0,1,Underserved Locations 🌱
+Chawri Bazar,3.8000000000000003,162.5,12,7,0.0,0.0,117.5,1,Underserved Locations 🌱
+Cheetham Hill,3.3,25.0,2,5,0.0,0.0,18.5,1,Underserved Locations 🌱
+Chelsea,4.7,230.0,1,1,0.0,0.0,320.0,1,Underserved Locations 🌱
+Chhatarpur,2.7,500.0,1,3,1.0,0.0,23.0,1,Underserved Locations 🌱
+Chicalthana,3.3,850.0,1,4,0.0,0.0,65.0,1,Underserved Locations 🌱
+"Chinatown, Outram",3.1,80.0,1,1,0.0,0.0,34.0,1,Underserved Locations 🌱
+Chittaranjan Park,2.45,441.30434782608694,46,18,0.30434782608695654,0.08695652173913043,56.891304347826086,2,Delivery-Oriented Areas 🚚
+Chittoor Road,4.6,1000.0,1,1,0.0,0.0,289.0,1,Underserved Locations 🌱
+"Chokhi Dhani Village Resort, Tonk Road",4.3,1600.0,1,1,0.0,0.0,1478.0,1,Underserved Locations 🌱
+Christian Basti,4.275,1275.0,4,7,0.0,0.0,191.25,1,Underserved Locations 🌱
+Chubbuck,3.5,45.0,1,3,0.0,0.0,83.0,1,Underserved Locations 🌱
+Chukkuwala,3.7,650.0,2,3,0.0,0.0,108.5,1,Underserved Locations 🌱
+Church Street District,4.4,40.0,1,2,0.0,0.0,981.0,1,Underserved Locations 🌱
+"Cinnamon Gardens, Colombo 07",3.825,2375.0,4,6,0.0,0.0,140.75,1,Underserved Locations 🌱
+"City Center, Parijat Nagar",3.8,1500.0,1,4,0.0,0.0,117.0,1,Underserved Locations 🌱
+City Centre,4.4,42.5,2,2,0.0,0.0,124.0,1,Underserved Locations 🌱
+"City Centre Mall, Rohini",3.4,1200.0,1,3,0.0,1.0,134.0,0,Budget Food Hubs 🍔
+"City Hall, Downtown Core",3.8,430.0,1,1,0.0,0.0,35.0,1,Underserved Locations 🌱
+City Light,4.133333333333333,733.3333333333334,3,6,0.0,0.0,288.6666666666667,1,Underserved Locations 🌱
+"City Square Mall, Rajouri Garden",3.1666666666666665,1583.3333333333333,3,5,0.3333333333333333,1.0,405.6666666666667,0,Budget Food Hubs 🍔
+City and Suburban,4.9,1540.0,1,2,0.0,0.0,441.0,1,Underserved Locations 🌱
+Civil Lines,2.9476190476190474,563.0952380952381,42,23,0.14285714285714285,0.07142857142857142,90.73809523809524,2,Delivery-Oriented Areas 🚚
+Claremont,3.9,250.0,1,3,0.0,0.0,239.0,1,Underserved Locations 🌱
+Clarkesville,4.1,10.0,1,3,0.0,0.0,235.0,1,Underserved Locations 🌱
+Clatskanie,4.3,10.0,1,3,0.0,0.0,96.0,1,Underserved Locations 🌱
+Clearwater,4.6,25.0,1,3,0.0,0.0,1321.0,1,Underserved Locations 🌱
+Clive,4.05,25.0,2,4,0.0,0.0,453.5,1,Underserved Locations 🌱
+Cochrane,3.1,25.0,1,2,0.0,0.0,6.0,1,Underserved Locations 🌱
+College Road,3.45,531.25,8,5,0.0,0.0,109.0,1,Underserved Locations 🌱
+Colmore Business District,4.5,120.0,1,1,0.0,0.0,265.0,1,Underserved Locations 🌱
+Columbus,4.010526315789474,26.05263157894737,19,21,0.0,0.0,271.1578947368421,2,Delivery-Oriented Areas 🚚
+"Community Centre, New Friends Colony",2.927777777777778,666.6666666666666,18,14,0.2777777777777778,0.16666666666666666,84.27777777777777,2,Delivery-Oriented Areas 🚚
+"Conduit Street, Mayfair",4.5,100.0,1,2,0.0,0.0,148.0,1,Underserved Locations 🌱
+Connaught Place,3.6868852459016392,1175.0,122,45,0.4262295081967213,0.4426229508196721,1050.0737704918033,2,Delivery-Oriented Areas 🚚
+Consola�_��o,3.5999999999999996,85.0,2,2,0.0,0.0,10.0,1,Underserved Locations 🌱
+Consort,3.0,25.0,1,2,0.0,0.0,6.0,1,Underserved Locations 🌱
+Copacabana,4.466666666666667,106.66666666666667,3,6,0.0,0.0,21.333333333333332,1,Underserved Locations 🌱
+Coralville,3.9499999999999997,25.0,2,4,0.0,0.0,160.5,1,Underserved Locations 🌱
+"Country Inn & Suites By Carlson, Udyog Vihar",3.5,2200.0,1,3,0.0,1.0,32.0,0,Budget Food Hubs 🍔
+"Country Inn & Suites by Carlson, Gurgaon",3.8,1500.0,1,3,0.0,1.0,91.0,0,Budget Food Hubs 🍔
+"Country Inn & Suites by Carlson, Sector 12",3.25,1400.0,2,4,0.0,1.0,22.0,0,Budget Food Hubs 🍔
+"Country Inn & Suites, Sohna Road",3.4,1300.0,1,4,0.0,1.0,19.0,0,Budget Food Hubs 🍔
+"Courtyard By Marriott, Satellite",3.6,1400.0,1,4,0.0,0.0,375.0,1,Underserved Locations 🌱
+"Courtyard by Marriott Agra, Tajganj",4.0,2000.0,1,2,0.0,0.0,45.0,1,Underserved Locations 🌱
+"Courtyard by Marriott, Sushant Lok",1.6,2600.0,2,3,0.0,0.0,4.5,1,Underserved Locations 🌱
+Covent Garden,4.1,30.0,1,2,0.0,1.0,316.0,0,Budget Food Hubs 🍔
+"Crescent Square Mall, Rohini",3.15,937.5,4,6,0.75,0.25,123.5,1,Underserved Locations 🌱
+"Cross Point Mall, DLF Phase 4",3.9125,1387.5,8,15,0.5,0.75,230.125,0,Budget Food Hubs 🍔
+"Cross River Mall, Karkardooma",3.3200000000000003,730.0,5,8,0.8,0.4,127.2,0,Budget Food Hubs 🍔
+"Crown Interiorz Mall, Sector 35, Faridabad",2.5666666666666664,733.3333333333334,12,14,0.5,0.0,133.58333333333334,2,Delivery-Oriented Areas 🚚
+"Crown Plaza Mall, Sector 15, Faridabad",2.925,600.0,4,7,0.5,0.25,26.25,1,Underserved Locations 🌱
+"Crowne Plaza Abu Dhabi, Al Markaziya",4.4,350.0,1,5,1.0,1.0,246.0,0,Budget Food Hubs 🍔
+"Crowne Plaza Hotel, Rohini",3.6,1750.0,2,4,0.0,1.0,59.5,0,Budget Food Hubs 🍔
+"Crowne Plaza, Mayur Vihar Phase 1",3.35,2500.0,2,4,0.0,1.0,63.5,0,Budget Food Hubs 🍔
+"Crowne Plaza, Sector 29",3.8,4250.0,2,4,0.0,1.0,156.0,0,Budget Food Hubs 🍔
+"Cyber Greens, DLF Cyber City",2.8,700.0,1,3,1.0,0.0,191.0,1,Underserved Locations 🌱
+"Cyber Hub, DLF Cyber City",3.860975609756098,1321.9512195121952,41,36,0.5121951219512195,0.5365853658536586,882.560975609756,2,Delivery-Oriented Areas 🚚
+"D Mall, Netaji Subhash Place",3.4799999999999995,690.0,5,10,0.4,0.4,189.6,0,Budget Food Hubs 🍔
+"D'arblay Street, Soho",4.5,40.0,1,2,0.0,0.0,313.0,1,Underserved Locations 🌱
+"DB City, Maharana Pratap Nagar",4.033333333333333,883.3333333333334,3,3,0.0,0.0,159.33333333333334,1,Underserved Locations 🌱
+"DDA Market, Kalu Sarai, Hauz Khas",1.5,200.0,2,3,0.0,0.0,2.5,1,Underserved Locations 🌱
+DIFC,4.9,500.0,1,1,0.0,1.0,322.0,0,Budget Food Hubs 🍔
+"DLF City Centre Mall, Shalimar Bagh",2.58,430.0,5,5,0.0,0.0,34.0,1,Underserved Locations 🌱
+DLF Cyber City,3.46,1120.0,5,8,0.4,0.4,248.2,0,Budget Food Hubs 🍔
+"DLF Emporio Mall, Vasant Kunj",3.65,1550.0,2,6,0.0,0.5,100.5,0,Budget Food Hubs 🍔
+"DLF Galleria, DLF Phase 4",3.5823529411764703,767.6470588235294,17,18,0.7058823529411765,0.23529411764705882,188.7058823529412,2,Delivery-Oriented Areas 🚚
+"DLF Mall of India, Sector 18,  Noida",3.8419354838709676,946.7741935483871,31,30,0.3870967741935484,0.3225806451612903,267.0,2,Delivery-Oriented Areas 🚚
+"DLF Mega Mall, DLF Phase 1",2.8066666666666666,696.6666666666666,15,18,0.4,0.06666666666666667,69.06666666666666,2,Delivery-Oriented Areas 🚚
+DLF Phase 1,2.855555555555555,579.6296296296297,27,26,0.4444444444444444,0.0,98.44444444444444,2,Delivery-Oriented Areas 🚚
+DLF Phase 2,0.38,370.0,10,9,0.1,0.0,30.0,2,Delivery-Oriented Areas 🚚
+DLF Phase 3,3.201449275362319,440.57971014492756,69,26,0.6666666666666666,0.028985507246376812,57.05797101449275,2,Delivery-Oriented Areas 🚚
+DLF Phase 4,3.804761904761905,750.0,21,23,1.0,0.09523809523809523,162.57142857142858,2,Delivery-Oriented Areas 🚚
+DLF Phase 5,3.675,400.0,4,8,1.0,0.0,53.5,1,Underserved Locations 🌱
+"DLF Place Mall, Saket",3.6999999999999997,937.5,12,21,0.4166666666666667,0.16666666666666666,493.3333333333333,2,Delivery-Oriented Areas 🚚
+"DLF Promenade Mall, Vasant Kunj",3.7615384615384615,573.0769230769231,13,15,0.38461538461538464,0.0,149.69230769230768,1,Underserved Locations 🌱
+"DLF South Point Mall, Golf Course Road",3.7066666666666666,1120.0,15,19,0.4666666666666667,0.6666666666666666,194.66666666666666,0,Budget Food Hubs 🍔
+"DLF South Square, Sarojini Nagar",2.557142857142857,571.4285714285714,7,15,0.42857142857142855,0.14285714285714285,77.42857142857143,2,Delivery-Oriented Areas 🚚
+"DLF Star Mall, Sector 30",4.15,2300.0,2,4,0.5,0.5,153.0,0,Budget Food Hubs 🍔
+"DT City Centre Mall, MG Road",3.042857142857143,814.2857142857143,7,7,0.7142857142857143,0.2857142857142857,173.57142857142858,0,Budget Food Hubs 🍔
+"DT Mega Mall, DLF Phase 1",3.3600000000000003,710.0,5,6,1.0,0.2,44.4,1,Underserved Locations 🌱
+Dago,4.2,150000.0,1,3,0.0,0.0,22.0,1,Underserved Locations 🌱
+Dahlonega,4.0200000000000005,22.0,5,11,0.0,0.0,173.6,1,Underserved Locations 🌱
+"Dalma Mall, Mussafah Sanaiya",4.0,120.0,1,4,1.0,1.0,355.0,0,Budget Food Hubs 🍔
+Dalton,4.0375,17.5,8,10,0.0,0.0,129.25,1,Underserved Locations 🌱
+Daryaganj,1.8348837209302327,383.72093023255815,43,12,0.06976744186046512,0.046511627906976744,59.97674418604651,2,Delivery-Oriented Areas 🚚
+Dashaswmedh Road,3.6666666666666665,300.0,3,3,0.0,0.0,64.66666666666667,1,Underserved Locations 🌱
+Davenport,3.546666666666667,25.333333333333332,15,13,0.0,0.0,154.0,1,Underserved Locations 🌱
+Dayal Bagh,0.0,200.0,1,1,0.0,0.0,3.0,1,Underserved Locations 🌱
+De Waterkant,4.0,200.0,1,4,0.0,0.0,185.0,1,Underserved Locations 🌱
+Deansgate,4.2,70.0,2,4,0.0,0.0,378.0,1,Underserved Locations 🌱
+Deccan Gymkhana,4.8,1000.0,1,2,0.0,0.0,2510.0,1,Underserved Locations 🌱
+Defence Colony,3.21046511627907,741.2790697674419,86,36,0.5697674418604651,0.27906976744186046,181.37209302325581,2,Delivery-Oriented Areas 🚚
+"Dehiwala, Colombo",3.5,1500.0,1,3,0.0,0.0,80.0,1,Underserved Locations 🌱
+Deira City Centre Area,4.9,160.0,1,2,0.0,1.0,641.0,0,Budget Food Hubs 🍔
+Delhi Cantt.,0.0,325.0,4,8,0.0,0.0,0.75,1,Underserved Locations 🌱
+Delhi University-GTB Nagar,2.7384615384615385,484.61538461538464,65,21,0.38461538461538464,0.12307692307692308,299.84615384615387,2,Delivery-Oriented Areas 🚚
+"Devraj Niwas, Bani Park",4.0,1800.0,1,7,0.0,0.0,916.0,1,Underserved Locations 🌱
+Dhantoli,4.3,1100.0,1,4,0.0,0.0,270.0,1,Underserved Locations 🌱
+Dharampeth,3.9333333333333336,450.0,3,3,0.6666666666666666,0.0,147.66666666666666,1,Underserved Locations 🌱
+Dicky Beach,3.6,7.0,1,3,0.0,0.0,29.0,1,Underserved Locations 🌱
+Digbeth,3.8,20.0,1,2,0.0,0.0,38.0,1,Underserved Locations 🌱
+Dikmen,4.5,100.0,1,1,0.0,0.0,231.0,1,Underserved Locations 🌱
+"Dilli Haat, INA",3.225,492.5,20,17,0.05,0.05,55.3,2,Delivery-Oriented Areas 🚚
+Dilshad Garden,1.7105263157894737,406.140350877193,57,16,0.15789473684210525,0.017543859649122806,21.75438596491228,2,Delivery-Oriented Areas 🚚
+Disney World Area,4.5,45.0,1,1,0.0,0.0,1151.0,1,Underserved Locations 🌱
+Disney: Downtown Disney,4.5,42.5,2,4,0.0,0.0,1061.5,1,Underserved Locations 🌱
+Dispur,4.1,500.0,1,3,0.0,0.0,124.0,1,Underserved Locations 🌱
+"District Centre, Janakpuri",2.9499999999999997,733.3333333333334,6,7,0.5,0.5,78.5,0,Budget Food Hubs 🍔
+Diwalipura,3.8,800.0,1,3,0.0,0.0,107.0,1,Underserved Locations 🌱
+Doora,4.2,300.0,1,1,0.0,0.0,392.0,1,Underserved Locations 🌱
+"DoubleTree by Hilton, Sector 56",3.5,2500.0,2,3,0.0,1.0,55.0,0,Budget Food Hubs 🍔
+Downtown,4.2,30.0,6,12,0.0,0.0,585.1666666666666,1,Underserved Locations 🌱
+Downtown St Petersburg,4.225,25.0,4,11,0.0,0.0,1139.0,1,Underserved Locations 🌱
+Dr. Zakir Hussain Marg,2.9,300.0,1,2,0.0,0.0,7.0,1,Underserved Locations 🌱
+Dubai Media City,4.8,160.0,1,2,0.0,1.0,2510.0,0,Budget Food Hubs 🍔
+Dubuque,3.535,23.75,20,16,0.0,0.0,101.05,2,Delivery-Oriented Areas 🚚
+Durga Puri,2.9,350.0,1,1,0.0,0.0,8.0,1,Underserved Locations 🌱
+"Duxton Hill, Outram",3.9,315.0,1,1,0.0,0.0,33.0,1,Underserved Locations 🌱
+Dwaraka Nagar,4.25,450.0,2,4,0.0,0.0,250.0,1,Underserved Locations 🌱
+East Ballina,4.1,20.0,1,1,0.0,0.0,56.0,1,Underserved Locations 🌱
+East Patel Nagar,2.648,501.0,50,21,0.34,0.12,52.06,2,Delivery-Oriented Areas 🚚
+East Village,4.5,17.5,2,5,0.0,0.0,901.5,1,Underserved Locations 🌱
+East of Kailash,1.4285714285714286,389.4642857142857,56,25,0.26785714285714285,0.017857142857142856,20.696428571428573,2,Delivery-Oriented Areas 🚚
+Edappally,4.1,475.0,2,1,0.5,0.0,471.5,1,Underserved Locations 🌱
+Edgbaston,4.0,50.0,1,2,0.0,0.0,40.0,1,Underserved Locations 🌱
+"Edsa Shangri-La, Ortigas, Mandaluyong City",4.4,4000.0,1,4,0.0,1.0,270.0,0,Budget Food Hubs 🍔
+"Elante Mall, Chandigarh Industrial Area",4.12,1440.0,5,13,0.2,0.0,679.2,1,Underserved Locations 🌱
+"Eldeco Station 1 Mall, Sector 12, Faridabad",1.4,225.0,2,3,0.0,0.0,7.0,1,Underserved Locations 🌱
+Elgin,4.0,1800.0,1,2,1.0,1.0,911.0,0,Budget Food Hubs 🍔
+Ellis Bridge,4.5,400.0,2,5,0.0,0.0,431.5,1,Underserved Locations 🌱
+Emek,4.4,60.0,1,2,0.0,0.0,296.0,1,Underserved Locations 🌱
+Emirg��n,4.2,75.0,1,3,0.0,0.0,877.0,1,Underserved Locations 🌱
+"Epicuria Food Mall, Nehru Place",3.338095238095238,969.047619047619,21,25,0.47619047619047616,0.23809523809523808,354.7142857142857,2,Delivery-Oriented Areas 🚚
+"Eros Hotel, Nehru Place",3.72,2990.0,5,8,0.0,0.6,70.4,0,Budget Food Hubs 🍔
+Essex Farms,3.5,1200.0,3,9,0.0,0.3333333333333333,167.33333333333334,1,Underserved Locations 🌱
+Evans,4.075,23.75,4,5,0.0,0.0,300.75,1,Underserved Locations 🌱
+"Express Avenue Mall,  Royapettah",4.8,1700.0,1,4,1.0,1.0,1262.0,0,Budget Food Hubs 🍔
+Faerie Glen,4.05,445.0,2,14,0.0,0.0,85.0,1,Underserved Locations 🌱
+Fairground,4.1,70.0,1,2,0.0,0.0,476.0,1,Underserved Locations 🌱
+Fatmawati,4.6,165000.0,1,5,0.0,0.0,1476.0,3,Premium Dining Zones 💎
+Federal Street,4.699999999999999,75.0,2,4,0.0,0.0,647.0,1,Underserved Locations 🌱
+Fereej Bin Mahmoud,4.3,50.0,1,1,0.0,0.0,211.0,1,Underserved Locations 🌱
+Fernley,3.7,10.0,1,1,0.0,0.0,83.0,1,Underserved Locations 🌱
+Feroze Shah Road,2.1,150.0,2,3,0.0,0.0,1505.5,1,Underserved Locations 🌱
+Festival City,4.5,300.0,1,2,0.0,0.0,1388.0,1,Underserved Locations 🌱
+Flaxton,3.5,30.0,1,2,0.0,0.0,37.0,1,Underserved Locations 🌱
+Flowery Branch,4.066666666666666,25.0,3,5,0.0,0.0,151.0,1,Underserved Locations 🌱
+Forrest,3.7,20.0,1,2,0.0,0.0,29.0,1,Underserved Locations 🌱
+Fort,4.2,1500.0,1,3,0.0,0.0,1606.0,1,Underserved Locations 🌱
+Fort Kochi,4.2,600.0,1,2,0.0,0.0,659.0,1,Underserved Locations 🌱
+Fort Oglethorpe,4.366666666666666,20.0,3,4,0.0,0.0,147.0,1,Underserved Locations 🌱
+Fort Street,4.9,25.0,1,1,0.0,0.0,281.0,1,Underserved Locations 🌱
+"Fort, Colombo 01",4.0,4000.0,1,2,0.0,0.0,166.0,1,Underserved Locations 🌱
+"Fortune Inn Grazia, Sector 27, Noida",3.3,1750.0,2,3,0.0,1.0,47.0,0,Budget Food Hubs 🍔
+"Fortune Select Excalibur, Sohna Road",3.8,1500.0,2,3,0.0,0.5,76.5,0,Budget Food Hubs 🍔
+"Fortune Select Global, MG Road",2.6,2500.0,1,3,0.0,1.0,20.0,0,Budget Food Hubs 🍔
+Fountainbridge,3.9,30.0,1,2,0.0,0.0,63.0,1,Underserved Locations 🌱
+Fraser Road Area,3.475,1050.0,4,5,0.0,0.0,89.5,1,Underserved Locations 🌱
+Friends Colony,4.050000000000001,2325.0,2,2,0.0,0.0,974.5,1,Underserved Locations 🌱
+"Fun City Mall, Prashant Vihar",0.0,433.3333333333333,3,5,0.3333333333333333,0.0,1.0,1,Underserved Locations 🌱
+GTB Nagar,1.5921052631578947,440.7894736842105,38,16,0.15789473684210525,0.10526315789473684,65.23684210526316,2,Delivery-Oriented Areas 🚚
+Gachibowli,3.8,1500.0,1,5,0.0,1.0,144.0,0,Budget Food Hubs 🍔
+Gainesville,4.333333333333333,20.0,6,8,0.0,0.0,349.0,1,Underserved Locations 🌱
+Gajapati Nagar,3.7,850.0,1,3,0.0,0.0,118.0,1,Underserved Locations 🌱
+"Galeria River, Copacabana",4.8,60.0,1,1,0.0,0.0,19.0,1,Underserved Locations 🌱
+"Gandaria City Mall, Gandaria",3.9,200000.0,1,1,0.0,0.0,137.0,3,Premium Dining Zones 💎
+Gandhi Nagar,3.3,1000.0,1,2,0.0,0.0,65.0,1,Underserved Locations 🌱
+Gandhipuram,4.6,800.0,1,3,1.0,0.0,202.0,1,Underserved Locations 🌱
+"Ganga Shopping Complex, Sector 29",2.8125,737.5,8,7,0.625,0.125,93.75,1,Underserved Locations 🌱
+"Garden of Five Senses, Saket",4.2,3300.0,1,3,0.0,1.0,1561.0,0,Budget Food Hubs 🍔
+Gardens,4.45,300.0,2,3,0.0,0.0,318.5,1,Underserved Locations 🌱
+"Gardens Galleria, Sector 38 Noida",1.8857142857142857,867.8571428571429,14,16,0.2857142857142857,0.2857142857142857,105.92857142857143,2,Delivery-Oriented Areas 🚚
+Garsfontein,4.3,300.0,1,1,0.0,0.0,116.0,1,Underserved Locations 🌱
+Gazi Osman Pa��a,4.466666666666667,210.0,3,4,0.0,0.0,102.33333333333333,1,Underserved Locations 🌱
+Geeta Colony,1.3588235294117648,322.05882352941177,34,9,0.0,0.0,9.088235294117647,2,Delivery-Oriented Areas 🚚
+"Ghanem Business Center, Fereej Bin Mahmoud",4.0,150.0,1,2,0.0,0.0,180.0,1,Underserved Locations 🌱
+Ghatlodia,4.3,900.0,1,3,0.0,0.0,325.0,1,Underserved Locations 🌱
+"Ginger Hotel, Vivek Vihar",2.0,1200.0,2,3,0.0,0.5,378.5,0,Budget Food Hubs 🍔
+"Glenfair Boulevard, Lynnwood  ",3.8,300.0,1,3,0.0,0.0,57.0,1,Underserved Locations 🌱
+"Global Foyer Mall, Golf Course Road",3.642857142857143,1192.857142857143,7,12,0.2857142857142857,0.42857142857142855,376.7142857142857,0,Budget Food Hubs 🍔
+Godaulia,4.1,150.0,1,1,0.0,0.0,158.0,1,Underserved Locations 🌱
+Gokulam,3.6333333333333333,516.6666666666666,3,6,0.0,0.0,289.6666666666667,1,Underserved Locations 🌱
+Golambar,3.425,525.0,4,10,0.0,0.0,56.0,1,Underserved Locations 🌱
+"Golden Square, City Light",3.7,800.0,1,3,0.0,0.0,209.0,1,Underserved Locations 🌱
+"Goldfinch Hotel, Balmatta",3.5,1500.0,1,2,0.0,0.0,183.0,1,Underserved Locations 🌱
+Golf Course,0.0,500.0,1,1,0.0,0.0,0.0,1,Underserved Locations 🌱
+Golf Course Road,3.559259259259259,990.7407407407408,27,24,0.6296296296296297,0.2962962962962963,127.51851851851852,2,Delivery-Oriented Areas 🚚
+Golpark,4.2,800.0,1,2,0.0,0.0,2584.0,1,Underserved Locations 🌱
+Gomti Nagar,4.116666666666666,795.8333333333334,12,14,0.0,0.0,325.8333333333333,1,Underserved Locations 🌱
+Gopalapuram,4.2,450.0,1,2,1.0,0.0,191.0,1,Underserved Locations 🌱
+"Gourmet Hub, Pashim Vihar",3.4,500.0,1,2,1.0,0.0,33.0,1,Underserved Locations 🌱
+"Grand Hotel, MG Road",4.2,1000.0,1,4,0.0,0.0,394.0,1,Underserved Locations 🌱
+"Grand Indonesia Mall, Thamrin",4.35,500000.0,2,5,0.0,0.0,1200.5,3,Premium Dining Zones 💎
+Greater Kailash (GK) 1,3.696969696969697,900.0,66,32,0.6212121212121212,0.24242424242424243,160.16666666666666,2,Delivery-Oriented Areas 🚚
+Greater Kailash (GK) 2,3.553030303030303,912.8787878787879,66,36,0.5606060606060606,0.3333333333333333,210.5151515151515,2,Delivery-Oriented Areas 🚚
+Greater Kailash (GK) 3,3.4200000000000004,910.0,5,8,0.4,0.4,75.2,0,Budget Food Hubs 🍔
+Greater Noida,1.8631578947368421,468.42105263157896,38,17,0.39473684210526316,0.13157894736842105,15.868421052631579,2,Delivery-Oriented Areas 🚚
+Greater South Side,4.1,10.0,1,1,0.0,0.0,218.0,1,Underserved Locations 🌱
+Green Park,2.4347826086956523,677.6086956521739,46,25,0.391304347826087,0.2391304347826087,116.19565217391305,2,Delivery-Oriented Areas 🚚
+Green Point,3.733333333333333,333.3333333333333,3,6,0.0,0.0,292.3333333333333,1,Underserved Locations 🌱
+"Greenlyn Village, Menlopark, Near Lynnwood",4.4,200.0,1,5,0.0,0.0,301.0,1,Underserved Locations 🌱
+Greenside,4.3,300.0,1,3,0.0,0.0,180.0,1,Underserved Locations 🌱
+Grovetown,4.2,10.0,1,1,0.0,0.0,300.0,1,Underserved Locations 🌱
+Gujranwala Town,2.0153846153846153,403.84615384615387,39,14,0.02564102564102564,0.02564102564102564,26.17948717948718,2,Delivery-Oriented Areas 🚚
+Gulmohar Colony,3.8,600.0,1,2,0.0,0.0,98.0,1,Underserved Locations 🌱
+Gurdev Nagar,3.9,1200.0,3,7,0.0,0.0,124.0,1,Underserved Locations 🌱
+Gurukul,4.05,650.0,2,7,1.0,0.0,588.0,1,Underserved Locations 🌱
+G��vea,4.9,100.0,1,2,0.0,0.0,40.0,1,Underserved Locations 🌱
+HIG-LIG,4.1,250.0,1,3,0.0,0.0,152.0,1,Underserved Locations 🌱
+"Haji Lane, Rochor",4.2,20.0,1,1,0.0,0.0,29.0,1,Underserved Locations 🌱
+Halwan Suburb,3.8,130.0,1,2,1.0,0.0,227.0,1,Underserved Locations 🌱
+Hamilton,4.4,40.0,1,3,0.0,0.0,235.0,1,Underserved Locations 🌱
+Hampankatta,3.6,500.0,1,2,0.0,0.0,84.0,1,Underserved Locations 🌱
+Handsworth,3.6,30.0,1,1,0.0,0.0,9.0,1,Underserved Locations 🌱
+Harborne,4.2,30.0,1,1,0.0,0.0,55.0,1,Underserved Locations 🌱
+Harmu,3.45,700.0,2,5,0.0,0.0,66.0,1,Underserved Locations 🌱
+"Harsha Mall, Greater Noida",2.9,433.3333333333333,3,2,0.6666666666666666,0.0,27.0,1,Underserved Locations 🌱
+Hathi Gate,4.0,100.0,1,1,0.0,0.0,52.0,1,Underserved Locations 🌱
+Hathibarkala Salwala,4.0,800.0,3,9,0.0,0.0,240.0,1,Underserved Locations 🌱
+Hauz Khas,2.5067567567567566,497.2972972972973,74,26,0.36486486486486486,0.0945945945945946,74.47297297297297,2,Delivery-Oriented Areas 🚚
+Hauz Khas Village,3.845833333333333,1402.0833333333333,24,22,0.625,0.6666666666666666,1357.2083333333333,2,Delivery-Oriented Areas 🚚
+"Havelock Town, Colombo 05",4.15,2400.0,2,5,0.0,0.0,113.5,1,Underserved Locations 🌱
+Haymarket,4.5,25.0,1,1,0.0,0.0,799.0,1,Underserved Locations 🌱
+Hazratganj,4.166666666666667,600.0,3,7,0.0,0.0,395.0,1,Underserved Locations 🌱
+Helen,3.475,21.25,4,6,0.0,0.0,129.75,1,Underserved Locations 🌱
+Henderson,4.5,45.0,1,1,0.0,0.0,213.0,1,Underserved Locations 🌱
+Hepburn Springs,3.8,13.5,2,5,0.0,0.0,142.5,1,Underserved Locations 🌱
+Heritage Town,3.7,250.0,1,3,0.0,0.0,36.0,1,Underserved Locations 🌱
+"Hill Road, Bandra West",4.1,1000.0,1,6,1.0,1.0,2040.0,0,Budget Food Hubs 🍔
+"Hillcrest, Bukit Timah",4.1,100.0,1,1,0.0,0.0,35.0,1,Underserved Locations 🌱
+Hindpiri,3.5666666666666664,500.0,3,4,0.0,0.0,192.0,1,Underserved Locations 🌱
+Hitech City,4.3,1250.0,2,7,1.0,0.5,1617.5,0,Budget Food Hubs 🍔
+Holiday Inn Express & Suites,4.3,1900.0,1,3,0.0,1.0,860.0,0,Budget Food Hubs 🍔
+"Holiday Inn Jaipur City Centre, Bais Godam",4.4,2400.0,2,5,0.0,0.0,364.0,1,Underserved Locations 🌱
+"Holiday Inn, Aerocity",3.3,1000.0,1,1,0.0,0.0,30.0,1,Underserved Locations 🌱
+"Holiday Inn, Mayur Vihar",3.55,1900.0,2,6,0.5,1.0,151.0,0,Budget Food Hubs 🍔
+"Hong Kong Bazaar Mall, Sector 57, Gurgaon",3.0,466.6666666666667,3,9,0.6666666666666666,0.0,111.0,1,Underserved Locations 🌱
+"Hotel Broadway, Daryaganj",3.65,1550.0,2,6,0.0,0.5,183.5,0,Budget Food Hubs 🍔
+"Hotel Capitol Hill, Hindpiri",3.7,1000.0,1,3,0.0,0.0,116.0,1,Underserved Locations 🌱
+"Hotel City Park, Pitampura",3.3499999999999996,2250.0,2,3,0.0,1.0,139.0,0,Budget Food Hubs 🍔
+"Hotel Clark Inn, Sector 15",1.4,1400.0,2,2,0.0,1.0,4.5,0,Budget Food Hubs 🍔
+"Hotel Clarks Amer, Malviya Nagar",4.9,2000.0,1,3,1.0,0.0,322.0,1,Underserved Locations 🌱
+"Hotel Classic Diplomat, Mahipalpur",0.0,900.0,2,4,0.0,1.0,0.5,0,Budget Food Hubs 🍔
+"Hotel De Pondicherry, White Town",3.5,1400.0,1,3,0.0,0.0,328.0,1,Underserved Locations 🌱
+"Hotel Express Towers, Alkapuri",4.0,600.0,1,1,0.0,0.0,191.0,1,Underserved Locations 🌱
+"Hotel Golf View, Sector 37, Noida",1.0,1500.0,3,4,0.0,1.0,2.3333333333333335,0,Budget Food Hubs 🍔
+"Hotel Green Olive, Nirala Bazar",3.6,1000.0,1,4,0.0,0.0,73.0,1,Underserved Locations 🌱
+"Hotel GreenPark, Vizag",4.4,1300.0,1,6,0.0,0.0,73.0,1,Underserved Locations 🌱
+"Hotel Grenville, MG Road",1.4,1050.0,2,3,0.0,0.5,8.5,0,Budget Food Hubs 🍔
+"Hotel Haute.Monde, Sector 15",2.8,1150.0,2,4,0.0,1.0,9.5,0,Budget Food Hubs 🍔
+"Hotel Intercontinental Doha, Westbay",3.7,500.0,1,1,0.0,0.0,58.0,1,Underserved Locations 🌱
+"Hotel Maurya, Lodipur",3.7,1600.0,1,4,0.0,0.0,43.0,1,Underserved Locations 🌱
+"Hotel Novotel, Maharani Peta",4.1,1700.0,1,2,0.0,0.0,125.0,1,Underserved Locations 🌱
+"Hotel Regent Grand, Karol Bagh",1.5,750.0,2,3,0.0,0.5,4.0,0,Budget Food Hubs 🍔
+Hotel Royal Cliff,4.0,1500.0,1,2,0.0,0.0,54.0,1,Underserved Locations 🌱
+"Hotel Saffron Kiran, Faridabad",0.0,1400.0,3,4,0.0,0.6666666666666666,0.0,0,Budget Food Hubs 🍔
+"Hotel Shangri-La, Sudirman",4.6,800000.0,1,3,0.0,0.0,873.0,3,Premium Dining Zones 💎
+"Hotel The Royal Plaza, Janpath",3.4166666666666665,2750.0,6,10,0.0,0.8333333333333334,79.16666666666667,0,Budget Food Hubs 🍔
+"Hotel Unique, Jardim Paulista",4.8,300.0,1,2,0.0,0.0,59.0,1,Underserved Locations 🌱
+"Huda City Centre Metro Station, Sector 29, Gurgaon",3.557142857142857,592.8571428571429,7,8,0.8571428571428571,0.0,241.14285714285714,1,Underserved Locations 🌱
+Huskisson,4.1,20.0,1,2,0.0,0.0,40.0,1,Underserved Locations 🌱
+Hyatt Place Gurgaon,1.9,1800.0,2,2,0.0,1.0,36.5,0,Budget Food Hubs 🍔
+"Hyatt Regency, Bhikaji Cama Place",3.8000000000000003,3333.3333333333335,6,10,0.0,0.8333333333333334,252.16666666666666,0,Budget Food Hubs 🍔
+"Hyatt Regency, Rajguru Nagar",4.3,2000.0,1,3,0.0,0.0,87.0,1,Underserved Locations 🌱
+Hyde Park,4.26,46.0,5,8,0.0,0.0,1201.0,1,Underserved Locations 🌱
+I-Drive/Universal,4.475,58.75,4,6,0.0,0.0,1353.25,1,Underserved Locations 🌱
+"IBIS Hotel, Golf Course Road",2.7,1000.0,1,3,0.0,1.0,96.0,0,Budget Food Hubs 🍔
+IIT Kanpur,3.5,600.0,1,2,0.0,0.0,43.0,1,Underserved Locations 🌱
+INA,2.4,450.0,4,9,0.25,0.0,35.75,1,Underserved Locations 🌱
+INA Colony,3.5,416.6666666666667,3,3,0.0,0.0,89.66666666666667,1,Underserved Locations 🌱
+IP Extension,1.823404255319149,400.0,47,16,0.2978723404255319,0.0851063829787234,35.53191489361702,2,Delivery-Oriented Areas 🚚
+"ITC Maurya, Chanakyapuri",3.733333333333333,3533.3333333333335,6,11,0.0,0.0,520.1666666666666,1,Underserved Locations 🌱
+"ITC Mughal, Tajganj",4.15,2500.0,2,2,0.0,0.0,87.0,1,Underserved Locations 🌱
+ITO,3.25,350.0,4,5,0.0,0.0,44.5,1,Underserved Locations 🌱
+Illovo,4.2,250.0,1,1,0.0,0.0,581.0,1,Underserved Locations 🌱
+India Gate,1.6833333333333333,391.6666666666667,6,6,0.0,0.0,49.166666666666664,1,Underserved Locations 🌱
+Indian Rocks/Indian Shores,4.2,40.0,1,3,0.0,0.0,1363.0,1,Underserved Locations 🌱
+Indiranagar,4.316666666666666,1433.3333333333333,6,10,0.5,0.3333333333333333,3305.6666666666665,0,Budget Food Hubs 🍔
+Indirapuram,2.66,290.0,5,5,0.4,0.0,46.8,1,Underserved Locations 🌱
+Indraprastha Colony,0.0,100.0,1,1,0.0,0.0,2.0,1,Underserved Locations 🌱
+"Infiniti Hotel, Vijay Nagar",4.1,1950.0,1,2,0.0,0.0,37.0,1,Underserved Locations 🌱
+"International Business Center, Piplod",4.2,1400.0,1,3,0.0,0.0,319.0,1,Underserved Locations 🌱
+Inverloch,3.7,7.0,1,3,0.0,0.0,100.0,1,Underserved Locations 🌱
+Iowa City,4.188888888888889,26.666666666666668,9,11,0.0,0.0,403.0,1,Underserved Locations 🌱
+Ipanema,4.7,126.66666666666667,3,5,0.0,0.0,30.333333333333332,1,Underserved Locations 🌱
+Itaim Bibi,2.8333333333333335,83.33333333333333,3,4,0.0,0.0,11.666666666666666,1,Underserved Locations 🌱
+Ittige Gudu,3.8,1700.0,1,3,0.0,0.0,162.0,1,Underserved Locations 🌱
+"JMD Kohinoor Mall, Greater Kailash",3.38,620.0,5,7,0.8,0.4,176.6,0,Budget Food Hubs 🍔
+"JMD Megapolis Mall, Sohna Road",3.4,300.0,1,2,1.0,0.0,41.0,1,Underserved Locations 🌱
+"JMD Regent Arcade Mall, MG Road",3.2,1425.0,2,4,0.0,1.0,80.5,0,Budget Food Hubs 🍔
+JNU,2.5100000000000002,325.0,10,8,0.1,0.0,61.0,1,Underserved Locations 🌱
+JP Nagar,4.6,600.0,1,3,0.0,0.0,781.0,1,Underserved Locations 🌱
+JW Marriott New Delhi,3.3,4500.0,1,1,0.0,1.0,15.0,0,Budget Food Hubs 🍔
+Jagadamba Junction,3.7,300.0,1,2,0.0,0.0,240.0,1,Underserved Locations 🌱
+Jail Road,2.5590163934426227,384.42622950819674,61,17,0.2459016393442623,0.03278688524590164,28.78688524590164,2,Delivery-Oriented Areas 🚚
+"Jaipuria Plaza, Sector 26, Noida",2.9692307692307693,457.6923076923077,13,10,0.6153846153846154,0.07692307692307693,115.53846153846153,1,Underserved Locations 🌱
+Jakhan,4.3999999999999995,916.6666666666666,3,4,0.0,0.0,70.33333333333333,1,Underserved Locations 🌱
+Jama Masjid,2.465384615384615,319.2307692307692,26,10,0.0,0.0,285.46153846153845,2,Delivery-Oriented Areas 🚚
+Janakpuri,3.3152173913043477,598.9130434782609,46,23,0.7608695652173914,0.10869565217391304,87.19565217391305,2,Delivery-Oriented Areas 🚚
+Jangpura,1.9140350877192982,407.89473684210526,57,20,0.3157894736842105,0.03508771929824561,37.78947368421053,2,Delivery-Oriented Areas 🚚
+Janpath,3.0230769230769234,961.5384615384615,39,27,0.1794871794871795,0.3333333333333333,234.2051282051282,2,Delivery-Oriented Areas 🚚
+Jardim Paulista,3.733333333333333,206.66666666666666,3,6,0.0,0.0,40.333333333333336,1,Underserved Locations 🌱
+Jasola,3.0,607.1428571428571,21,17,0.3333333333333333,0.2857142857142857,42.666666666666664,2,Delivery-Oriented Areas 🚚
+Jayalakhsmipuram,3.8333333333333335,933.3333333333334,3,6,0.0,0.0,250.0,1,Underserved Locations 🌱
+"Jaypee Greens Golf & Spa Resort, Surajpur",3.25,1850.0,4,4,0.0,0.5,35.5,0,Budget Food Hubs 🍔
+"Jaypee Greens, Greater Noida, Noida",1.65,1850.0,2,3,0.0,1.0,15.0,0,Budget Food Hubs 🍔
+"Jaypee Siddharth, Rajendra Place",3.45,3250.0,2,3,0.0,1.0,161.0,0,Budget Food Hubs 🍔
+"Jaypee Vasant Continental, Vasant Vihar",3.4,2300.0,5,6,0.0,0.8,69.2,0,Budget Food Hubs 🍔
+Jewellery Quarter,4.1,80.0,1,1,0.0,0.0,213.0,1,Underserved Locations 🌱
+Johnston,4.0,10.0,1,3,0.0,0.0,214.0,1,Underserved Locations 🌱
+Jor Bagh,3.1,450.0,1,2,0.0,0.0,35.0,1,Underserved Locations 🌱
+Jubilee Hills,4.385714285714285,1285.7142857142858,7,13,0.14285714285714285,0.5714285714285714,1571.4285714285713,0,Budget Food Hubs 🍔
+Juhu,3.8,1100.0,1,2,0.0,0.0,617.0,1,Underserved Locations 🌱
+"Jukaso It Suites, Sector 14",2.8,1500.0,1,2,0.0,1.0,21.0,0,Budget Food Hubs 🍔
+Jumeirah 1,4.5,140.0,1,1,1.0,0.0,403.0,1,Underserved Locations 🌱
+K Hotel,0.0,1500.0,1,3,0.0,1.0,3.0,0,Budget Food Hubs 🍔
+KS Rao Nagar,3.7,1000.0,1,4,0.0,0.0,173.0,1,Underserved Locations 🌱
+Kacheripady,4.066666666666666,900.0,3,8,0.3333333333333333,0.0,245.33333333333334,1,Underserved Locations 🌱
+Kadri,3.6999999999999997,783.3333333333334,3,7,0.0,0.0,214.66666666666666,1,Underserved Locations 🌱
+Kadru,3.6,1000.0,1,2,0.0,0.0,119.0,1,Underserved Locations 🌱
+Kad۱k�_y Merkez,3.7,80.0,1,1,0.0,0.0,506.0,1,Underserved Locations 🌱
+Kahuku,4.5,25.0,1,1,0.0,0.0,691.0,1,Underserved Locations 🌱
+Kailash Colony,2.0681818181818183,604.5454545454545,22,21,0.18181818181818182,0.18181818181818182,172.27272727272728,2,Delivery-Oriented Areas 🚚
+Kailua Kona,4.7,35.0,1,3,0.0,0.0,764.0,1,Underserved Locations 🌱
+Kaimuki,4.7,10.0,1,1,0.0,0.0,707.0,1,Underserved Locations 🌱
+Kakkanad,3.8000000000000003,650.0,3,7,0.3333333333333333,0.0,218.66666666666666,1,Underserved Locations 🌱
+Kalkaji,2.989041095890411,438.35616438356163,73,21,0.410958904109589,0.0273972602739726,49.97260273972603,2,Delivery-Oriented Areas 🚚
+Kaloor,4.2,750.0,2,3,0.5,0.0,246.5,1,Underserved Locations 🌱
+Kalyani Nagar,4.2,1300.0,3,8,0.0,0.6666666666666666,772.3333333333334,0,Budget Food Hubs 🍔
+Kamla Nagar,3.295384615384615,456.15384615384613,65,21,0.3076923076923077,0.07692307692307693,83.26153846153846,2,Delivery-Oriented Areas 🚚
+Kanka,3.266666666666667,400.0,3,5,0.0,0.0,87.66666666666667,1,Underserved Locations 🌱
+Kankanady,3.7,1600.0,1,2,0.0,0.0,193.0,1,Underserved Locations 🌱
+Kapashera,3.2,650.0,2,1,0.5,0.0,47.5,1,Underserved Locations 🌱
+Kapitolyo,4.633333333333334,933.3333333333334,3,5,0.0,0.6666666666666666,696.6666666666666,0,Budget Food Hubs 🍔
+Karak�_y,4.4,61.25,4,6,0.0,0.0,931.0,1,Underserved Locations 🌱
+Karampura,3.533333333333333,383.3333333333333,3,2,0.3333333333333333,0.0,97.66666666666667,1,Underserved Locations 🌱
+Karanpur,3.9,525.0,2,3,0.0,0.0,162.0,1,Underserved Locations 🌱
+Karkardooma,3.4826086956521736,717.3913043478261,23,14,0.34782608695652173,0.391304347826087,140.56521739130434,2,Delivery-Oriented Areas 🚚
+Karkhana,4.4,850.0,1,2,1.0,1.0,494.0,0,Budget Food Hubs 🍔
+Karol Bagh,3.0710526315789473,509.86842105263156,76,25,0.42105263157894735,0.14473684210526316,96.11842105263158,2,Delivery-Oriented Areas 🚚
+"Kasbah, Greater Kailash (GK) 1",4.5,2000.0,1,2,0.0,0.0,524.0,1,Underserved Locations 🌱
+Kashmiri Gate,3.3,500.0,1,2,0.0,0.0,132.0,1,Underserved Locations 🌱
+Kaushambi,0.0,250.0,1,1,0.0,0.0,0.0,1,Underserved Locations 🌱
+Kavakl۱dere,4.3,60.0,1,2,0.0,0.0,106.0,1,Underserved Locations 🌱
+"Kay Siang Road, Tanglin",3.2,50.0,1,4,0.0,0.0,29.0,1,Underserved Locations 🌱
+Kelapa Gading,4.2,250000.0,1,3,0.0,0.0,259.0,3,Premium Dining Zones 💎
+"Kentpark AVM, ��niversiteler, �ankaya",4.2,70.0,1,1,0.0,0.0,79.0,1,Underserved Locations 🌱
+Kenwood,4.9,10.0,1,2,0.0,0.0,1424.0,1,Underserved Locations 🌱
+Khajpura,3.5,625.0,2,3,0.0,0.0,57.0,1,Underserved Locations 🌱
+Khan Market,3.715909090909091,1257.9545454545455,44,32,0.29545454545454547,0.3409090909090909,646.9318181818181,2,Delivery-Oriented Areas 🚚
+Khandari,3.6,800.0,1,3,0.0,0.0,59.0,1,Underserved Locations 🌱
+Kidderpore,4.6,800.0,1,4,1.0,1.0,1219.0,0,Budget Food Hubs 🍔
+Kihei,4.35,30.0,4,6,0.0,0.0,618.5,1,Underserved Locations 🌱
+Kilpauk,4.6,350.0,1,1,0.0,0.0,1510.0,1,Underserved Locations 🌱
+"Kingdom of Dreams, Sector 29",3.7,750.0,2,2,0.0,0.0,271.5,1,Underserved Locations 🌱
+Kingman Place Historic District,4.3,25.0,1,2,0.0,0.0,699.0,1,Underserved Locations 🌱
+Kirlampudi Layout,4.35,1300.0,2,6,0.0,0.0,186.0,1,Underserved Locations 🌱
+Kirti Nagar,3.0910714285714285,614.2857142857143,56,17,0.25,0.21428571428571427,40.42857142857143,2,Delivery-Oriented Areas 🚚
+"Kite Beach, Umm Suqeim",4.3,100.0,1,2,0.0,0.0,1351.0,1,Underserved Locations 🌱
+Kodailbail,4.1,800.0,1,1,0.0,0.0,245.0,1,Underserved Locations 🌱
+Kohefiza,3.8,500.0,1,1,0.0,0.0,33.0,1,Underserved Locations 🌱
+"Kollupitiya, Colombo 03",3.914285714285714,2414.285714285714,7,14,0.0,0.0,153.57142857142858,1,Underserved Locations 🌱
+Kondapur,4.2,1800.0,1,4,1.0,0.0,1859.0,1,Underserved Locations 🌱
+Koramangala 5th Block,4.5,1050.0,3,9,0.3333333333333333,0.3333333333333333,5109.333333333333,1,Underserved Locations 🌱
+Koramangala 6th Block,4.3,400.0,1,5,1.0,0.0,753.0,1,Underserved Locations 🌱
+Koramangala 7th Block,4.5,1500.0,1,2,0.0,0.0,1288.0,1,Underserved Locations 🌱
+Koregaon Park,4.25,1262.5,4,15,0.5,0.5,722.25,0,Budget Food Hubs 🍔
+"Kota Kasablanka, Tebet",4.4,200000.0,1,3,0.0,0.0,841.0,3,Premium Dining Zones 💎
+Kotturpuram,4.1,1100.0,1,2,0.0,0.0,1004.0,1,Underserved Locations 🌱
+Ko��uyolu,4.2,105.0,1,3,0.0,0.0,1034.0,1,Underserved Locations 🌱
+Krishna Nagar,1.9000000000000001,359.7402597402597,77,15,0.09090909090909091,0.012987012987012988,14.064935064935066,2,Delivery-Oriented Areas 🚚
+Kuru�_e��me,3.85,145.0,2,3,0.0,0.0,781.0,1,Underserved Locations 🌱
+Kuvempunagar,3.5,700.0,1,1,0.0,0.0,127.0,1,Underserved Locations 🌱
+K۱z۱lay,4.0,90.0,2,3,0.0,0.0,113.0,1,Underserved Locations 🌱
+K�_�_�_k Esat,4.5,45.0,2,3,0.0,0.0,90.5,1,Underserved Locations 🌱
+LaFayette,3.7,10.0,1,2,0.0,0.0,25.0,1,Underserved Locations 🌱
+Lado Sarai,0.7333333333333333,666.6666666666666,9,9,0.1111111111111111,0.2222222222222222,25.88888888888889,1,Underserved Locations 🌱
+Lago Sul,3.6,100.0,1,2,0.0,0.0,5.0,1,Underserved Locations 🌱
+Lagoa,4.3,90.0,1,1,0.0,0.0,14.0,1,Underserved Locations 🌱
+Lahaina,4.36,25.0,5,6,0.0,0.0,782.4,1,Underserved Locations 🌱
+Lajpat Nagar 1,1.4142857142857141,344.04761904761904,42,14,0.42857142857142855,0.023809523809523808,24.333333333333332,2,Delivery-Oriented Areas 🚚
+Lajpat Nagar 2,3.1045454545454545,584.0909090909091,22,22,0.5454545454545454,0.09090909090909091,69.4090909090909,2,Delivery-Oriented Areas 🚚
+Lajpat Nagar 4,3.8,325.0,2,4,0.0,0.0,546.0,1,Underserved Locations 🌱
+Lakes Entrance,3.8,7.0,1,2,0.0,0.0,97.0,1,Underserved Locations 🌱
+Lakeview,3.6,10.0,1,3,0.0,0.0,41.0,1,Underserved Locations 🌱
+Lal Kothi,4.15,675.0,2,6,0.5,0.0,173.0,1,Underserved Locations 🌱
+Lalbagh,3.966666666666667,833.3333333333334,3,6,0.0,0.0,415.3333333333333,1,Underserved Locations 🌱
+Lalpur,3.4499999999999997,566.6666666666666,6,7,0.0,0.0,56.833333333333336,1,Underserved Locations 🌱
+Lanka,3.4,600.0,3,3,0.0,0.0,117.66666666666667,1,Underserved Locations 🌱
+Lava Hot Springs,3.6,5.0,2,4,0.0,0.0,75.0,1,Underserved Locations 🌱
+"Lavender, Kallang",3.45,60.0,2,4,0.0,0.0,31.5,1,Underserved Locations 🌱
+Law College Road,4.0,1000.0,1,3,0.0,0.0,1583.0,1,Underserved Locations 🌱
+Lawrence Road,1.9866666666666668,386.6666666666667,15,10,0.06666666666666667,0.0,60.2,1,Underserved Locations 🌱
+Lawsons Bay,3.7,525.0,2,6,0.0,0.0,164.5,1,Underserved Locations 🌱
+Laxmi Nagar,2.779310344827586,391.37931034482756,58,19,0.3620689655172414,0.0,42.275862068965516,2,Delivery-Oriented Areas 🚚
+Le Mars,3.7,40.0,1,3,0.0,0.0,100.0,1,Underserved Locations 🌱
+"Le Meridien Gurgaon, MG Road",3.6999999999999997,3366.6666666666665,3,2,0.0,1.0,93.0,0,Budget Food Hubs 🍔
+"Le Meridien, Janpath",3.6666666666666665,3500.0,6,7,0.0,0.6666666666666666,120.83333333333333,0,Budget Food Hubs 🍔
+"Le Monde, Barra da Tijuca",4.0,150.0,1,1,0.0,0.0,5.0,1,Underserved Locations 🌱
+Leblon,4.5,185.0,2,4,0.0,0.0,19.0,1,Underserved Locations 🌱
+"Leisure Inn, Sector 14, Gurgaon",3.0,1500.0,3,4,0.0,1.0,11.666666666666666,0,Budget Food Hubs 🍔
+Leith,4.55,50.0,4,7,0.0,0.0,224.25,1,Underserved Locations 🌱
+Leme,4.2,145.0,2,2,0.0,0.0,7.5,1,Underserved Locations 🌱
+"Lemon Tree Premier, Aerocity",3.5,1000.0,1,1,0.0,1.0,26.0,0,Budget Food Hubs 🍔
+"Lemon Tree Premier, Sector 29",3.2,2000.0,1,3,0.0,1.0,137.0,0,Budget Food Hubs 🍔
+Levenshulme,3.9,35.0,1,4,0.0,0.0,150.0,1,Underserved Locations 🌱
+"Lexington Street, Soho",4.9,20.0,1,2,0.0,0.0,161.0,1,Underserved Locations 🌱
+Linden,4.3,200.0,1,1,0.0,0.0,618.0,1,Underserved Locations 🌱
+"Linking Road, Bandra West",3.8,1000.0,1,8,0.0,1.0,146.0,0,Budget Food Hubs 🍔
+Little Baguio,4.3,700.0,1,1,0.0,0.0,223.0,1,Underserved Locations 🌱
+"Little Tokyo, Legaspi Village, Makati City",4.5,1200.0,1,1,0.0,1.0,591.0,0,Budget Food Hubs 🍔
+"Living Style Mall, Jasola",2.9846153846153842,553.8461538461538,13,12,0.23076923076923078,0.15384615384615385,62.84615384615385,1,Underserved Locations 🌱
+Lodhi Colony,3.1838709677419357,838.7096774193549,31,27,0.25806451612903225,0.3225806451612903,209.80645161290323,2,Delivery-Oriented Areas 🚚
+Lodhi Road,2.4210526315789473,628.9473684210526,19,16,0.05263157894736842,0.15789473684210525,174.52631578947367,2,Delivery-Oriented Areas 🚚
+Lodipur,3.4,866.6666666666666,3,5,0.0,0.0,114.33333333333333,1,Underserved Locations 🌱
+"Logix City Centre, Sector 32, Noida",1.9133333333333333,498.3333333333333,30,23,0.26666666666666666,0.0,9.633333333333333,2,Delivery-Oriented Areas 🚚
+"Logix Cyber Park, Sector 62, Noida",0.0,150.0,2,3,0.0,0.0,0.0,1,Underserved Locations 🌱
+"Long Acre, Covent Garden",3.8,30.0,1,2,0.0,0.0,400.0,1,Underserved Locations 🌱
+Lorn,3.6,20.0,1,2,0.0,0.0,18.0,1,Underserved Locations 🌱
+Lorne Street,4.2,90.0,1,2,0.0,0.0,61.0,1,Underserved Locations 🌱
+Lower Parel,4.133333333333334,1233.3333333333333,3,5,0.6666666666666666,0.0,2228.6666666666665,1,Underserved Locations 🌱
+"LuLu Mall, Edappally",4.25,775.0,2,9,0.5,0.0,602.0,1,Underserved Locations 🌱
+Lyall Bay,4.3,50.0,1,2,0.0,0.0,127.0,1,Underserved Locations 🌱
+Lynnwood,4.3,320.0,1,5,0.0,0.0,43.0,1,Underserved Locations 🌱
+"M Cube Mall, Vadiwadi",3.8,800.0,1,4,0.0,0.0,149.0,1,Underserved Locations 🌱
+MG Road,1.6095238095238096,570.6349206349206,63,29,0.20634920634920634,0.1111111111111111,68.98412698412699,2,Delivery-Oriented Areas 🚚
+"MGF Mega City Mall, MG Road",3.65,1400.0,4,8,0.0,0.5,1244.75,0,Budget Food Hubs 🍔
+"MGF Metropolis Mall, MG Road",3.1999999999999997,550.0,6,10,0.16666666666666666,0.0,48.333333333333336,1,Underserved Locations 🌱
+"MGF Metropolitan Mall, MG Road",3.2416666666666667,835.4166666666666,24,23,0.4166666666666667,0.2916666666666667,152.20833333333334,2,Delivery-Oriented Areas 🚚
+"MGF Metropolitan Mall, Saket",3.6399999999999997,1620.0,5,9,0.6,0.4,389.0,0,Budget Food Hubs 🍔
+"MGM Club, Daryaganj",0.5333333333333333,1533.3333333333333,6,4,0.0,0.8333333333333334,3.8333333333333335,0,Budget Food Hubs 🍔
+"MSX Mall, Greater Noida",2.6,414.2857142857143,7,6,0.7142857142857143,0.0,18.428571428571427,1,Underserved Locations 🌱
+MVP Colony,4.1,600.0,1,5,0.0,0.0,75.0,1,Underserved Locations 🌱
+Macedon,3.5,20.0,1,1,0.0,0.0,31.0,1,Underserved Locations 🌱
+Macon,4.3100000000000005,32.5,10,16,0.0,0.0,297.2,1,Underserved Locations 🌱
+Macunk�_y,4.3,50.0,1,1,0.0,0.0,103.0,1,Underserved Locations 🌱
+Maddilapalem,3.5,600.0,1,3,0.0,0.0,124.0,1,Underserved Locations 🌱
+Madeira Beach/Redington Beach,4.5,40.0,1,3,0.0,0.0,844.0,1,Underserved Locations 🌱
+Madhapur,4.3,800.0,2,5,0.5,0.0,480.0,1,Underserved Locations 🌱
+Madinat Zayed,3.6,60.0,1,2,1.0,0.0,268.0,1,Underserved Locations 🌱
+"Madinat Zayed Shopping Centre, Madinat Zayed ",4.5,100.0,1,3,1.0,0.0,162.0,1,Underserved Locations 🌱
+Madureira,0.0,70.0,1,2,0.0,0.0,1.0,1,Underserved Locations 🌱
+Maharana Pratap Nagar,3.84,460.0,5,10,0.0,0.0,130.4,1,Underserved Locations 🌱
+Maharani Peta,3.6500000000000004,500.0,2,6,0.0,0.0,70.5,1,Underserved Locations 🌱
+Mahipalpur,1.0724637681159421,436.95652173913044,69,16,0.028985507246376812,0.10144927536231885,4.188405797101449,2,Delivery-Oriented Areas 🚚
+"Maidens Hotel, Civil Lines",3.1333333333333333,2733.3333333333335,3,4,0.0,1.0,37.666666666666664,0,Budget Food Hubs 🍔
+"Main Market, Sarabha Nagar",4.08,1000.0,5,11,0.0,0.0,193.2,1,Underserved Locations 🌱
+"Majaz Waterfront, Al Majaz 3",3.9,250.0,1,2,1.0,0.0,357.0,1,Underserved Locations 🌱
+"Majiwada, Thane West",3.9,1000.0,1,6,0.0,1.0,317.0,0,Budget Food Hubs 🍔
+Majnu ka Tila,0.496,416.0,25,11,0.0,0.0,1.8,2,Delivery-Oriented Areas 🚚
+Malad West,4.333333333333333,933.3333333333334,3,9,0.3333333333333333,0.3333333333333333,1320.0,1,Underserved Locations 🌱
+Mall Road,3.925,500.0,4,7,0.0,0.0,94.0,1,Underserved Locations 🌱
+"Mall of Qatar, Al Gharafa",4.0,250.0,1,2,0.0,0.0,41.0,1,Underserved Locations 🌱
+"Mall of the Emirates, Barsha 1",4.3,160.0,1,2,0.0,0.0,661.0,1,Underserved Locations 🌱
+Malsi,3.9,700.0,1,2,0.0,0.0,131.0,1,Underserved Locations 🌱
+Maltepe,4.4,70.0,1,3,0.0,0.0,131.0,1,Underserved Locations 🌱
+Malviya Nagar,3.4282352941176466,635.2941176470588,85,36,0.7647058823529411,0.10588235294117647,151.6,2,Delivery-Oriented Areas 🚚
+Mandi House,1.625,325.0,4,3,0.0,0.0,15.0,1,Underserved Locations 🌱
+"Mani Square Mall, Kankurgachi",3.9,1500.0,1,2,0.0,1.0,1064.0,0,Budget Food Hubs 🍔
+Mankhool,4.4,150.0,1,3,0.0,1.0,281.0,0,Budget Food Hubs 🍔
+Mansingh Road,0.0,300.0,1,2,0.0,0.0,2.0,1,Underserved Locations 🌱
+Marathahalli,4.5,1300.0,2,4,0.0,0.5,3945.0,0,Budget Food Hubs 🍔
+"Marina Centre, Downtown Core",3.5666666666666664,183.33333333333334,3,9,0.0,0.0,29.666666666666668,1,Underserved Locations 🌱
+Marion,4.7,25.0,1,2,0.0,0.0,433.0,1,Underserved Locations 🌱
+Market Street,4.1,60.0,2,2,0.0,0.5,255.0,0,Budget Food Hubs 🍔
+Marshalltown,4.9,700.0,1,1,0.0,0.0,194.0,1,Underserved Locations 🌱
+Mathura Road,2.1,850.0,2,2,0.5,0.5,140.0,0,Budget Food Hubs 🍔
+"Maurya Lok, Fraser Road Area",3.6,600.0,1,2,0.0,0.0,75.0,1,Underserved Locations 🌱
+Mayapuri Phase 2,2.5,366.6666666666667,15,12,0.13333333333333333,0.0,11.933333333333334,1,Underserved Locations 🌱
+Mayfair,4.6,110.0,2,4,0.0,1.0,353.0,0,Budget Food Hubs 🍔
+"Mayfair Lagoon, Jayadev Vihar",4.1,1400.0,1,4,0.0,0.0,256.0,1,Underserved Locations 🌱
+Mayfield,2.9,20.0,1,1,0.0,0.0,11.0,1,Underserved Locations 🌱
+Mayur Vihar Phase 1,2.026190476190476,372.6190476190476,84,23,0.2619047619047619,0.047619047619047616,22.523809523809526,2,Delivery-Oriented Areas 🚚
+Mayur Vihar Phase 2,2.810344827586207,346.55172413793105,29,13,0.3448275862068966,0.034482758620689655,56.93103448275862,2,Delivery-Oriented Areas 🚚
+Mayur Vihar Phase 3,1.840625,376.5625,32,13,0.0625,0.0625,13.21875,2,Delivery-Oriented Areas 🚚
+Mc Millan,2.4,10.0,1,2,0.0,0.0,17.0,1,Underserved Locations 🌱
+Mehrauli,0.585,350.0,20,11,0.0,0.0,1.9,2,Delivery-Oriented Areas 🚚
+"Melrose Arch, Melrose ",4.1,400.0,1,1,0.0,0.0,251.0,1,Underserved Locations 🌱
+"Menlyn Boutique Hotel, Menlyn",4.4,600.0,1,1,0.0,0.0,84.0,1,Underserved Locations 🌱
+"Menlyn Maine, Waterkloof Glen",3.9,400.0,1,6,0.0,0.0,153.0,1,Underserved Locations 🌱
+"Menlyn Shopping Centre, Menlyn",3.7,305.0,2,6,0.0,0.0,173.0,1,Underserved Locations 🌱
+Meridian,4.0,25.0,1,3,0.0,0.0,369.0,1,Underserved Locations 🌱
+"Metro Walk Mall, Rohini",3.1333333333333333,833.3333333333334,3,7,0.3333333333333333,0.3333333333333333,108.33333333333333,1,Underserved Locations 🌱
+Middleton Beach,3.8,30.0,1,2,0.0,0.0,176.0,1,Underserved Locations 🌱
+Miller,3.4,0.0,1,1,0.0,0.0,11.0,1,Underserved Locations 🌱
+Mills 50,4.5,22.5,2,4,0.0,0.0,931.5,1,Underserved Locations 🌱
+Mission Bay,2.3,100.0,1,1,0.0,0.0,402.0,1,Underserved Locations 🌱
+Moda,4.0,55.0,1,1,0.0,0.0,591.0,1,Underserved Locations 🌱
+Model Town 1,3.8,350.0,1,2,1.0,0.0,727.0,1,Underserved Locations 🌱
+Model Town 2,3.2560000000000002,498.0,25,18,0.32,0.08,68.68,2,Delivery-Oriented Areas 🚚
+Model Town 3,3.0100000000000002,465.0,10,9,0.1,0.2,57.1,1,Underserved Locations 🌱
+Moema,3.9,230.0,1,1,0.0,0.0,12.0,1,Underserved Locations 🌱
+Mohan Nagar,4.4,1200.0,1,3,1.0,0.0,257.0,1,Underserved Locations 🌱
+"Moments Mall, Kirti Nagar",3.2347826086956526,567.3913043478261,23,20,0.2608695652173913,0.08695652173913043,64.21739130434783,2,Delivery-Oriented Areas 🚚
+Mondha,3.5,300.0,1,2,0.0,0.0,21.0,1,Underserved Locations 🌱
+Monroe,3.6,25.0,1,2,0.0,0.0,65.0,1,Underserved Locations 🌱
+Montville,2.4,30.0,1,2,0.0,0.0,193.0,1,Underserved Locations 🌱
+"Mosaic Hotels, Sector 18, Noida ",3.25,1950.0,2,4,0.0,1.0,98.0,0,Budget Food Hubs 🍔
+Moseley,2.0,32.5,2,5,0.0,0.0,33.0,1,Underserved Locations 🌱
+Moti Bagh,3.18,530.0,5,6,0.6,0.2,40.4,1,Underserved Locations 🌱
+Moti Nagar,1.8524999999999998,387.5,40,14,0.075,0.05,14.925,2,Delivery-Oriented Areas 🚚
+Mt Albert,4.4,50.0,1,2,0.0,0.0,223.0,1,Underserved Locations 🌱
+Mt Eden,4.166666666666667,61.666666666666664,3,4,0.0,0.0,288.0,1,Underserved Locations 🌱
+Mt Victoria,4.1,60.0,1,1,0.0,0.0,114.0,1,Underserved Locations 🌱
+Mukherjee Nagar,1.061764705882353,242.64705882352942,68,17,0.029411764705882353,0.0,3.176470588235294,2,Delivery-Oriented Areas 🚚
+Munirka,1.5558139534883721,340.69767441860466,43,21,0.11627906976744186,0.023255813953488372,15.186046511627907,2,Delivery-Oriented Areas 🚚
+Musheireb,3.8,80.0,1,1,0.0,0.0,83.0,1,Underserved Locations 🌱
+"Mushrif Mall, Al Mushrif",4.0,250.0,1,3,1.0,0.0,205.0,1,Underserved Locations 🌱
+Mussafah Sanaiya,4.0,50.0,1,4,1.0,0.0,277.0,1,Underserved Locations 🌱
+Muwailih Commercial,4.8,60.0,1,2,0.0,0.0,459.0,1,Underserved Locations 🌱
+Mylapore,4.0,1500.0,1,5,1.0,1.0,1820.0,0,Budget Food Hubs 🍔
+NIT,0.0,425.0,4,3,0.0,0.0,0.0,1,Underserved Locations 🌱
+Nadesar,3.5,475.0,2,3,0.0,0.0,79.5,1,Underserved Locations 🌱
+Najafgarh,0.04833333333333333,268.3333333333333,60,13,0.0,0.03333333333333333,0.6,2,Delivery-Oriented Areas 🚚
+Najda,4.1000000000000005,83.33333333333333,3,6,1.0,0.3333333333333333,361.6666666666667,0,Budget Food Hubs 🍔
+Nampa,4.4,40.0,1,1,0.0,0.0,487.0,1,Underserved Locations 🌱
+Nangloi,0.0,237.8048780487805,41,12,0.0,0.0,0.14634146341463414,2,Delivery-Oriented Areas 🚚
+Nanpura,3.9,550.0,1,1,0.0,0.0,153.0,1,Underserved Locations 🌱
+Naraina,1.4481481481481482,289.25925925925924,54,17,0.05555555555555555,0.018518518518518517,6.851851851851852,2,Delivery-Oriented Areas 🚚
+Narela,0.0,381.25,8,6,0.0,0.0,0.0,1,Underserved Locations 🌱
+"Nassima Royal Hotel, Trade Centre Area",4.9,500.0,1,1,0.0,1.0,1352.0,0,Budget Food Hubs 🍔
+Navarre,4.2,25.0,1,3,0.0,0.0,635.0,1,Underserved Locations 🌱
+Navrangpura,4.2,650.0,2,5,1.0,0.0,360.5,1,Underserved Locations 🌱
+Nehru Place,2.496875,625.0,32,23,0.25,0.125,85.03125,2,Delivery-Oriented Areas 🚚
+"Neil Road, Outram",3.1,60.0,1,3,0.0,0.0,33.0,1,Underserved Locations 🌱
+"Nelson Mandela Square, Sandown",4.3,400.0,1,5,0.0,0.0,430.0,1,Underserved Locations 🌱
+Nerul,3.7,1500.0,1,1,0.0,0.0,516.0,1,Underserved Locations 🌱
+Netaji Subhash Place,3.529166666666667,600.0,48,24,0.4583333333333333,0.125,159.625,2,Delivery-Oriented Areas 🚚
+New BEL Road,4.6,600.0,1,3,0.0,0.0,627.0,1,Underserved Locations 🌱
+New Friends Colony,2.2617021276595746,555.3191489361702,47,29,0.19148936170212766,0.06382978723404255,33.5531914893617,2,Delivery-Oriented Areas 🚚
+New Palasia,4.033333333333334,966.6666666666666,3,8,0.0,0.0,379.3333333333333,1,Underserved Locations 🌱
+New Tampa,4.9,40.0,1,2,0.0,0.0,1413.0,1,Underserved Locations 🌱
+New Town,4.025,40.0,4,5,0.0,0.25,70.5,1,Underserved Locations 🌱
+Newlands,4.5,110.0,1,2,0.0,0.0,328.0,1,Underserved Locations 🌱
+Newmarket,3.5,70.0,1,7,0.0,0.0,86.0,1,Underserved Locations 🌱
+"Nicolway Shopping Centre, Bryanston",4.6,545.0,1,2,0.0,0.0,892.0,1,Underserved Locations 🌱
+"Ninex City Mart Mall, Sohna Road",3.3499999999999996,975.0,2,3,0.5,0.5,99.5,0,Budget Food Hubs 🍔
+Nirala Bazar,3.425,500.0,4,6,0.0,0.0,53.5,1,Underserved Locations 🌱
+Nizamuddin,2.56,455.0,10,9,0.1,0.1,99.5,1,Underserved Locations 🌱
+"North Bridge Road, Rochor",3.2,60.0,1,3,0.0,0.0,32.0,1,Underserved Locations 🌱
+Northeast St Petersburg,4.5,40.0,1,2,0.0,0.0,1203.0,1,Underserved Locations 🌱
+Northern Quarter,4.275,41.25,4,6,0.0,0.0,107.0,1,Underserved Locations 🌱
+Nungambakkam,4.4,1100.0,2,3,0.5,1.0,1733.5,0,Budget Food Hubs 🍔
+"Nuvali, Don Jose, Santa Rosa",3.6,800.0,1,4,0.0,0.0,29.0,1,Underserved Locations 🌱
+Nyay Nagar,3.2,400.0,1,3,0.0,0.0,8.0,1,Underserved Locations 🌱
+Ohri' Hitech City,4.1,1400.0,1,2,0.0,1.0,571.0,0,Budget Food Hubs 🍔
+Ojo Caliente,3.6,40.0,1,3,0.0,0.0,30.0,1,Underserved Locations 🌱
+Okhla Phase 1,0.4125,312.5,8,6,0.0,0.0,3.375,1,Underserved Locations 🌱
+Okhla Phase 2,2.1166666666666667,466.6666666666667,6,8,0.16666666666666666,0.0,10.333333333333334,1,Underserved Locations 🌱
+"Old Dutch Hospital, Fort",4.9,4000.0,1,1,0.0,0.0,203.0,1,Underserved Locations 🌱
+Old Palasia,3.9,825.0,2,5,0.0,0.0,355.0,1,Underserved Locations 🌱
+Old Railway Road,2.714634146341463,412.1951219512195,41,15,0.12195121951219512,0.024390243902439025,14.585365853658537,2,Delivery-Oriented Areas 🚚
+Old Town,3.933333333333333,33.888888888888886,9,14,0.0,0.1111111111111111,96.0,1,Underserved Locations 🌱
+"Omaxe Celebration Mall, Sohna Road, Gurgaon",2.2,800.0,1,3,1.0,0.0,93.0,1,Underserved Locations 🌱
+Omaxe Gurgaon Mall,3.3666666666666667,533.3333333333334,3,8,0.3333333333333333,0.0,90.0,1,Underserved Locations 🌱
+"One Horizon Center, Golf Course Road",3.5625,1143.75,8,16,0.5,0.25,45.125,2,Delivery-Oriented Areas 🚚
+"One and Only Hotel, V & A Waterfront",4.0,535.0,1,4,0.0,1.0,110.0,0,Budget Food Hubs 🍔
+Oxford Road,3.5,32.5,2,4,0.0,0.0,63.0,1,Underserved Locations 🌱
+PAU,3.5,1000.0,1,3,0.0,0.0,116.0,1,Underserved Locations 🌱
+PVR Anupam Complex,3.430769230769231,769.2307692307693,13,16,0.5384615384615384,0.3076923076923077,185.53846153846155,2,Delivery-Oriented Areas 🚚
+"Pacific Mall, Jakhan",3.9,600.0,1,2,0.0,0.0,101.0,1,Underserved Locations 🌱
+"Pacific Mall, Tagore Garden",2.7222222222222223,587.0370370370371,27,20,0.14814814814814814,0.18518518518518517,80.81481481481481,2,Delivery-Oriented Areas 🚚
+Paharganj,2.8109375,551.5625,64,21,0.078125,0.203125,44.78125,2,Delivery-Oriented Areas 🚚
+"Pai Hotels, Doora",3.7,1000.0,1,3,0.0,0.0,132.0,1,Underserved Locations 🌱
+Paia,4.9,70.0,1,2,0.0,0.0,1343.0,1,Underserved Locations 🌱
+Palam,0.58,280.0,60,12,0.016666666666666666,0.0,2.0833333333333335,2,Delivery-Oriented Areas 🚚
+Palam Vihar,0.9836734693877551,395.9183673469388,49,15,0.04081632653061224,0.02040816326530612,4.183673469387755,2,Delivery-Oriented Areas 🚚
+Palarivattom,4.2,650.0,1,4,0.0,0.0,146.0,1,Underserved Locations 🌱
+"Palate of Delhi, Chanakyapuri",0.7111111111111111,566.6666666666666,9,11,0.1111111111111111,0.0,2.111111111111111,2,Delivery-Oriented Areas 🚚
+Palm Cove,4.4,30.0,1,2,0.0,0.0,381.0,1,Underserved Locations 🌱
+Palma Ceia,4.7,40.0,1,2,0.0,0.0,3074.0,1,Underserved Locations 🌱
+Paltan Bazaar,3.9,600.0,1,2,0.0,0.0,121.0,1,Underserved Locations 🌱
+Panaji,4.475,1000.0,4,7,0.0,0.0,527.25,1,Underserved Locations 🌱
+Panampilly Nagar,4.033333333333333,700.0,3,11,0.0,0.0,439.3333333333333,1,Underserved Locations 🌱
+Panchsheel Park,3.525,637.5,4,6,0.5,0.0,57.75,1,Underserved Locations 🌱
+Panchvati,3.5,1000.0,1,1,0.0,0.0,82.0,1,Underserved Locations 🌱
+Pandara Road Market,3.8600000000000003,1110.0,10,7,0.5,0.5,797.8,0,Budget Food Hubs 🍔
+Pandav Nagar,0.29,320.0,20,12,0.0,0.0,0.8,2,Delivery-Oriented Areas 🚚
+Parade,3.9,0.0,1,6,0.0,0.0,127.0,1,Underserved Locations 🌱
+Parijat Nagar,3.8,1100.0,1,1,0.0,0.0,164.0,1,Underserved Locations 🌱
+"Park Ascent, Sector 62, Noida",0.0,2000.0,1,3,0.0,1.0,0.0,0,Budget Food Hubs 🍔
+"Park Inn, Sector 15, Gurgaon",3.2,1500.0,1,3,0.0,1.0,13.0,0,Budget Food Hubs 🍔
+"Park Plaza Hotel, Sector 55, Noida",3.5666666666666664,1766.6666666666667,3,4,0.0,0.6666666666666666,95.0,0,Budget Food Hubs 🍔
+"Park Plaza, Sector 21, Faridabad",3.0,1000.0,1,1,0.0,0.0,15.0,1,Underserved Locations 🌱
+"Park Plaza, Sushant Lok",3.5,2350.0,4,8,0.0,0.75,140.5,0,Budget Food Hubs 🍔
+Park Street Area,4.225,1137.5,4,4,0.75,0.0,4769.75,1,Underserved Locations 🌱
+"ParkShopping, Guar�� I",4.0,150.0,1,2,0.0,0.0,10.0,1,Underserved Locations 🌱
+Parkhurst,4.066666666666666,350.0,3,5,0.0,0.0,1030.6666666666667,1,Underserved Locations 🌱
+Parktown North,4.2,515.0,1,1,0.0,1.0,212.0,0,Budget Food Hubs 🍔
+Parnell,4.0,50.0,1,1,0.0,0.0,31.0,1,Underserved Locations 🌱
+"Parsavnath City Mall, Sector 12, Faridabad",2.0,433.3333333333333,3,4,0.0,0.0,9.0,1,Underserved Locations 🌱
+Paschim Vihar,3.148214285714286,429.4642857142857,56,20,0.5892857142857143,0.017857142857142856,48.839285714285715,2,Delivery-Oriented Areas 🚚
+Patia,3.888888888888889,538.8888888888889,9,11,0.0,0.0,219.0,1,Underserved Locations 🌱
+Patliputra Colony,3.5,1200.0,1,4,0.0,0.0,151.0,1,Underserved Locations 🌱
+Patparganj,3.1875,518.75,8,8,0.375,0.125,32.0,1,Underserved Locations 🌱
+Paynesville,2.6,120.0,1,1,0.0,0.0,16.0,1,Underserved Locations 🌱
+Peelamedu,3.9200000000000004,660.0,5,7,0.6,0.0,221.2,1,Underserved Locations 🌱
+Peer Gate Area,4.1,400.0,1,4,0.0,0.0,238.0,1,Underserved Locations 🌱
+Penjaringan,4.9,500000.0,1,2,0.0,0.0,605.0,3,Premium Dining Zones 💎
+Penola,3.4,20.0,1,3,0.0,0.0,19.0,1,Underserved Locations 🌱
+Penrose,4.5,55.0,1,3,0.0,0.0,166.0,1,Underserved Locations 🌱
+Pensacola,4.2,28.75,12,19,0.0,0.0,882.0833333333334,1,Underserved Locations 🌱
+Pensacola Beach,4.0600000000000005,37.0,5,6,0.0,0.0,821.4,1,Underserved Locations 🌱
+Perdido Key,4.550000000000001,25.0,2,4,0.0,0.0,781.5,1,Underserved Locations 🌱
+Perungudi,3.8,900.0,1,2,1.0,0.0,1317.0,1,Underserved Locations 🌱
+Phillip Island,3.7,20.0,1,3,0.0,0.0,351.0,1,Underserved Locations 🌱
+"Phoenix Market City, Viman Nagar",4.5,1800.0,1,3,1.0,1.0,1439.0,0,Budget Food Hubs 🍔
+"Piccadily Hotel, Janakpuri",2.6,2000.0,1,3,0.0,1.0,67.0,0,Budget Food Hubs 🍔
+"Pineslopes Shopping Centre, Fourways",4.35,315.0,2,2,0.0,0.0,289.0,1,Underserved Locations 🌱
+Pinheiros,4.3,120.0,1,2,0.0,0.0,68.0,1,Underserved Locations 🌱
+Piplod,4.05,950.0,4,8,0.0,0.0,167.25,1,Underserved Locations 🌱
+Pitampura,2.8705882352941177,449.4117647058824,85,25,0.4823529411764706,0.03529411764705882,47.63529411764706,2,Delivery-Oriented Areas 🚚
+"Plaza Festival, Kuningan",4.3,300000.0,1,2,0.0,0.0,458.0,3,Premium Dining Zones 💎
+"Plaza Mall, MG Road",3.0,2000.0,1,2,0.0,1.0,21.0,0,Budget Food Hubs 🍔
+Pocatello,3.45625,21.875,16,21,0.0,0.0,141.875,2,Delivery-Oriented Areas 🚚
+Podanur,3.8,450.0,1,4,0.0,0.0,24.0,1,Underserved Locations 🌱
+Pondok Aren,4.9,200000.0,1,2,0.0,0.0,2212.0,3,Premium Dining Zones 💎
+"Pont��o Lago Sul, Lago Sul",3.2,240.0,1,1,0.0,0.0,6.0,1,Underserved Locations 🌱
+"Portman Mews South, Marble Arch",4.5,45.0,1,2,0.0,1.0,367.0,0,Budget Food Hubs 🍔
+"Post Office Center, Illovo",4.4,450.0,1,1,0.0,0.0,743.0,1,Underserved Locations 🌱
+Potrero,3.3,25.0,1,3,0.0,0.0,9.0,1,Underserved Locations 🌱
+Powai,4.35,1250.0,2,5,0.0,0.5,1712.5,0,Budget Food Hubs 🍔
+Pragati Maidan,3.9,750.0,2,4,0.0,0.0,1156.5,1,Underserved Locations 🌱
+Prahlad Nagar,4.5,950.0,1,7,1.0,0.0,1138.0,1,Underserved Locations 🌱
+Prashant Vihar,1.6235294117647059,447.05882352941177,17,11,0.0,0.058823529411764705,7.470588235294118,2,Delivery-Oriented Areas 🚚
+Pratap Nagar,4.5,600.0,1,1,0.0,0.0,520.0,1,Underserved Locations 🌱
+Preet Vihar,1.9183673469387754,437.7551020408163,49,19,0.2653061224489796,0.08163265306122448,30.653061224489797,2,Delivery-Oriented Areas 🚚
+"Premier Inn, Shalimar Bagh",3.05,2100.0,2,2,0.0,1.0,25.0,0,Budget Food Hubs 🍔
+"Pride Plaza Hotel, Aerocity",1.0333333333333334,2000.0,3,3,0.0,0.3333333333333333,2.3333333333333335,1,Underserved Locations 🌱
+Princeton,4.0,70.0,1,1,0.0,0.0,542.0,1,Underserved Locations 🌱
+"Prozone Mall, Chicalthana",3.4,650.0,1,1,0.0,0.0,39.0,1,Underserved Locations 🌱
+Punjabi Bagh,3.393333333333333,707.5,60,29,0.6,0.23333333333333334,77.83333333333333,2,Delivery-Oriented Areas 🚚
+"Quest Mall, Ballygunge",4.4,1900.0,1,2,0.0,0.0,2224.0,1,Underserved Locations 🌱
+Qutab Institutional Area,0.3782608695652174,310.8695652173913,23,10,0.043478260869565216,0.0,1.565217391304348,2,Delivery-Oriented Areas 🚚
+"Qutab Plaza, DLF Phase 1",3.1076923076923078,496.15384615384613,13,14,0.38461538461538464,0.07692307692307693,41.92307692307692,2,Delivery-Oriented Areas 🚚
+"R Deccan Mall, JM Road",4.5,1700.0,1,2,0.0,0.0,2847.0,1,Underserved Locations 🌱
+R K Puram,1.3368421052631578,393.42105263157896,38,14,0.2894736842105263,0.02631578947368421,73.21052631578948,2,Delivery-Oriented Areas 🚚
+RA Puram,4.3,1200.0,1,3,1.0,1.0,1607.0,0,Budget Food Hubs 🍔
+RS Puram,4.25,900.0,2,4,0.0,0.0,262.0,1,Underserved Locations 🌱
+Race Course,3.9111111111111114,822.2222222222222,9,13,0.2222222222222222,0.0,147.11111111111111,1,Underserved Locations 🌱
+"Radisson Blu Hotel, Vijay Nagar",3.8,2000.0,1,4,0.0,0.0,209.0,1,Underserved Locations 🌱
+"Radisson Blu Plaza Delhi, Mahipalpur",3.9499999999999997,2250.0,6,8,0.0,0.6666666666666666,204.16666666666666,0,Budget Food Hubs 🍔
+"Radisson Blu, Hindpiri",3.4,2000.0,1,2,0.0,0.0,62.0,1,Underserved Locations 🌱
+"Radisson Blu, Paschim Vihar",3.2,2250.0,2,3,0.0,0.5,38.0,0,Budget Food Hubs 🍔
+"Radisson Blu, Sector 18, Noida",3.5,3200.0,1,4,0.0,1.0,218.0,0,Budget Food Hubs 🍔
+"Radisson Blu, Tajganj",3.8499999999999996,1800.0,2,4,0.0,0.0,74.5,1,Underserved Locations 🌱
+"Radisson Hotel, Nadesar",3.3,850.0,2,4,0.0,0.0,50.5,1,Underserved Locations 🌱
+"Raheja Mall, Sohna Road",2.8333333333333335,600.0,3,6,1.0,0.0,67.66666666666667,1,Underserved Locations 🌱
+"Rajagiriya, Colombo",4.1,2000.0,1,2,0.0,0.0,58.0,1,Underserved Locations 🌱
+Rajendra Place,1.7875,675.0,8,8,0.25,0.0,359.875,1,Underserved Locations 🌱
+Rajguru Nagar,3.9,1400.0,1,3,0.0,0.0,80.0,1,Underserved Locations 🌱
+Rajinder Nagar,2.94320987654321,439.75308641975306,81,22,0.4691358024691358,0.06172839506172839,63.839506172839506,2,Delivery-Oriented Areas 🚚
+Rajouri Garden,3.591919191919192,855.0505050505051,99,36,0.45454545454545453,0.3434343434343434,259.5151515151515,2,Delivery-Oriented Areas 🚚
+Rajpur,4.18,880.0,5,7,0.0,0.0,100.4,1,Underserved Locations 🌱
+Rakabganj,4.1,550.0,1,2,0.0,0.0,121.0,1,Underserved Locations 🌱
+"Ramada Gurgaon Central, Sector 44",3.5,1500.0,1,4,0.0,1.0,194.0,0,Budget Food Hubs 🍔
+Ramapuram,4.4,850.0,1,4,1.0,1.0,645.0,0,Budget Food Hubs 🍔
+Ramdaspeth,4.0,1000.0,1,3,0.0,0.0,306.0,1,Underserved Locations 🌱
+"Ramee Guestline Hotel, Juhu",4.0,1200.0,1,8,0.0,0.0,536.0,1,Underserved Locations 🌱
+Ranjit Avenue,3.56,600.0,5,8,0.0,0.0,98.4,1,Underserved Locations 🌱
+"Rave 3, Tilak Nagar",3.9,1500.0,1,1,0.0,0.0,86.0,1,Underserved Locations 🌱
+"Rave Moti, Kakadeo",3.8,1000.0,1,1,0.0,0.0,97.0,1,Underserved Locations 🌱
+Ravet,4.2,1500.0,1,3,1.0,1.0,487.0,0,Budget Food Hubs 🍔
+Renaissance Lucknow Hotel,4.2,2000.0,1,6,0.0,0.0,149.0,1,Underserved Locations 🌱
+Rep�_blica,4.35,275.0,2,2,0.0,0.0,41.5,1,Underserved Locations 🌱
+Residency Road,4.2,1200.0,1,1,0.0,0.0,334.0,1,Underserved Locations 🌱
+Restaurant Row,4.4,60.0,1,1,0.0,0.0,1685.0,1,Underserved Locations 🌱
+Ringgold,4.2,10.0,3,4,0.0,0.0,161.33333333333334,1,Underserved Locations 🌱
+"Riverside Mall, Gomti Nagar",4.7,1600.0,1,1,0.0,0.0,1069.0,1,Underserved Locations 🌱
+"Robertson Quay, Singapore River",3.2,95.0,1,2,0.0,0.0,30.0,1,Underserved Locations 🌱
+Rock Spring,4.1,10.0,1,2,0.0,0.0,144.0,1,Underserved Locations 🌱
+Rohini,3.3520833333333333,494.7916666666667,48,22,0.6458333333333334,0.08333333333333333,94.04166666666667,2,Delivery-Oriented Areas 🚚
+"Roseate House, Aerocity",2.1666666666666665,2566.6666666666665,3,5,0.0,0.6666666666666666,12.333333333333334,0,Budget Food Hubs 🍔
+Rosebank,4.5,955.0,1,8,0.0,0.0,222.0,1,Underserved Locations 🌱
+"Royal Inn, Hazratganj",4.2,1000.0,1,3,0.0,0.0,411.0,1,Underserved Locations 🌱
+Rushikonda,4.0,450.0,1,2,0.0,0.0,169.0,1,Underserved Locations 🌱
+Rusholme,4.1,30.0,2,3,0.0,0.0,79.0,1,Underserved Locations 🌱
+SDA,2.7933333333333334,523.3333333333334,15,12,0.26666666666666666,0.0,40.6,1,Underserved Locations 🌱
+"SM Aura Premier, Bonifacio Global City, Taguig City",4.6,2400.0,2,6,0.0,1.0,576.5,0,Budget Food Hubs 🍔
+"SM Megamall, Ortigas, Mandaluyong City",4.7,1333.3333333333333,3,4,0.0,0.3333333333333333,310.0,1,Underserved Locations 🌱
+"SM by the Bay, Mall of Asia Complex, Pasay City",4.1,2000.0,2,4,0.0,1.0,598.5,0,Budget Food Hubs 🍔
+"SMS Hotel, Peelamedu",4.3,300.0,1,2,0.0,0.0,161.0,1,Underserved Locations 🌱
+"SRS Mall, Sector 12, Faridabad",0.0,150.0,1,1,0.0,0.0,0.0,1,Underserved Locations 🌱
+"SSK Solitaire, Satpur",3.4,900.0,1,3,0.0,0.0,71.0,1,Underserved Locations 🌱
+Sadar,4.2,1300.0,1,3,1.0,0.0,275.0,1,Underserved Locations 🌱
+Sadar Bazaar,4.0,700.0,1,2,0.0,0.0,587.0,1,Underserved Locations 🌱
+Sadar Bazar,3.1500000000000004,225.0,2,2,0.0,0.0,15.5,1,Underserved Locations 🌱
+Safdarjung,2.80125,580.0,80,30,0.35,0.0875,110.4625,2,Delivery-Oriented Areas 🚚
+Sagar Nagar,3.6,600.0,1,5,0.0,0.0,193.0,1,Underserved Locations 🌱
+"Sahara Centre, Al Nahda",4.1,250.0,1,3,1.0,0.0,197.0,1,Underserved Locations 🌱
+"Sahara Mall, MG Road",3.0,1200.0,2,8,0.0,0.0,184.0,1,Underserved Locations 🌱
+Sahid Nagar,4.0,700.0,2,4,0.0,0.0,52.5,1,Underserved Locations 🌱
+Saibaba Colony,4.550000000000001,525.0,2,5,0.5,0.0,210.5,1,Underserved Locations 🌱
+Sainik Farms,0.7857142857142857,315.7142857142857,35,17,0.14285714285714285,0.0,3.4285714285714284,2,Delivery-Oriented Areas 🚚
+Sainikpuri,4.6,800.0,1,2,0.0,1.0,1408.0,0,Budget Food Hubs 🍔
+Saket,2.8944444444444444,598.6111111111111,36,19,0.2777777777777778,0.1388888888888889,108.94444444444444,2,Delivery-Oriented Areas 🚚
+Sanford,4.8,40.0,1,1,0.0,0.0,1699.0,1,Underserved Locations 🌱
+"Sangam Courtyard, RK Puram",3.871428571428571,1742.857142857143,7,11,0.0,0.5714285714285714,267.2857142857143,0,Budget Food Hubs 🍔
+Santa Teresa,4.7,300.0,1,1,0.0,0.0,44.0,1,Underserved Locations 🌱
+Santhome,4.3,850.0,1,4,1.0,1.0,742.0,0,Budget Food Hubs 🍔
+Sarabha Nagar,4.2,800.0,1,3,0.0,0.0,210.0,1,Underserved Locations 🌱
+Sarita Vihar,1.5,325.0,26,12,0.07692307692307693,0.0,7.038461538461538,2,Delivery-Oriented Areas 🚚
+Sarjapur Road,4.2,1600.0,2,6,0.5,0.5,3055.0,0,Budget Food Hubs 🍔
+Sarojini Nagar,1.5307692307692307,292.3076923076923,13,9,0.23076923076923078,0.0,36.53846153846154,1,Underserved Locations 🌱
+Satpur,3.425,575.0,4,6,0.0,0.0,88.25,1,Underserved Locations 🌱
+Satwa,4.4,150.0,1,2,1.0,1.0,552.0,0,Budget Food Hubs 🍔
+Satyaniketan,3.4822784810126586,537.9746835443038,79,26,0.43037974683544306,0.10126582278481013,208.32911392405063,2,Delivery-Oriented Areas 🚚
+Savannah,4.188888888888889,33.333333333333336,18,18,0.0,0.0,788.0555555555555,2,Delivery-Oriented Areas 🚚
+Sayaji Hotel,4.3,1800.0,1,1,0.0,0.0,128.0,1,Underserved Locations 🌱
+"Sayaji Hotel, Vijay Nagar",4.3,1500.0,1,3,0.0,0.0,334.0,1,Underserved Locations 🌱
+Sea Point,4.6,177.5,2,5,0.0,0.0,238.0,1,Underserved Locations 🌱
+Sector 1,0.0,350.0,2,5,0.0,0.0,1.0,1,Underserved Locations 🌱
+Sector 10,1.6466666666666667,393.3333333333333,15,10,0.13333333333333333,0.06666666666666667,10.8,2,Delivery-Oriented Areas 🚚
+Sector 11,2.2916666666666665,566.6666666666666,12,8,0.75,0.16666666666666666,42.75,1,Underserved Locations 🌱
+Sector 110,2.0490566037735847,543.3962264150944,53,20,0.41509433962264153,0.09433962264150944,34.20754716981132,2,Delivery-Oriented Areas 🚚
+Sector 12,1.3733333333333335,418.3333333333333,30,13,0.26666666666666666,0.06666666666666667,46.8,2,Delivery-Oriented Areas 🚚
+Sector 125,2.175,393.75,8,10,0.375,0.0,37.25,1,Underserved Locations 🌱
+Sector 127,0.0,300.0,1,2,0.0,0.0,1.0,1,Underserved Locations 🌱
+Sector 132,0.958139534883721,445.3488372093023,43,18,0.11627906976744186,0.023255813953488372,6.3023255813953485,2,Delivery-Oriented Areas 🚚
+Sector 14,2.598076923076923,448.0769230769231,52,23,0.23076923076923078,0.07692307692307693,19.173076923076923,2,Delivery-Oriented Areas 🚚
+Sector 15,2.6154929577464787,441.5492957746479,71,24,0.19718309859154928,0.056338028169014086,48.15492957746479,2,Delivery-Oriented Areas 🚚
+"Sector 15, Dwarka",3.1,300.0,1,2,0.0,0.0,9.0,1,Underserved Locations 🌱
+Sector 16,1.8357142857142856,446.42857142857144,28,13,0.17857142857142858,0.03571428571428571,76.10714285714286,2,Delivery-Oriented Areas 🚚
+Sector 17,0.9580645161290322,396.7741935483871,31,15,0.12903225806451613,0.03225806451612903,19.0,2,Delivery-Oriented Areas 🚚
+Sector 18,3.3706666666666667,858.0,75,26,0.68,0.37333333333333335,294.96,2,Delivery-Oriented Areas 🚚
+Sector 19,2.1166666666666667,441.6666666666667,6,5,0.3333333333333333,0.0,68.16666666666667,1,Underserved Locations 🌱
+Sector 2,1.0,511.1111111111111,9,8,0.3333333333333333,0.1111111111111111,37.22222222222222,1,Underserved Locations 🌱
+Sector 20,1.8666666666666665,400.0,3,3,0.3333333333333333,0.0,8.333333333333334,1,Underserved Locations 🌱
+Sector 21,1.2791666666666666,360.4166666666667,24,18,0.16666666666666666,0.041666666666666664,8.583333333333334,2,Delivery-Oriented Areas 🚚
+Sector 22,0.6388888888888888,338.8888888888889,18,10,0.16666666666666666,0.0,2.388888888888889,2,Delivery-Oriented Areas 🚚
+Sector 23,2.1750000000000003,612.5,12,11,0.6666666666666666,0.16666666666666666,27.666666666666668,2,Delivery-Oriented Areas 🚚
+Sector 25,2.0166666666666666,441.6666666666667,6,7,0.3333333333333333,0.0,36.0,1,Underserved Locations 🌱
+Sector 26,3.0799999999999996,840.0,5,8,0.4,0.0,358.8,1,Underserved Locations 🌱
+Sector 27,2.1846153846153844,342.3076923076923,26,12,0.3076923076923077,0.0,22.46153846153846,2,Delivery-Oriented Areas 🚚
+Sector 28,2.5454545454545454,368.1818181818182,11,10,0.2727272727272727,0.0,112.45454545454545,1,Underserved Locations 🌱
+Sector 29,3.570212765957447,1196.8085106382978,47,34,0.2765957446808511,0.5531914893617021,450.27659574468083,2,Delivery-Oriented Areas 🚚
+Sector 3,1.94,320.0,5,4,0.2,0.0,31.8,1,Underserved Locations 🌱
+Sector 30,3.04,840.0,5,10,0.6,0.4,127.6,0,Budget Food Hubs 🍔
+Sector 31,2.373076923076923,408.65384615384613,52,24,0.3269230769230769,0.038461538461538464,46.28846153846154,2,Delivery-Oriented Areas 🚚
+Sector 33,1.92,350.0,5,7,0.0,0.0,9.6,1,Underserved Locations 🌱
+Sector 34,1.9733333333333334,513.3333333333334,15,13,0.26666666666666666,0.06666666666666667,16.6,2,Delivery-Oriented Areas 🚚
+Sector 35,2.2,500.0,9,14,0.3333333333333333,0.0,235.0,2,Delivery-Oriented Areas 🚚
+Sector 37,2.3377777777777777,405.55555555555554,45,19,0.28888888888888886,0.08888888888888889,67.68888888888888,2,Delivery-Oriented Areas 🚚
+Sector 38,1.9769230769230768,476.9230769230769,13,11,0.23076923076923078,0.07692307692307693,36.23076923076923,2,Delivery-Oriented Areas 🚚
+Sector 39,0.6695652173913044,415.2173913043478,23,9,0.08695652173913043,0.0,4.217391304347826,2,Delivery-Oriented Areas 🚚
+Sector 4,1.65,325.0,2,7,0.5,0.0,5.5,1,Underserved Locations 🌱
+Sector 40,1.7,325.0,2,3,0.0,0.0,12.0,1,Underserved Locations 🌱
+Sector 41,2.1666666666666665,496.875,48,23,0.4583333333333333,0.0,27.6875,2,Delivery-Oriented Areas 🚚
+Sector 42,0.0,400.0,3,4,0.0,0.0,0.3333333333333333,1,Underserved Locations 🌱
+Sector 43,1.5785714285714287,396.42857142857144,14,12,0.14285714285714285,0.0,27.857142857142858,2,Delivery-Oriented Areas 🚚
+Sector 44,1.7695652173913046,445.6521739130435,23,10,0.34782608695652173,0.043478260869565216,29.217391304347824,2,Delivery-Oriented Areas 🚚
+Sector 45,1.4975,377.5,40,18,0.3,0.0,29.2,2,Delivery-Oriented Areas 🚚
+Sector 46,2.3,462.5,4,6,0.25,0.0,39.0,1,Underserved Locations 🌱
+Sector 47,1.0666666666666667,333.3333333333333,6,4,0.0,0.0,5.5,1,Underserved Locations 🌱
+Sector 48,2.29,460.0,10,8,0.2,0.0,11.6,1,Underserved Locations 🌱
+Sector 49,1.94,360.0,5,8,0.4,0.0,29.6,1,Underserved Locations 🌱
+Sector 5,2.525,237.5,4,7,0.25,0.0,48.0,1,Underserved Locations 🌱
+"Sector 5, Salt Lake",4.25,1550.0,2,5,0.0,0.5,3503.0,0,Budget Food Hubs 🍔
+Sector 50,2.4027027027027024,606.7567567567568,37,21,0.4594594594594595,0.13513513513513514,103.97297297297297,2,Delivery-Oriented Areas 🚚
+Sector 51,1.2357142857142858,467.85714285714283,28,20,0.2857142857142857,0.03571428571428571,22.464285714285715,2,Delivery-Oriented Areas 🚚
+Sector 52,1.22,350.0,5,2,0.0,0.0,16.0,1,Underserved Locations 🌱
+Sector 53,1.3199999999999998,425.0,20,14,0.45,0.0,34.1,2,Delivery-Oriented Areas 🚚
+Sector 54,3.15,1050.0,2,6,1.0,0.5,126.5,0,Budget Food Hubs 🍔
+Sector 55,1.45,225.0,2,1,0.0,0.0,2.0,1,Underserved Locations 🌱
+Sector 56,1.6898305084745764,396.9491525423729,59,19,0.22033898305084745,0.01694915254237288,13.64406779661017,2,Delivery-Oriented Areas 🚚
+Sector 57,2.0,400.0,3,3,0.6666666666666666,0.0,39.333333333333336,1,Underserved Locations 🌱
+Sector 58,1.1538461538461537,338.46153846153845,13,8,0.15384615384615385,0.0,5.846153846153846,1,Underserved Locations 🌱
+Sector 59,1.6285714285714286,407.14285714285717,7,7,0.14285714285714285,0.0,6.857142857142857,1,Underserved Locations 🌱
+Sector 6,3.1,150.0,1,1,0.0,0.0,7.0,1,Underserved Locations 🌱
+Sector 60,0.0,316.6666666666667,3,3,0.3333333333333333,0.0,0.6666666666666666,1,Underserved Locations 🌱
+Sector 61,1.3,400.0,5,6,0.2,0.0,7.8,1,Underserved Locations 🌱
+Sector 62,1.9552631578947368,447.36842105263156,76,21,0.2631578947368421,0.039473684210526314,33.671052631578945,2,Delivery-Oriented Areas 🚚
+Sector 63,0.43333333333333335,375.0,12,9,0.16666666666666666,0.08333333333333333,1.5,2,Delivery-Oriented Areas 🚚
+Sector 65,1.0,425.0,6,5,0.3333333333333333,0.0,3.8333333333333335,1,Underserved Locations 🌱
+Sector 7,2.904166666666667,477.0833333333333,24,14,0.3333333333333333,0.0,64.125,2,Delivery-Oriented Areas 🚚
+Sector 70,4.3,550.0,1,2,1.0,0.0,99.0,1,Underserved Locations 🌱
+Sector 71,0.8571428571428571,307.14285714285717,7,3,0.0,0.0,2.5714285714285716,1,Underserved Locations 🌱
+Sector 72,1.2918032786885245,439.344262295082,61,19,0.18032786885245902,0.03278688524590164,6.590163934426229,2,Delivery-Oriented Areas 🚚
+Sector 8,2.5285714285714285,357.14285714285717,7,8,0.2857142857142857,0.0,91.14285714285714,1,Underserved Locations 🌱
+Sector 83,3.2,200.0,1,1,0.0,0.0,15.0,1,Underserved Locations 🌱
+Sector 86,3.1727272727272724,509.09090909090907,11,8,0.45454545454545453,0.0,19.454545454545453,1,Underserved Locations 🌱
+Sector 9,1.2166666666666668,675.0,6,7,0.0,0.0,143.0,1,Underserved Locations 🌱
+Sector 93,2.0833333333333335,413.8888888888889,18,12,0.2777777777777778,0.05555555555555555,31.333333333333332,2,Delivery-Oriented Areas 🚚
+"Select Citywalk Mall, Saket",3.764,904.0,25,29,0.48,0.24,362.16,2,Delivery-Oriented Areas 🚚
+Seminole Heights,4.433333333333334,30.0,3,7,0.0,0.0,1486.0,1,Underserved Locations 🌱
+Senapati Bapat Road,4.15,1000.0,2,4,0.5,1.0,1264.0,0,Budget Food Hubs 🍔
+Senopati,4.300000000000001,285000.0,2,2,0.0,0.0,402.5,3,Premium Dining Zones 💎
+Setor De Clubes Esportivos Sul,4.9,230.0,1,1,0.0,0.0,30.0,1,Underserved Locations 🌱
+Shahdara,1.4137931034482758,290.8045977011494,87,13,0.0,0.0,7.689655172413793,2,Delivery-Oriented Areas 🚚
+Shahgunj,3.3,600.0,1,2,0.0,0.0,74.0,1,Underserved Locations 🌱
+Shahpur Jat,3.715384615384615,776.9230769230769,26,20,0.7307692307692307,0.23076923076923078,110.84615384615384,2,Delivery-Oriented Areas 🚚
+Shakarpur,0.7629629629629631,311.1111111111111,27,11,0.0,0.0,6.037037037037037,2,Delivery-Oriented Areas 🚚
+Shalimar Bagh,2.1701492537313434,361.1940298507463,67,18,0.14925373134328357,0.0,25.34328358208955,2,Delivery-Oriented Areas 🚚
+"Shangri La's - Eros hotel, Janpath",3.88,3860.0,5,12,0.0,1.0,125.2,0,Budget Food Hubs 🍔
+Shanti Niketan Marg,3.0999999999999996,575.0,2,3,0.0,0.0,57.0,1,Underserved Locations 🌱
+Shastri Nagar,4.6,800.0,1,2,0.0,0.0,196.0,1,Underserved Locations 🌱
+Shastri Park,0.0,500.0,1,4,0.0,0.0,3.0,1,Underserved Locations 🌱
+Sheikh Sarai,3.1,350.0,1,1,0.0,0.0,14.0,1,Underserved Locations 🌱
+"Sheraton New Delhi Hotel, Saket",4.066666666666666,3333.3333333333335,3,7,0.0,1.0,267.3333333333333,0,Budget Food Hubs 🍔
+"Shipra Mall, Indirapuram",3.0294117647058822,729.4117647058823,17,13,0.4117647058823529,0.17647058823529413,114.0,2,Delivery-Oriented Areas 🚚
+Shivala,3.5,1000.0,1,4,0.0,0.0,83.0,1,Underserved Locations 🌱
+"Shopping Iguatemi, Lago Norte",3.3,350.0,1,1,0.0,0.0,8.0,1,Underserved Locations 🌱
+"Shopping Mall, DLF Phase 1",3.3666666666666667,391.6666666666667,6,7,0.16666666666666666,0.0,95.16666666666667,1,Underserved Locations 🌱
+"Shopping Metr�� Santa Cruz, Vila Mariana",0.0,65.0,1,2,0.0,0.0,2.0,1,Underserved Locations 🌱
+"Shopping Morumbi, Santo Amaro",0.0,50.0,1,1,0.0,0.0,2.0,1,Underserved Locations 🌱
+"Shopprix Mall, Sector 61, Noida",1.55,500.0,2,5,0.5,0.0,4.5,1,Underserved Locations 🌱
+Sigra,3.35,250.0,2,3,0.0,0.0,67.5,1,Underserved Locations 🌱
+Sikandarpur,0.0,300.0,4,4,0.25,0.0,0.0,1,Underserved Locations 🌱
+"Silver Arc Mall, Gurdev Nagar",3.8,1600.0,1,2,0.0,0.0,53.0,1,Underserved Locations 🌱
+"Silver Spring Arcade, Science City Area",4.1,1600.0,1,1,0.0,1.0,1616.0,0,Budget Food Hubs 🍔
+Sioux City,3.783333333333333,20.833333333333332,18,21,0.0,0.0,166.55555555555554,2,Delivery-Oriented Areas 🚚
+Siripuram,4.0,500.0,2,6,0.0,0.0,128.5,1,Underserved Locations 🌱
+Sitabuldi,3.7000000000000006,1050.0,3,8,0.3333333333333333,0.0,157.66666666666666,1,Underserved Locations 🌱
+Six Mile,4.0,500.0,1,3,0.0,0.0,28.0,1,Underserved Locations 🌱
+"Sky City Metro, Auckland CBD",4.0,60.0,1,1,0.0,0.0,414.0,1,Underserved Locations 🌱
+"Slave Island, Colombo 02",4.1,1000.0,1,1,0.0,0.0,199.0,1,Underserved Locations 🌱
+Small Heath,3.1,15.0,1,3,0.0,0.0,11.0,1,Underserved Locations 🌱
+Smethwick,3.8,20.0,1,2,0.0,0.0,55.0,1,Underserved Locations 🌱
+"Sofitel Philippine Plaza Manila, Pasay City",4.9,6000.0,1,3,0.0,1.0,621.0,0,Budget Food Hubs 🍔
+Sohna Road,3.261904761904762,666.6666666666666,42,27,0.5476190476190477,0.19047619047619047,58.666666666666664,2,Delivery-Oriented Areas 🚚
+"Solenad 3, Don Jose, Santa Rosa",4.0,850.0,1,2,0.0,0.0,72.0,1,Underserved Locations 🌱
+Souq Waqif,4.7,250.0,1,1,0.0,1.0,114.0,0,Budget Food Hubs 🍔
+South City 1,0.0,700.0,2,4,0.0,0.5,0.0,0,Budget Food Hubs 🍔
+South City 2,1.0875,412.5,8,9,0.125,0.0,6.25,1,Underserved Locations 🌱
+South Extension 1,2.169230769230769,507.6923076923077,13,13,0.23076923076923078,0.07692307692307693,76.07692307692308,2,Delivery-Oriented Areas 🚚
+South Extension 2,2.760975609756098,624.390243902439,41,25,0.24390243902439024,0.12195121951219512,61.90243902439025,2,Delivery-Oriented Areas 🚚
+South Sioux City,3.5,70.0,1,3,0.0,0.0,58.0,1,Underserved Locations 🌱
+Southern Avenue,4.0,1000.0,1,3,0.0,1.0,1126.0,0,Budget Food Hubs 🍔
+"Southern Park Mall, Saket",3.45,1850.0,2,5,0.0,1.0,198.0,0,Budget Food Hubs 🍔
+"Spark Mall, Kamla Nagar",3.3200000000000003,530.0,5,5,0.6,0.0,57.2,1,Underserved Locations 🌱
+Sparkhill,3.7,45.0,1,2,0.0,0.0,32.0,1,Underserved Locations 🌱
+"Spice World Mall, Sector 25",1.90625,662.5,16,20,0.125,0.0625,123.0625,2,Delivery-Oriented Areas 🚚
+Spinningfields,4.333333333333333,45.0,3,4,0.0,0.0,576.6666666666666,1,Underserved Locations 🌱
+"Spot 18 Mall, Pimple Saudagar",3.6,2100.0,1,3,1.0,1.0,1566.0,0,Budget Food Hubs 🍔
+"Spring City Mall, Doranda",3.5,700.0,1,1,0.0,0.0,66.0,1,Underserved Locations 🌱
+Sri Krishnapuri,3.3333333333333335,633.3333333333334,3,3,0.0,0.0,56.666666666666664,1,Underserved Locations 🌱
+"Star City Mall, Mayur Vihar Phase 1",2.9857142857142853,885.7142857142857,7,9,0.2857142857142857,0.5714285714285714,80.0,0,Budget Food Hubs 🍔
+"Status Club, Kanpur Cantonment",4.3,1500.0,1,3,0.0,0.0,155.0,1,Underserved Locations 🌱
+Subhash Nagar,1.0686274509803921,255.88235294117646,51,14,0.0196078431372549,0.0196078431372549,4.117647058823529,2,Delivery-Oriented Areas 🚚
+Sudoeste,3.6,50.0,1,2,0.0,0.0,9.0,1,Underserved Locations 🌱
+"Suncity Business Tower, Golf Course Road",3.95,1200.0,2,9,1.0,0.5,720.0,0,Budget Food Hubs 🍔
+Sunder Nagar,3.1714285714285713,1292.857142857143,7,11,0.2857142857142857,0.42857142857142855,138.14285714285714,0,Budget Food Hubs 🍔
+Sunderpur,3.5,700.0,1,2,0.0,0.0,57.0,1,Underserved Locations 🌱
+"Sungai Pinang, Rochor",3.8,50.0,1,5,0.0,0.0,28.0,1,Underserved Locations 🌱
+"Supermart 1, DLF Phase 4",3.7529411764705882,700.0,17,17,1.0,0.29411764705882354,201.58823529411765,2,Delivery-Oriented Areas 🚚
+"Supertech Shopprix Mall, Sector 61",2.5157894736842104,713.1578947368421,19,18,0.7368421052631579,0.2631578947368421,73.47368421052632,2,Delivery-Oriented Areas 🚚
+Suraj Kund,1.5421052631578949,389.4736842105263,19,14,0.05263157894736842,0.0,6.105263157894737,2,Delivery-Oriented Areas 🚚
+Surya Nagar,3.25,475.0,2,4,0.5,0.0,97.0,1,Underserved Locations 🌱
+Sushant Lok,2.9133333333333336,566.6666666666666,30,23,0.5,0.03333333333333333,36.2,2,Delivery-Oriented Areas 🚚
+"Sushant Shopping Arcade, Sushant Lok, Gurgaon",3.1944444444444446,555.5555555555555,18,14,0.6111111111111112,0.0,33.22222222222222,2,Delivery-Oriented Areas 🚚
+Swaroop Nagar,3.6999999999999997,516.6666666666666,3,5,0.0,0.0,108.66666666666667,1,Underserved Locations 🌱
+Sylvester,3.4,10.0,1,3,0.0,0.0,20.0,1,Underserved Locations 🌱
+T. Nagar,4.45,1750.0,2,8,0.5,0.5,2529.0,0,Budget Food Hubs 🍔
+"T3 Domestic Arrival, Aerocity",3.2,400.0,1,1,0.0,0.0,6.0,1,Underserved Locations 🌱
+"TDI Mall, Rajouri Garden",3.5,766.6666666666666,3,6,0.6666666666666666,0.3333333333333333,159.66666666666666,0,Budget Food Hubs 🍔
+TT Nagar,4.0,633.3333333333334,3,5,0.0,0.0,120.0,1,Underserved Locations 🌱
+Tagaytay City,4.5,1200.0,1,1,0.0,1.0,211.0,0,Budget Food Hubs 🍔
+Tagore Garden,1.913888888888889,399.1666666666667,36,13,0.2222222222222222,0.08333333333333333,45.77777777777778,2,Delivery-Oriented Areas 🚚
+Tagore Town,3.5,400.0,1,4,0.0,0.0,134.0,1,Underserved Locations 🌱
+"Taj Vivanta, Khan Market",3.6333333333333333,2900.0,3,6,0.0,0.6666666666666666,339.3333333333333,0,Budget Food Hubs 🍔
+Tajganj,4.05,737.5,8,9,0.0,0.0,118.125,1,Underserved Locations 🌱
+"Taman Impian Jaya Ancol, Ancol",4.9,200000.0,1,2,0.0,0.0,1640.0,3,Premium Dining Zones 💎
+Tanjung Duren,3.4,100000.0,1,2,0.0,0.0,152.0,1,Underserved Locations 🌱
+Tanunda,4.4,30.0,1,2,0.0,0.0,339.0,1,Underserved Locations 🌱
+"Tavistock Court, Covent Garden",4.1,30.0,1,2,0.0,0.0,473.0,1,Underserved Locations 🌱
+Te Aro,4.3,69.66666666666667,15,15,0.0,0.0,145.6,1,Underserved Locations 🌱
+Tebet,4.0,100000.0,1,2,0.0,0.0,331.0,1,Underserved Locations 🌱
+"Telok Ayer Street, Outram",3.9,40.0,1,1,0.0,0.0,35.0,1,Underserved Locations 🌱
+Thaltej,4.1,1200.0,1,3,0.0,0.0,1041.0,1,Underserved Locations 🌱
+Thamrin,4.3,350000.0,1,2,0.0,0.0,243.0,3,Premium Dining Zones 💎
+"The Ashok, Chanakyapuri",3.5333333333333337,2350.0,6,9,0.0,0.6666666666666666,150.33333333333334,0,Budget Food Hubs 🍔
+"The Atrium, Suraj Kund",3.05,1050.0,2,3,0.0,0.5,14.0,0,Budget Food Hubs 🍔
+"The Bristol Hotel, DLF Phase 1",3.1666666666666665,2300.0,3,6,0.0,1.0,42.0,0,Budget Food Hubs 🍔
+"The Claremont, MG Road",3.0,2500.0,1,3,0.0,1.0,4.0,0,Budget Food Hubs 🍔
+"The Claridges, Aurangzeb Road",3.7142857142857144,3500.0,7,11,0.0,0.5714285714285714,247.57142857142858,0,Budget Food Hubs 🍔
+"The Club Centre, Hazelwood, Near Waterkloof",4.3,425.0,2,7,0.0,0.0,259.5,1,Underserved Locations 🌱
+"The Crown, Nayapalli",4.3,1500.0,1,1,0.0,0.0,345.0,1,Underserved Locations 🌱
+"The Dubai Mall,Downtown Dubai",4.066666666666666,241.66666666666666,3,5,0.0,0.0,1105.3333333333333,1,Underserved Locations 🌱
+"The Fern, Sola",4.1,1200.0,1,4,0.0,0.0,192.0,1,Underserved Locations 🌱
+"The Galgotias, Sector 23",2.7,1500.0,1,4,0.0,1.0,19.0,0,Budget Food Hubs 🍔
+"The Gate, Dafna",3.9,200.0,1,5,0.0,0.0,197.0,1,Underserved Locations 🌱
+"The Grand New Delhi, Vasant Kunj",3.45,2925.0,2,5,0.0,1.0,121.0,0,Budget Food Hubs 🍔
+"The Great India Place, Sector 38",2.6459459459459462,743.2432432432432,37,21,0.21621621621621623,0.24324324324324326,172.43243243243242,2,Delivery-Oriented Areas 🚚
+"The Habitare Hotel, Sector 14",3.0,1200.0,2,3,0.0,1.0,8.0,0,Budget Food Hubs 🍔
+"The Imperial, Janpath",3.5999999999999996,3933.3333333333335,9,14,0.0,0.8888888888888888,93.66666666666667,0,Budget Food Hubs 🍔
+"The India Mall, New Friends Colony",2.6,587.5,8,13,0.375,0.375,60.875,0,Budget Food Hubs 🍔
+"The Lalit New Delhi, Barakhamba Road",3.5375,3637.5,8,12,0.0,0.625,208.25,0,Budget Food Hubs 🍔
+"The Landmark Hotel, Mall Road",3.9,3000.0,1,2,0.0,0.0,113.0,1,Underserved Locations 🌱
+"The Langham Hotel, Auckland CBD",4.7,190.0,1,1,0.0,0.0,412.0,1,Underserved Locations 🌱
+The Leela Ambience Convention Hotel,3.775,3087.5,4,4,0.0,1.0,115.0,0,Budget Food Hubs 🍔
+"The Leela Palace, Chanakyapuri",3.78,4000.0,5,8,0.0,0.6,141.8,0,Budget Food Hubs 🍔
+"The Lodhi, Lodhi Road",3.3499999999999996,1700.0,2,5,0.0,0.5,94.5,0,Budget Food Hubs 🍔
+"The Mailbox, Broad Street",4.0,20.0,1,1,0.0,0.0,93.0,1,Underserved Locations 🌱
+"The Midland, Deansgate",4.25,107.5,2,4,0.0,0.5,90.5,0,Budget Food Hubs 🍔
+The Milk District,4.9,25.0,1,3,0.0,0.0,1457.0,1,Underserved Locations 🌱
+"The Oberoi, Udyog Vihar",3.2,3000.0,1,1,0.0,0.0,17.0,1,Underserved Locations 🌱
+"The Ocean Pearl, Kodailbail",3.7,500.0,1,3,0.0,0.0,175.0,1,Underserved Locations 🌱
+"The Park, Connaught Place",3.4666666666666663,3666.6666666666665,3,8,0.0,1.0,380.3333333333333,0,Budget Food Hubs 🍔
+"The Park, Lawsons Bay",3.8,1500.0,1,4,0.0,0.0,74.0,1,Underserved Locations 🌱
+"The Pllazio Hotel, Sector 29",3.6,2500.0,1,3,0.0,1.0,94.0,0,Budget Food Hubs 🍔
+"The Promenade, White Town",3.8,1500.0,2,11,0.0,0.0,190.5,1,Underserved Locations 🌱
+"The Royal Retreat, Bariatu",3.5,1500.0,1,3,0.0,0.0,67.0,1,Underserved Locations 🌱
+"The Sapphire Mall, Sohna Road",3.3,650.0,1,2,0.0,0.0,96.0,1,Underserved Locations 🌱
+"The St. Regis, Westbay",4.4,550.0,1,1,0.0,0.0,67.0,1,Underserved Locations 🌱
+"The Suryaa New Delhi, New Friends Colony",3.425,2700.0,4,8,0.0,0.5,61.5,0,Budget Food Hubs 🍔
+"The Taj Mahal Hotel, Mansingh Road",3.7857142857142856,4671.428571428572,7,11,0.0,0.5714285714285714,282.2857142857143,0,Budget Food Hubs 🍔
+"The Taj Palace Hotel, Chanakyapuri",3.8,3875.0,4,4,0.0,0.75,71.75,0,Budget Food Hubs 🍔
+"The Uppal, Aerocity",3.0666666666666664,2000.0,3,6,0.0,0.6666666666666666,12.333333333333334,0,Budget Food Hubs 🍔
+"The Village Restaurant Complex, Khel Gaon Marg",3.8333333333333335,1933.3333333333333,3,5,0.3333333333333333,1.0,377.6666666666667,0,Budget Food Hubs 🍔
+"The Westin Doha Hotel & Spa, Fereej Bin Mahmoud",4.3,445.0,1,1,0.0,0.0,73.0,1,Underserved Locations 🌱
+"The Westin Gurgaon, Sector 29",3.8666666666666667,3000.0,3,6,0.0,1.0,352.0,0,Budget Food Hubs 🍔
+"The Westin Sohna Resort & Spa, Sohna Road",3.55,3000.0,2,2,0.0,0.5,33.5,0,Budget Food Hubs 🍔
+Tijuca,4.6,85.0,1,2,0.0,0.0,24.0,1,Underserved Locations 🌱
+Tilak Marg,0.0,200.0,1,1,0.0,0.0,0.0,1,Underserved Locations 🌱
+Tilak Nagar,1.4098360655737705,304.91803278688525,61,18,0.04918032786885246,0.0,8.524590163934427,2,Delivery-Oriented Areas 🚚
+Tollcross,4.0,20.0,1,2,0.0,0.0,76.0,1,Underserved Locations 🌱
+Tonk Road,4.3,1500.0,1,5,0.0,0.0,1121.0,1,Underserved Locations 🌱
+Town Hall,3.8499999999999996,562.5,8,7,0.0,0.0,304.125,1,Underserved Locations 🌱
+Trade Centre Area,3.7,250.0,1,3,1.0,0.0,500.0,1,Underserved Locations 🌱
+Trentham East,4.1,20.0,1,1,0.0,0.0,87.0,1,Underserved Locations 🌱
+"Trident, Udyog Vihar",3.4,2500.0,2,2,0.0,0.0,31.5,1,Underserved Locations 🌱
+Trilokpuri,0.0,100.0,1,2,0.0,0.0,1.0,1,Underserved Locations 🌱
+Tughlakabad Institutional Area,3.7,800.0,1,4,0.0,0.0,281.0,1,Underserved Locations 🌱
+"Tulip Mall, Sector 48, Noida",0.52,490.0,5,4,0.2,0.0,7.8,1,Underserved Locations 🌱
+"Twelve Picardy Place, New Town",4.2,55.0,1,3,0.0,0.0,64.0,1,Underserved Locations 🌱
+"Two Horizon Center, Golf Course Road",3.6666666666666665,1800.0,3,9,0.3333333333333333,0.6666666666666666,52.0,0,Budget Food Hubs 🍔
+Tybee Island,3.8499999999999996,25.0,2,2,0.0,0.0,596.0,1,Underserved Locations 🌱
+UB City,4.4,1500.0,1,1,0.0,0.0,754.0,1,Underserved Locations 🌱
+"UP Town Center, Diliman, Quezon City",4.8,800.0,1,2,0.0,0.0,294.0,1,Underserved Locations 🌱
+Uday Park,3.733333333333333,650.0,3,5,0.6666666666666666,0.0,205.0,1,Underserved Locations 🌱
+Udyog Vihar,1.0621621621621622,462.1621621621622,37,15,0.21621621621621623,0.02702702702702703,4.675675675675675,2,Delivery-Oriented Areas 🚚
+Ulubari,4.25,1150.0,2,2,0.0,0.0,550.5,1,Underserved Locations 🌱
+Umm Ghuwailina,4.2,280.0,2,2,0.0,0.0,127.0,1,Underserved Locations 🌱
+Umm Hurair,4.3,130.0,1,4,1.0,1.0,544.0,0,Budget Food Hubs 🍔
+Unit 4,3.5,400.0,1,2,0.0,0.0,89.0,1,Underserved Locations 🌱
+"Unitech Cyber Park, Sector 39, Gurgaon",2.06,570.0,5,5,0.6,0.0,132.6,1,Underserved Locations 🌱
+"Unitech Infospace, Sector 21, Gurgaon",2.832,502.0,25,17,0.32,0.12,38.92,2,Delivery-Oriented Areas 🚚
+"Unity One Mall, Janakpuri",3.2600000000000002,470.0,5,9,0.4,0.0,47.8,1,Underserved Locations 🌱
+University City,4.166666666666667,103.33333333333333,3,5,0.0,0.0,66.0,1,Underserved Locations 🌱
+"Upper St Martin's Lane, Covent Garden",4.5,42.5,2,5,0.0,0.0,617.5,1,Underserved Locations 🌱
+Urbandale,3.8,25.0,1,2,0.0,0.0,308.0,1,Underserved Locations 🌱
+Urca,4.3,80.0,1,2,0.0,0.0,10.0,1,Underserved Locations 🌱
+Usmanpura,3.3,475.0,2,5,0.0,0.0,73.5,1,Underserved Locations 🌱
+Uttam Nagar,1.723728813559322,272.8813559322034,59,14,0.2542372881355932,0.0,5.016949152542373,2,Delivery-Oriented Areas 🚚
+Uzan Bazaar,4.02,510.0,5,11,0.0,0.0,164.4,1,Underserved Locations 🌱
+V & A Waterfront,3.9499999999999997,385.0,2,5,0.0,0.0,327.0,1,Underserved Locations 🌱
+"V3S Mall, Laxmi Nagar",2.819230769230769,630.7692307692307,26,19,0.4230769230769231,0.23076923076923078,87.11538461538461,2,Delivery-Oriented Areas 🚚
+Vadiwadi,4.075,762.5,8,10,0.0,0.0,199.75,1,Underserved Locations 🌱
+Vagator,4.2,2000.0,1,1,0.0,0.0,367.0,1,Underserved Locations 🌱
+Vaishali Nagar,3.25,1100.0,2,8,0.5,0.0,178.0,1,Underserved Locations 🌱
+Valdosta,3.715,29.25,20,21,0.0,0.0,210.0,2,Delivery-Oriented Areas 🚚
+Vasant Kunj,3.526086956521739,891.304347826087,23,18,0.9130434782608695,0.21739130434782608,174.04347826086956,2,Delivery-Oriented Areas 🚚
+"Vasant Square Mall, Vasant Kunj",3.322222222222222,661.1111111111111,9,12,0.7777777777777778,0.1111111111111111,215.55555555555554,1,Underserved Locations 🌱
+Vasant Vihar,2.1805555555555554,550.0,36,22,0.2777777777777778,0.08333333333333333,29.555555555555557,2,Delivery-Oriented Areas 🚚
+Vastrapur,3.95,875.0,2,5,0.5,0.0,350.5,1,Underserved Locations 🌱
+Vasundhara Enclave,0.8370967741935483,263.7096774193548,62,15,0.03225806451612903,0.0,5.306451612903226,2,Delivery-Oriented Areas 🚚
+Velachery,4.5,1300.0,3,6,0.0,0.3333333333333333,1466.0,1,Underserved Locations 🌱
+"Venetian Village, Al Maqtaa",4.9,330.0,1,2,0.0,1.0,216.0,0,Budget Food Hubs 🍔
+Vernonia,4.3,10.0,1,2,0.0,0.0,88.0,1,Underserved Locations 🌱
+"Versova, Andheri West",4.1,1000.0,1,6,1.0,1.0,1295.0,0,Budget Food Hubs 🍔
+Vesu,3.6,862.5,4,8,0.0,0.0,71.75,1,Underserved Locations 🌱
+"Vibe by The LaLit Traveller, Mathura Road",3.3,1900.0,1,3,0.0,1.0,56.0,0,Budget Food Hubs 🍔
+Victor Harbor,3.6,20.0,1,3,0.0,0.0,96.0,1,Underserved Locations 🌱
+"Victoria Wharf, V & A Waterfront",4.25,420.0,2,6,0.0,0.0,382.0,1,Underserved Locations 🌱
+"Victoria, Rochor",3.2,75.0,1,4,0.0,0.0,33.0,1,Underserved Locations 🌱
+Vidhyadhar Nagar,3.7,800.0,1,4,1.0,0.0,112.0,1,Underserved Locations 🌱
+Vijay Nagar,3.6630434782608696,595.6521739130435,46,25,0.2826086956521739,0.08695652173913043,326.95652173913044,2,Delivery-Oriented Areas 🚚
+Vikas Marg,1.7,300.0,2,4,0.0,0.0,9.5,1,Underserved Locations 🌱
+Vikaspuri,2.8633333333333337,404.1666666666667,60,18,0.1,0.06666666666666667,22.2,2,Delivery-Oriented Areas 🚚
+Vila Maria,4.4,100.0,1,2,0.0,0.0,22.0,1,Underserved Locations 🌱
+Vila Mariana,4.6,70.0,1,3,0.0,0.0,58.0,1,Underserved Locations 🌱
+Vila S��nia,4.1,120.0,1,2,0.0,0.0,11.0,1,Underserved Locations 🌱
+Vile Parle East,3.6,1000.0,1,6,1.0,1.0,1515.0,0,Budget Food Hubs 🍔
+"Villa Shanti, White Town",3.9,1500.0,1,1,0.0,0.0,535.0,1,Underserved Locations 🌱
+Viman Nagar,4.1,1000.0,1,1,0.0,1.0,377.0,0,Budget Food Hubs 🍔
+"Vinayak City Centre Mall, Civil Lines",3.3,800.0,1,3,0.0,0.0,58.0,1,Underserved Locations 🌱
+Vineland Station,4.3,70.0,1,3,0.0,0.0,204.0,1,Underserved Locations 🌱
+"Vivanta by Taj, Sector 44, Gurgaon",3.9,3750.0,2,7,0.0,1.0,262.0,0,Budget Food Hubs 🍔
+Vivek Vihar,1.9805555555555554,359.72222222222223,36,16,0.25,0.0,26.833333333333332,2,Delivery-Oriented Areas 🚚
+Vivekanand Nagar,3.8,1000.0,1,1,0.0,0.0,45.0,1,Underserved Locations 🌱
+"Vyapar Kendra, Palam Vihar",2.4285714285714284,278.57142857142856,7,7,0.2857142857142857,0.0,9.0,1,Underserved Locations 🌱
+"Vyapar Kendra, Sushant Lok",2.9529411764705884,376.47058823529414,17,11,0.5294117647058824,0.0,88.11764705882354,2,Delivery-Oriented Areas 🚚
+Vyttila,3.6,600.0,1,2,0.0,0.0,361.0,1,Underserved Locations 🌱
+Waikiki,4.314285714285715,35.714285714285715,7,9,0.0,0.0,737.7142857142857,1,Underserved Locations 🌱
+Wakad,4.4,1000.0,1,1,0.0,1.0,208.0,0,Budget Food Hubs 🍔
+"Walker's Court, Soho",4.6,40.0,1,2,0.0,0.0,418.0,1,Underserved Locations 🌱
+Waltair Uplands,4.4,1400.0,1,1,0.0,0.0,316.0,1,Underserved Locations 🌱
+Warner Robins,3.922222222222222,21.666666666666668,9,14,0.0,0.0,239.33333333333334,1,Underserved Locations 🌱
+"Waterfall Corner Mall, Midrand",3.8,360.0,1,2,0.0,0.0,390.0,1,Underserved Locations 🌱
+"Waterglen Shopping Centre, Garsfontein",4.0,250.0,1,6,0.0,0.0,158.0,1,Underserved Locations 🌱
+Waterkloof,4.166666666666667,261.6666666666667,3,11,0.0,0.0,163.33333333333334,1,Underserved Locations 🌱
+Waterloo,3.6571428571428575,20.714285714285715,7,8,0.0,0.0,92.42857142857143,1,Underserved Locations 🌱
+Wazirpur,2.033333333333333,250.0,6,6,0.0,0.0,14.333333333333334,1,Underserved Locations 🌱
+Weirton,3.9,25.0,1,3,0.0,0.0,156.0,1,Underserved Locations 🌱
+Wellington Central,4.033333333333333,90.0,3,5,0.0,0.0,167.0,1,Underserved Locations 🌱
+West Des Moines,4.1,32.5,2,3,0.0,0.0,343.5,1,Underserved Locations 🌱
+"West End Mall, Janak Puri",2.75,425.0,2,4,0.5,0.0,119.0,1,Underserved Locations 🌱
+"West Gate Mall, Rajouri Garden",3.5,1500.0,1,3,0.0,1.0,178.0,0,Budget Food Hubs 🍔
+West Park,4.9,3210.0,1,1,0.0,0.0,85.0,1,Underserved Locations 🌱
+West Patel Nagar,3.675,425.0,4,4,0.75,0.0,219.0,1,Underserved Locations 🌱
+"Westend Mall, Rajguru Nagar",3.9,1500.0,1,2,0.0,0.0,154.0,1,Underserved Locations 🌱
+White Avenue,3.7999999999999994,550.0,3,2,0.0,0.0,142.66666666666666,1,Underserved Locations 🌱
+White Town,3.625,831.25,8,8,0.0,0.0,358.0,1,Underserved Locations 🌱
+Winchester Bay,3.2,25.0,1,3,0.0,0.0,16.0,1,Underserved Locations 🌱
+Windermere,4.9,35.0,1,3,0.0,0.0,1252.0,1,Underserved Locations 🌱
+Winter Park,4.283333333333334,32.5,6,10,0.0,0.0,1060.8333333333333,1,Underserved Locations 🌱
+"Woods Resort, Gurgaon",3.2,1300.0,1,2,0.0,1.0,36.0,0,Budget Food Hubs 🍔
+"World Trade Center Mall, Al Markaziya",4.45,375.0,2,2,0.0,0.5,318.0,0,Budget Food Hubs 🍔
+"Worldmark 1, Aerocity",1.1500000000000001,582.1428571428571,14,18,0.14285714285714285,0.0,6.642857142857143,2,Delivery-Oriented Areas 🚚
+"Worldmark 3, Aerocity",0.0,700.0,1,4,0.0,0.0,3.0,1,Underserved Locations 🌱
+Wynyard Quarter,4.6,120.0,1,1,0.0,0.0,413.0,1,Underserved Locations 🌱
+YN Road,4.0,800.0,1,4,0.0,0.0,341.0,1,Underserved Locations 🌱
+"Yas Mall, Yas Island",4.6,200.0,1,2,0.0,0.0,586.0,1,Underserved Locations 🌱
+Ybor City,4.4,40.0,1,2,0.0,0.0,1746.0,1,Underserved Locations 🌱
+Yorkton,3.3,25.0,1,1,0.0,0.0,26.0,1,Underserved Locations 🌱
+Yusuf Sarai,1.9680000000000002,372.0,25,12,0.12,0.04,37.24,2,Delivery-Oriented Areas 🚚
+Y۱ld۱zevler,4.7,40.0,1,1,0.0,0.0,104.0,1,Underserved Locations 🌱
+"Z Square Mall, Mall Road",4.0,1400.0,1,5,0.0,0.0,41.0,1,Underserved Locations 🌱
+Zakir Nagar,0.0,339.2857142857143,14,11,0.0,0.0,0.2857142857142857,2,Delivery-Oriented Areas 🚚
+Zoo Tiniali,4.225,750.0,4,8,0.0,0.0,238.5,1,Underserved Locations 🌱
+"ibis New Delhi, Aerocity",1.55,900.0,2,3,0.0,0.5,4.5,0,Budget Food Hubs 🍔
+�ayyolu,4.3,35.0,1,2,0.0,0.0,126.0,1,Underserved Locations 🌱
+�guas Claras,3.6666666666666665,86.66666666666667,3,5,0.0,0.0,15.666666666666666,1,Underserved Locations 🌱
+�ukurambar,3.4,50.0,1,2,0.0,0.0,115.0,1,Underserved Locations 🌱
+��mitk�_y,4.2,70.0,1,3,0.0,0.0,152.0,1,Underserved Locations 🌱

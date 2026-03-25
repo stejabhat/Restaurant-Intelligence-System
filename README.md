@@ -1,4 +1,3 @@
-# Restaurant-Intelligence-System
 # 🍽️ Geo-Based Restaurant Intelligence & Location Recommendation System
 
 A comprehensive data-driven system that analyzes restaurant distribution using geospatial data (latitude & longitude) to identify high-density and low-density food areas, analyze cuisine distribution, cluster areas into business categories, and recommend the best locations to open a new restaurant based on opportunity scores.
